@@ -1,2427 +1,3618 @@
 ,geo,name,time,Journalists killed,Journalists imprisoned,Journalists missing
-0,,,1992,0,2,0
-1,,,1993,0,1,0
-2,,,1994,0,1,0
-3,,,1995,0,1,0
-4,,,1996,0,1,0
-5,,,1997,0,1,0
-6,,,1998,0,1,0
-7,,,1999,0,1,0
-8,,,2000,0,2,0
-9,,,2001,0,3,0
-10,,,2002,0,7,0
-11,,,2003,0,9,0
-12,,,2004,0,1,0
-13,,,2005,0,3,0
-14,,,2006,0,1,0
-15,,,2007,0,2,0
-16,,,2008,0,4,0
-17,,,2009,0,2,0
-18,,,2010,0,1,0
-19,,,2011,0,2,0
-20,,,2012,0,1,0
-21,,,2013,0,18,0
-22,,,2014,0,16,0
-23,,,2015,0,6,0
-24,,,2016,0,1,0
-25,,,2017,0,10,0
-26,,,2018,0,11,0
-27,,,2019,0,12,0
-28,,,2020,0,15,0
-29,,,2021,0,24,0
-30,,,2022,0,22,0
-31,,,2023,0,1,0
-32,afg,Afghanistan,1994,1,0,0
-33,afg,Afghanistan,1995,0,0,0
-34,afg,Afghanistan,1996,0,0,0
-35,afg,Afghanistan,1997,0,0,0
-36,afg,Afghanistan,1998,1,0,0
-37,afg,Afghanistan,1999,0,0,0
-38,afg,Afghanistan,2000,0,0,0
-39,afg,Afghanistan,2001,9,0,0
-40,afg,Afghanistan,2002,0,0,0
-41,afg,Afghanistan,2003,0,0,0
-42,afg,Afghanistan,2004,0,0,0
-43,afg,Afghanistan,2005,0,0,0
-44,afg,Afghanistan,2006,3,0,0
-45,afg,Afghanistan,2007,3,0,0
-46,afg,Afghanistan,2008,2,0,0
-47,afg,Afghanistan,2009,3,0,0
-48,afg,Afghanistan,2010,3,0,0
-49,afg,Afghanistan,2011,2,0,0
-50,afg,Afghanistan,2012,1,0,0
-51,afg,Afghanistan,2013,0,0,0
-52,afg,Afghanistan,2014,5,0,0
-53,afg,Afghanistan,2015,0,0,0
-54,afg,Afghanistan,2016,6,0,0
-55,afg,Afghanistan,2017,11,0,0
-56,afg,Afghanistan,2018,16,0,0
-57,afg,Afghanistan,2019,2,0,0
-58,afg,Afghanistan,2020,6,0,0
-59,afg,Afghanistan,2021,4,0,0
-60,afg,Afghanistan,2022,0,0,0
-61,afg,Afghanistan,2023,1,0,0
-62,ago,Angola,1992,1,0,0
-63,ago,Angola,1993,3,0,0
-64,ago,Angola,1994,1,0,0
-65,ago,Angola,1995,1,0,0
-66,ago,Angola,1996,1,0,0
-67,ago,Angola,1997,0,0,0
-68,ago,Angola,1998,1,0,0
-69,ago,Angola,1999,1,0,0
-70,ago,Angola,2000,0,0,0
-71,ago,Angola,2001,0,0,0
-72,ago,Angola,2002,0,0,0
-73,ago,Angola,2003,0,0,0
-74,ago,Angola,2004,0,0,0
-75,ago,Angola,2005,0,0,0
-76,ago,Angola,2006,0,0,0
-77,ago,Angola,2007,0,0,0
-78,ago,Angola,2008,0,0,0
-79,ago,Angola,2009,0,0,0
-80,ago,Angola,2010,2,0,0
-81,alb,Albania,2023,1,0,0
-82,arg,Argentina,1993,1,0,0
-83,arg,Argentina,1994,0,0,0
-84,arg,Argentina,1995,0,0,0
-85,arg,Argentina,1996,0,0,0
-86,arg,Argentina,1997,1,0,0
-87,arg,Argentina,1998,0,0,0
-88,arg,Argentina,1999,1,0,0
-89,arg,Argentina,2000,0,0,0
-90,arg,Argentina,2001,0,0,0
-91,arg,Argentina,2002,0,0,0
-92,arg,Argentina,2003,0,0,0
-93,arg,Argentina,2004,0,0,0
-94,arg,Argentina,2005,0,0,0
-95,arg,Argentina,2006,0,0,0
-96,arg,Argentina,2007,0,0,0
-97,arg,Argentina,2008,0,0,0
-98,arg,Argentina,2009,0,0,0
-99,arg,Argentina,2010,1,0,0
-100,arm,Armenia,2002,1,0,0
-101,aze,Azerbaijan,1992,1,0,0
-102,aze,Azerbaijan,1993,0,0,0
-103,aze,Azerbaijan,1994,0,0,0
-104,aze,Azerbaijan,1995,1,0,0
-105,aze,Azerbaijan,1996,0,0,0
-106,aze,Azerbaijan,1997,0,0,0
-107,aze,Azerbaijan,1998,0,0,0
-108,aze,Azerbaijan,1999,0,0,0
-109,aze,Azerbaijan,2000,0,0,0
-110,aze,Azerbaijan,2001,0,0,0
-111,aze,Azerbaijan,2002,0,0,0
-112,aze,Azerbaijan,2003,0,0,0
-113,aze,Azerbaijan,2004,0,0,0
-114,aze,Azerbaijan,2005,1,0,0
-115,aze,Azerbaijan,2006,0,0,0
-116,aze,Azerbaijan,2007,0,0,0
-117,aze,Azerbaijan,2008,0,0,0
-118,aze,Azerbaijan,2009,1,0,0
-119,aze,Azerbaijan,2010,0,0,0
-120,aze,Azerbaijan,2011,1,0,0
-121,aze,Azerbaijan,2012,0,0,0
-122,aze,Azerbaijan,2013,0,0,0
-123,aze,Azerbaijan,2014,0,0,0
-124,aze,Azerbaijan,2015,1,0,0
-125,aze,Azerbaijan,2016,0,0,0
-126,aze,Azerbaijan,2017,0,0,0
-127,aze,Azerbaijan,2018,0,0,0
-128,aze,Azerbaijan,2019,0,0,0
-129,aze,Azerbaijan,2020,0,0,0
-130,aze,Azerbaijan,2021,2,0,0
-131,bdi,Burundi,1994,1,0,0
-132,bdi,Burundi,1995,2,0,0
-133,bdi,Burundi,1996,0,0,0
-134,bdi,Burundi,1997,0,0,0
-135,bdi,Burundi,1998,0,0,0
-136,bdi,Burundi,1999,0,0,0
-137,bdi,Burundi,2000,0,0,0
-138,bdi,Burundi,2001,0,0,0
-139,bdi,Burundi,2002,0,0,0
-140,bdi,Burundi,2003,0,0,0
-141,bdi,Burundi,2004,0,0,0
-142,bdi,Burundi,2005,0,0,0
-143,bdi,Burundi,2006,0,0,0
-144,bdi,Burundi,2007,0,0,0
-145,bdi,Burundi,2008,0,0,0
-146,bdi,Burundi,2009,0,0,0
-147,bdi,Burundi,2010,0,0,0
-148,bdi,Burundi,2011,0,0,0
-149,bdi,Burundi,2012,0,0,0
-150,bdi,Burundi,2013,0,0,0
-151,bdi,Burundi,2014,0,0,0
-152,bdi,Burundi,2015,1,0,0
-153,bdi,Burundi,2016,0,0,1
-154,bdi,Burundi,2017,0,0,1
-155,bdi,Burundi,2018,0,0,1
-156,bdi,Burundi,2019,0,0,1
-157,bdi,Burundi,2020,0,0,1
-158,bdi,Burundi,2021,0,0,1
-159,bdi,Burundi,2022,0,0,1
-160,bdi,Burundi,2023,0,0,1
-161,bfa,Burkina Faso,1998,1,0,0
-162,bfa,Burkina Faso,1999,0,0,0
-163,bfa,Burkina Faso,2000,0,0,0
-164,bfa,Burkina Faso,2001,0,0,0
-165,bfa,Burkina Faso,2002,0,0,0
-166,bfa,Burkina Faso,2003,0,0,0
-167,bfa,Burkina Faso,2004,0,0,0
-168,bfa,Burkina Faso,2005,0,0,0
-169,bfa,Burkina Faso,2006,0,0,0
-170,bfa,Burkina Faso,2007,0,0,0
-171,bfa,Burkina Faso,2008,0,0,0
-172,bfa,Burkina Faso,2009,0,0,0
-173,bfa,Burkina Faso,2010,0,0,0
-174,bfa,Burkina Faso,2011,0,0,0
-175,bfa,Burkina Faso,2012,0,0,0
-176,bfa,Burkina Faso,2013,0,0,0
-177,bfa,Burkina Faso,2014,0,0,0
-178,bfa,Burkina Faso,2015,0,0,0
-179,bfa,Burkina Faso,2016,0,0,0
-180,bfa,Burkina Faso,2017,0,0,0
-181,bfa,Burkina Faso,2018,0,0,0
-182,bfa,Burkina Faso,2019,0,0,0
-183,bfa,Burkina Faso,2020,0,0,0
-184,bfa,Burkina Faso,2021,2,0,0
-185,bgd,Bangladesh,1996,2,0,0
-186,bgd,Bangladesh,1997,0,0,0
-187,bgd,Bangladesh,1998,1,0,0
-188,bgd,Bangladesh,1999,0,0,0
-189,bgd,Bangladesh,2000,2,0,0
-190,bgd,Bangladesh,2001,2,0,0
-191,bgd,Bangladesh,2002,3,0,0
-192,bgd,Bangladesh,2003,0,0,0
-193,bgd,Bangladesh,2004,4,0,0
-194,bgd,Bangladesh,2005,2,0,0
-195,bgd,Bangladesh,2006,0,0,0
-196,bgd,Bangladesh,2007,0,0,0
-197,bgd,Bangladesh,2008,0,0,0
-198,bgd,Bangladesh,2009,0,0,0
-199,bgd,Bangladesh,2010,0,0,0
-200,bgd,Bangladesh,2011,0,0,0
-201,bgd,Bangladesh,2012,3,0,0
-202,bgd,Bangladesh,2013,1,0,0
-203,bgd,Bangladesh,2014,3,0,0
-204,bgd,Bangladesh,2015,6,0,0
-205,bgd,Bangladesh,2016,0,0,0
-206,bgd,Bangladesh,2017,1,0,1
-207,bgd,Bangladesh,2018,0,0,0
-208,bgd,Bangladesh,2019,0,0,0
-209,bgd,Bangladesh,2020,1,0,0
-210,bgd,Bangladesh,2021,1,0,0
-211,bgd,Bangladesh,2022,2,0,0
-212,bgd,Bangladesh,2023,2,0,0
-213,bgr,Bulgaria,2008,1,0,0
-214,bgr,Bulgaria,2009,0,0,0
-215,bgr,Bulgaria,2010,1,0,0
-216,bgr,Bulgaria,2011,0,0,0
-217,bgr,Bulgaria,2012,0,0,0
-218,bgr,Bulgaria,2013,0,0,0
-219,bgr,Bulgaria,2014,0,0,0
-220,bgr,Bulgaria,2015,0,0,0
-221,bgr,Bulgaria,2016,0,0,0
-222,bgr,Bulgaria,2017,0,0,0
-223,bgr,Bulgaria,2018,1,0,0
-224,bhr,Bahrain,2011,2,0,0
-225,bhr,Bahrain,2012,1,0,0
-226,bih,Bosnia and Herzegovina,1992,8,0,0
-227,bih,Bosnia and Herzegovina,1993,9,0,0
-228,bih,Bosnia and Herzegovina,1994,7,0,0
-229,bih,Bosnia and Herzegovina,1995,1,0,0
-230,blr,Belarus,1994,1,0,0
-231,blr,Belarus,1995,0,0,0
-232,blr,Belarus,1996,0,0,0
-233,blr,Belarus,1997,0,0,0
-234,blr,Belarus,1998,0,0,0
-235,blr,Belarus,1999,0,0,0
-236,blr,Belarus,2000,0,0,0
-237,blr,Belarus,2001,0,0,0
-238,blr,Belarus,2002,1,0,0
-239,blr,Belarus,2003,1,0,0
-240,blr,Belarus,2004,1,0,0
-241,blr,Belarus,2005,1,0,0
-242,blr,Belarus,2006,0,0,0
-243,blr,Belarus,2007,0,0,0
-244,blr,Belarus,2008,0,0,0
-245,blr,Belarus,2009,0,0,0
-246,blr,Belarus,2010,1,0,0
-247,bol,Bolivia,2001,1,0,0
-248,bol,Bolivia,2002,0,0,0
-249,bol,Bolivia,2003,0,0,0
-250,bol,Bolivia,2004,0,0,0
-251,bol,Bolivia,2005,0,0,0
-252,bol,Bolivia,2006,0,0,0
-253,bol,Bolivia,2007,0,0,0
-254,bol,Bolivia,2008,1,0,0
-255,bol,Bolivia,2009,0,0,0
-256,bol,Bolivia,2010,0,0,0
-257,bol,Bolivia,2011,1,0,0
-258,bra,Brazil,1994,1,0,0
-259,bra,Brazil,1995,4,0,0
-260,bra,Brazil,1996,0,0,0
-261,bra,Brazil,1997,2,0,0
-262,bra,Brazil,1998,2,0,0
-263,bra,Brazil,1999,0,0,0
-264,bra,Brazil,2000,1,0,0
-265,bra,Brazil,2001,1,0,0
-266,bra,Brazil,2002,2,0,0
-267,bra,Brazil,2003,2,0,0
-268,bra,Brazil,2004,3,0,0
-269,bra,Brazil,2005,1,0,0
-270,bra,Brazil,2006,0,0,0
-271,bra,Brazil,2007,1,0,0
-272,bra,Brazil,2008,0,0,0
-273,bra,Brazil,2009,1,0,0
-274,bra,Brazil,2010,1,0,0
-275,bra,Brazil,2011,6,0,0
-276,bra,Brazil,2012,5,0,0
-277,bra,Brazil,2013,4,0,0
-278,bra,Brazil,2014,3,0,0
-279,bra,Brazil,2015,8,0,0
-280,bra,Brazil,2016,3,0,0
-281,bra,Brazil,2017,1,0,0
-282,bra,Brazil,2018,3,0,0
-283,bra,Brazil,2019,2,0,0
-284,bra,Brazil,2020,1,0,0
-285,bra,Brazil,2021,0,0,0
-286,bra,Brazil,2022,2,0,0
-287,brb,Barbados,2020,1,0,0
-288,caf,Central African Republic,2014,1,0,0
-289,caf,Central African Republic,2015,0,0,0
-290,caf,Central African Republic,2016,0,0,0
-291,caf,Central African Republic,2017,0,0,0
-292,caf,Central African Republic,2018,3,0,0
-293,caf,Central African Republic,2019,0,0,0
-294,caf,Central African Republic,2020,0,0,0
-295,caf,Central African Republic,2021,0,0,0
-296,caf,Central African Republic,2022,1,0,0
-297,can,Canada,1995,1,0,0
-298,can,Canada,1996,0,0,0
-299,can,Canada,1997,0,0,0
-300,can,Canada,1998,1,0,0
-301,chl,Chile,2022,1,0,0
-302,chn,China,2001,1,0,0
-303,chn,China,2002,0,0,0
-304,chn,China,2003,0,0,0
-305,chn,China,2004,0,0,0
-306,chn,China,2005,0,0,0
-307,chn,China,2006,1,0,0
-308,chn,China,2007,1,0,0
-309,chn,China,2008,0,0,0
-310,chn,China,2009,0,0,0
-311,chn,China,2010,1,0,0
-312,chn,China,2011,1,0,0
-313,chn,China,2017,0,0,1
-314,chn,China,2018,0,0,1
-315,chn,China,2019,0,0,1
-316,chn,China,2020,0,0,1
-317,chn,China,2021,0,0,1
-318,chn,China,2022,0,0,1
-319,chn,China,2023,0,0,1
-320,civ,Cote d'Ivoire,1999,1,0,0
-321,civ,Cote d'Ivoire,2000,0,0,0
-322,civ,Cote d'Ivoire,2001,0,0,0
-323,civ,Cote d'Ivoire,2002,0,0,0
-324,civ,Cote d'Ivoire,2003,2,0,0
-325,civ,Cote d'Ivoire,2004,1,0,1
-326,civ,Cote d'Ivoire,2005,0,0,1
-327,civ,Cote d'Ivoire,2006,0,0,1
-328,civ,Cote d'Ivoire,2007,0,0,1
-329,civ,Cote d'Ivoire,2008,0,0,1
-330,civ,Cote d'Ivoire,2009,0,0,1
-331,civ,Cote d'Ivoire,2010,0,0,1
-332,civ,Cote d'Ivoire,2011,2,0,1
-333,civ,Cote d'Ivoire,2012,0,0,1
-334,civ,Cote d'Ivoire,2013,0,0,1
-335,civ,Cote d'Ivoire,2014,0,0,1
-336,civ,Cote d'Ivoire,2015,0,0,1
-337,civ,Cote d'Ivoire,2016,0,0,1
-338,civ,Cote d'Ivoire,2017,0,0,1
-339,civ,Cote d'Ivoire,2018,0,0,1
-340,civ,Cote d'Ivoire,2019,0,0,1
-341,civ,Cote d'Ivoire,2020,0,0,1
-342,civ,Cote d'Ivoire,2021,0,0,1
-343,civ,Cote d'Ivoire,2022,0,0,1
-344,civ,Cote d'Ivoire,2023,0,0,1
-345,cmr,Cameroon,2010,1,0,0
-346,cmr,Cameroon,2011,0,0,0
-347,cmr,Cameroon,2012,0,0,0
-348,cmr,Cameroon,2013,0,0,0
-349,cmr,Cameroon,2014,0,0,0
-350,cmr,Cameroon,2015,0,0,0
-351,cmr,Cameroon,2016,0,0,0
-352,cmr,Cameroon,2017,0,0,0
-353,cmr,Cameroon,2018,0,0,0
-354,cmr,Cameroon,2019,1,0,0
-355,cmr,Cameroon,2020,0,0,0
-356,cmr,Cameroon,2021,0,0,0
-357,cmr,Cameroon,2022,0,0,0
-358,cmr,Cameroon,2023,2,0,0
-359,cod,"Congo, Dem. Rep.",1994,2,0,0
-360,cod,"Congo, Dem. Rep.",1995,0,0,0
-361,cod,"Congo, Dem. Rep.",1996,0,0,0
-362,cod,"Congo, Dem. Rep.",1997,0,0,0
-363,cod,"Congo, Dem. Rep.",1998,0,0,1
-364,cod,"Congo, Dem. Rep.",1999,0,0,1
-365,cod,"Congo, Dem. Rep.",2000,0,0,1
-366,cod,"Congo, Dem. Rep.",2001,0,0,1
-367,cod,"Congo, Dem. Rep.",2002,0,0,1
-368,cod,"Congo, Dem. Rep.",2003,0,0,2
-369,cod,"Congo, Dem. Rep.",2004,0,0,2
-370,cod,"Congo, Dem. Rep.",2005,1,0,2
-371,cod,"Congo, Dem. Rep.",2006,1,0,2
-372,cod,"Congo, Dem. Rep.",2007,2,0,2
-373,cod,"Congo, Dem. Rep.",2008,1,0,2
-374,cod,"Congo, Dem. Rep.",2009,1,0,2
-375,cod,"Congo, Dem. Rep.",2010,1,0,2
-376,cod,"Congo, Dem. Rep.",2011,1,0,2
-377,cod,"Congo, Dem. Rep.",2012,0,0,2
-378,cod,"Congo, Dem. Rep.",2013,0,0,2
-379,cod,"Congo, Dem. Rep.",2014,2,0,2
-380,cod,"Congo, Dem. Rep.",2015,1,0,2
-381,cod,"Congo, Dem. Rep.",2016,1,0,2
-382,cod,"Congo, Dem. Rep.",2017,0,0,2
-383,cod,"Congo, Dem. Rep.",2018,0,0,2
-384,cod,"Congo, Dem. Rep.",2019,1,0,2
-385,cod,"Congo, Dem. Rep.",2020,0,0,2
-386,cod,"Congo, Dem. Rep.",2021,1,0,2
-387,cod,"Congo, Dem. Rep.",2022,0,0,2
-388,cod,"Congo, Dem. Rep.",2023,0,0,2
-389,cog,"Congo, Rep.",1993,1,0,0
-390,cog,"Congo, Rep.",1994,0,0,0
-391,cog,"Congo, Rep.",1995,0,0,0
-392,cog,"Congo, Rep.",1996,0,0,0
-393,cog,"Congo, Rep.",1997,0,0,0
-394,cog,"Congo, Rep.",1998,1,0,0
-395,cog,"Congo, Rep.",1999,0,0,0
-396,cog,"Congo, Rep.",2000,0,0,0
-397,cog,"Congo, Rep.",2001,0,0,0
-398,cog,"Congo, Rep.",2002,0,0,0
-399,cog,"Congo, Rep.",2003,0,0,0
-400,cog,"Congo, Rep.",2004,0,0,0
-401,cog,"Congo, Rep.",2005,0,0,0
-402,cog,"Congo, Rep.",2006,0,0,0
-403,cog,"Congo, Rep.",2007,0,0,0
-404,cog,"Congo, Rep.",2008,0,0,0
-405,cog,"Congo, Rep.",2009,1,0,0
-406,col,Colombia,1992,1,0,0
-407,col,Colombia,1993,4,0,0
-408,col,Colombia,1994,2,0,0
-409,col,Colombia,1995,3,0,0
-410,col,Colombia,1996,1,0,0
-411,col,Colombia,1997,5,0,0
-412,col,Colombia,1998,9,0,0
-413,col,Colombia,1999,7,0,0
-414,col,Colombia,2000,7,0,0
-415,col,Colombia,2001,8,0,0
-416,col,Colombia,2002,9,0,0
-417,col,Colombia,2003,6,0,0
-418,col,Colombia,2004,2,0,0
-419,col,Colombia,2005,2,0,0
-420,col,Colombia,2006,3,0,0
-421,col,Colombia,2007,1,0,0
-422,col,Colombia,2008,0,0,0
-423,col,Colombia,2009,3,0,0
-424,col,Colombia,2010,2,0,0
-425,col,Colombia,2011,1,0,0
-426,col,Colombia,2012,2,0,0
-427,col,Colombia,2013,2,0,0
-428,col,Colombia,2014,1,0,0
-429,col,Colombia,2015,3,0,0
-430,col,Colombia,2016,0,0,0
-431,col,Colombia,2017,1,0,0
-432,col,Colombia,2018,3,0,0
-433,col,Colombia,2019,2,0,0
-434,col,Colombia,2020,2,0,0
-435,col,Colombia,2021,1,0,0
-436,col,Colombia,2022,2,0,0
-437,col,Colombia,2023,1,0,0
-438,cri,Costa Rica,2001,1,0,0
-439,cyp,Cyprus,1996,1,0,0
-440,dnk,Denmark,2017,1,0,0
-441,dom,Dominican Republic,1995,1,0,0
-442,dom,Dominican Republic,1996,0,0,0
-443,dom,Dominican Republic,1997,0,0,0
-444,dom,Dominican Republic,1998,0,0,0
-445,dom,Dominican Republic,1999,0,0,0
-446,dom,Dominican Republic,2000,0,0,0
-447,dom,Dominican Republic,2001,0,0,0
-448,dom,Dominican Republic,2002,0,0,0
-449,dom,Dominican Republic,2003,0,0,0
-450,dom,Dominican Republic,2004,1,0,0
-451,dom,Dominican Republic,2005,0,0,0
-452,dom,Dominican Republic,2006,0,0,0
-453,dom,Dominican Republic,2007,0,0,0
-454,dom,Dominican Republic,2008,1,0,0
-455,dom,Dominican Republic,2009,0,0,0
-456,dom,Dominican Republic,2010,0,0,0
-457,dom,Dominican Republic,2011,1,0,0
-458,dom,Dominican Republic,2012,0,0,0
-459,dom,Dominican Republic,2013,0,0,0
-460,dom,Dominican Republic,2014,0,0,0
-461,dom,Dominican Republic,2015,0,0,0
-462,dom,Dominican Republic,2016,0,0,0
-463,dom,Dominican Republic,2017,2,0,0
-464,dza,Algeria,1992,1,0,0
-465,dza,Algeria,1993,8,0,0
-466,dza,Algeria,1994,18,0,1
-467,dza,Algeria,1995,24,0,2
-468,dza,Algeria,1996,7,0,2
-469,dza,Algeria,1997,0,0,3
-470,dza,Algeria,1998,0,0,3
-471,dza,Algeria,1999,0,0,3
-472,dza,Algeria,2000,0,0,3
-473,dza,Algeria,2001,2,0,3
-474,dza,Algeria,2002,0,0,3
-475,dza,Algeria,2003,0,0,3
-476,dza,Algeria,2004,0,0,3
-477,dza,Algeria,2005,0,0,3
-478,dza,Algeria,2006,0,0,3
-479,dza,Algeria,2007,0,0,3
-480,dza,Algeria,2008,0,0,3
-481,dza,Algeria,2009,0,0,3
-482,dza,Algeria,2010,0,0,3
-483,dza,Algeria,2011,0,0,3
-484,dza,Algeria,2012,0,0,3
-485,dza,Algeria,2013,0,0,3
-486,dza,Algeria,2014,0,0,3
-487,dza,Algeria,2015,0,0,3
-488,dza,Algeria,2016,0,0,3
-489,dza,Algeria,2017,0,0,3
-490,dza,Algeria,2018,0,0,3
-491,dza,Algeria,2019,0,0,3
-492,dza,Algeria,2020,0,0,3
-493,dza,Algeria,2021,0,0,3
-494,dza,Algeria,2022,0,0,3
-495,dza,Algeria,2023,0,0,3
-496,ecu,Ecuador,2005,1,0,0
-497,ecu,Ecuador,2006,1,0,0
-498,ecu,Ecuador,2007,0,0,0
-499,ecu,Ecuador,2008,0,0,0
-500,ecu,Ecuador,2009,0,0,0
-501,ecu,Ecuador,2010,0,0,0
-502,ecu,Ecuador,2011,0,0,0
-503,ecu,Ecuador,2012,1,0,0
-504,ecu,Ecuador,2013,0,0,0
-505,ecu,Ecuador,2014,0,0,0
-506,ecu,Ecuador,2015,0,0,0
-507,ecu,Ecuador,2016,0,0,0
-508,ecu,Ecuador,2017,0,0,0
-509,ecu,Ecuador,2018,0,0,0
-510,ecu,Ecuador,2019,0,0,0
-511,ecu,Ecuador,2020,0,0,0
-512,ecu,Ecuador,2021,0,0,0
-513,ecu,Ecuador,2022,1,0,0
-514,egy,Egypt,1992,1,0,0
-515,egy,Egypt,1993,0,0,0
-516,egy,Egypt,1994,1,0,0
-517,egy,Egypt,1995,0,0,0
-518,egy,Egypt,1996,0,0,0
-519,egy,Egypt,1997,0,0,0
-520,egy,Egypt,1998,0,0,0
-521,egy,Egypt,1999,0,0,0
-522,egy,Egypt,2000,0,0,0
-523,egy,Egypt,2001,0,0,0
-524,egy,Egypt,2002,0,0,0
-525,egy,Egypt,2003,0,0,1
-526,egy,Egypt,2004,0,0,1
-527,egy,Egypt,2005,0,0,1
-528,egy,Egypt,2006,0,0,1
-529,egy,Egypt,2007,0,0,1
-530,egy,Egypt,2008,0,0,1
-531,egy,Egypt,2009,0,0,1
-532,egy,Egypt,2010,0,0,1
-533,egy,Egypt,2011,2,0,1
-534,egy,Egypt,2012,1,0,1
-535,egy,Egypt,2013,7,0,1
-536,egy,Egypt,2014,1,0,1
-537,egy,Egypt,2015,0,0,1
-538,egy,Egypt,2016,0,0,1
-539,egy,Egypt,2017,0,0,1
-540,egy,Egypt,2018,0,0,1
-541,egy,Egypt,2019,0,0,1
-542,egy,Egypt,2020,0,0,1
-543,egy,Egypt,2021,0,0,1
-544,egy,Egypt,2022,0,0,1
-545,egy,Egypt,2023,0,0,1
-546,eri,Eritrea,2007,2,0,0
-547,esp,Spain,2000,1,0,0
-548,eth,Ethiopia,1998,2,0,0
-549,eth,Ethiopia,1999,0,0,0
-550,eth,Ethiopia,2000,0,0,0
-551,eth,Ethiopia,2001,0,0,0
-552,eth,Ethiopia,2002,0,0,0
-553,eth,Ethiopia,2003,0,0,0
-554,eth,Ethiopia,2004,0,0,0
-555,eth,Ethiopia,2005,0,0,0
-556,eth,Ethiopia,2006,0,0,0
-557,eth,Ethiopia,2007,0,0,0
-558,eth,Ethiopia,2008,0,0,0
-559,eth,Ethiopia,2009,0,0,0
-560,eth,Ethiopia,2010,0,0,0
-561,eth,Ethiopia,2011,0,0,0
-562,eth,Ethiopia,2012,0,0,0
-563,eth,Ethiopia,2013,0,0,0
-564,eth,Ethiopia,2014,0,0,0
-565,eth,Ethiopia,2015,0,0,0
-566,eth,Ethiopia,2016,0,0,0
-567,eth,Ethiopia,2017,0,0,0
-568,eth,Ethiopia,2018,1,0,0
-569,eth,Ethiopia,2019,0,0,0
-570,eth,Ethiopia,2020,0,0,0
-571,eth,Ethiopia,2021,2,0,0
-572,fra,France,2001,1,0,0
-573,fra,France,2002,0,0,0
-574,fra,France,2003,0,0,0
-575,fra,France,2004,0,0,0
-576,fra,France,2005,0,0,0
-577,fra,France,2006,0,0,0
-578,fra,France,2007,0,0,0
-579,fra,France,2008,0,0,0
-580,fra,France,2009,0,0,0
-581,fra,France,2010,0,0,0
-582,fra,France,2011,0,0,0
-583,fra,France,2012,0,0,0
-584,fra,France,2013,0,0,0
-585,fra,France,2014,0,0,0
-586,fra,France,2015,9,0,0
-587,gab,Gabon,2003,1,0,0
-588,gbr,United Kingdom,1995,1,0,0
-589,gbr,United Kingdom,1996,0,0,0
-590,gbr,United Kingdom,1997,0,0,0
-591,gbr,United Kingdom,1998,0,0,0
-592,gbr,United Kingdom,1999,1,0,0
-593,gbr,United Kingdom,2000,0,0,0
-594,gbr,United Kingdom,2001,1,0,0
-595,gbr,United Kingdom,2002,0,0,0
-596,gbr,United Kingdom,2003,0,0,0
-597,gbr,United Kingdom,2004,0,0,0
-598,gbr,United Kingdom,2005,0,0,0
-599,gbr,United Kingdom,2006,0,0,0
-600,gbr,United Kingdom,2007,0,0,0
-601,gbr,United Kingdom,2008,0,0,0
-602,gbr,United Kingdom,2009,0,0,0
-603,gbr,United Kingdom,2010,0,0,0
-604,gbr,United Kingdom,2011,0,0,0
-605,gbr,United Kingdom,2012,0,0,0
-606,gbr,United Kingdom,2013,0,0,0
-607,gbr,United Kingdom,2014,0,0,0
-608,gbr,United Kingdom,2015,0,0,0
-609,gbr,United Kingdom,2016,0,0,0
-610,gbr,United Kingdom,2017,0,0,0
-611,gbr,United Kingdom,2018,0,0,0
-612,gbr,United Kingdom,2019,1,0,0
-613,geo,Georgia,1993,3,0,0
-614,geo,Georgia,1994,0,0,0
-615,geo,Georgia,1995,0,0,0
-616,geo,Georgia,1996,0,0,0
-617,geo,Georgia,1997,0,0,0
-618,geo,Georgia,1998,1,0,0
-619,geo,Georgia,1999,0,0,0
-620,geo,Georgia,2000,1,0,0
-621,geo,Georgia,2001,1,0,0
-622,geo,Georgia,2002,0,0,0
-623,geo,Georgia,2003,0,0,0
-624,geo,Georgia,2004,0,0,0
-625,geo,Georgia,2005,0,0,0
-626,geo,Georgia,2006,0,0,0
-627,geo,Georgia,2007,0,0,0
-628,geo,Georgia,2008,3,0,0
-629,geo,Georgia,2009,0,0,0
-630,geo,Georgia,2010,0,0,0
-631,geo,Georgia,2011,0,0,0
-632,geo,Georgia,2012,0,0,0
-633,geo,Georgia,2013,0,0,0
-634,geo,Georgia,2014,0,0,0
-635,geo,Georgia,2015,0,0,0
-636,geo,Georgia,2016,0,0,0
-637,geo,Georgia,2017,0,0,0
-638,geo,Georgia,2018,0,0,0
-639,geo,Georgia,2019,0,0,0
-640,geo,Georgia,2020,0,0,0
-641,geo,Georgia,2021,1,0,0
-642,gha,Ghana,2015,1,0,0
-643,gha,Ghana,2016,0,0,0
-644,gha,Ghana,2017,0,0,0
-645,gha,Ghana,2018,0,0,0
-646,gha,Ghana,2019,1,0,0
-647,gin,Guinea,2014,3,0,0
-648,gin,Guinea,2015,0,0,0
-649,gin,Guinea,2016,1,0,0
-650,gmb,Gambia,2004,1,0,0
-651,gmb,Gambia,2005,0,0,0
-652,gmb,Gambia,2006,0,0,0
-653,gmb,Gambia,2007,0,0,0
-654,gmb,Gambia,2008,0,0,0
-655,gmb,Gambia,2009,1,0,0
-656,grc,Greece,2010,1,0,0
-657,grc,Greece,2011,0,0,0
-658,grc,Greece,2012,0,0,0
-659,grc,Greece,2013,0,0,0
-660,grc,Greece,2014,0,0,0
-661,grc,Greece,2015,0,0,0
-662,grc,Greece,2016,0,0,0
-663,grc,Greece,2017,0,0,0
-664,grc,Greece,2018,0,0,0
-665,grc,Greece,2019,0,0,0
-666,grc,Greece,2020,0,0,0
-667,grc,Greece,2021,1,0,0
-668,gtm,Guatemala,1994,1,0,0
-669,gtm,Guatemala,1995,1,0,0
-670,gtm,Guatemala,1996,2,0,0
-671,gtm,Guatemala,1997,3,0,0
-672,gtm,Guatemala,1998,0,0,0
-673,gtm,Guatemala,1999,1,0,0
-674,gtm,Guatemala,2000,1,0,0
-675,gtm,Guatemala,2001,1,0,0
-676,gtm,Guatemala,2002,0,0,0
-677,gtm,Guatemala,2003,1,0,0
-678,gtm,Guatemala,2004,0,0,0
-679,gtm,Guatemala,2005,0,0,0
-680,gtm,Guatemala,2006,1,0,0
-681,gtm,Guatemala,2007,1,0,0
-682,gtm,Guatemala,2008,2,0,0
-683,gtm,Guatemala,2009,2,0,0
-684,gtm,Guatemala,2010,0,0,0
-685,gtm,Guatemala,2011,1,0,0
-686,gtm,Guatemala,2012,0,0,0
-687,gtm,Guatemala,2013,2,0,0
-688,gtm,Guatemala,2014,0,0,0
-689,gtm,Guatemala,2015,2,0,0
-690,gtm,Guatemala,2016,1,0,0
-691,gtm,Guatemala,2017,0,0,0
-692,gtm,Guatemala,2018,1,0,0
-693,gtm,Guatemala,2019,0,0,0
-694,gtm,Guatemala,2020,2,0,0
-695,gtm,Guatemala,2021,0,0,0
-696,gtm,Guatemala,2022,1,0,0
-697,hnd,Honduras,1993,1,0,0
-698,hnd,Honduras,1994,0,0,0
-699,hnd,Honduras,1995,0,0,0
-700,hnd,Honduras,1996,0,0,0
-701,hnd,Honduras,1997,0,0,0
-702,hnd,Honduras,1998,0,0,0
-703,hnd,Honduras,1999,0,0,0
-704,hnd,Honduras,2000,0,0,0
-705,hnd,Honduras,2001,0,0,0
-706,hnd,Honduras,2002,0,0,0
-707,hnd,Honduras,2003,1,0,0
-708,hnd,Honduras,2004,0,0,0
-709,hnd,Honduras,2005,0,0,0
-710,hnd,Honduras,2006,0,0,0
-711,hnd,Honduras,2007,1,0,0
-712,hnd,Honduras,2008,0,0,0
-713,hnd,Honduras,2009,2,0,0
-714,hnd,Honduras,2010,9,0,0
-715,hnd,Honduras,2011,4,0,0
-716,hnd,Honduras,2012,1,0,0
-717,hnd,Honduras,2013,2,0,0
-718,hnd,Honduras,2014,2,0,0
-719,hnd,Honduras,2015,0,0,0
-720,hnd,Honduras,2016,0,0,0
-721,hnd,Honduras,2017,4,0,0
-722,hnd,Honduras,2018,0,0,0
-723,hnd,Honduras,2019,4,0,0
-724,hnd,Honduras,2020,4,0,0
-725,hnd,Honduras,2021,0,0,0
-726,hnd,Honduras,2022,2,0,0
-727,hnd,Honduras,2023,1,0,0
-728,hrv,Croatia,1992,1,0,0
-729,hrv,Croatia,1993,0,0,0
-730,hrv,Croatia,1994,0,0,0
-731,hrv,Croatia,1995,1,0,0
-732,hrv,Croatia,1996,0,0,0
-733,hrv,Croatia,1997,0,0,0
-734,hrv,Croatia,1998,0,0,0
-735,hrv,Croatia,1999,0,0,0
-736,hrv,Croatia,2000,0,0,0
-737,hrv,Croatia,2001,0,0,0
-738,hrv,Croatia,2002,0,0,0
-739,hrv,Croatia,2003,0,0,0
-740,hrv,Croatia,2004,0,0,0
-741,hrv,Croatia,2005,0,0,0
-742,hrv,Croatia,2006,0,0,0
-743,hrv,Croatia,2007,0,0,0
-744,hrv,Croatia,2008,2,0,0
-745,hti,Haiti,1992,1,0,0
-746,hti,Haiti,1993,0,0,0
-747,hti,Haiti,1994,0,0,0
-748,hti,Haiti,1995,0,0,0
-749,hti,Haiti,1996,0,0,0
-750,hti,Haiti,1997,0,0,0
-751,hti,Haiti,1998,0,0,0
-752,hti,Haiti,1999,0,0,0
-753,hti,Haiti,2000,2,0,0
-754,hti,Haiti,2001,1,0,0
-755,hti,Haiti,2002,0,0,0
-756,hti,Haiti,2003,0,0,0
-757,hti,Haiti,2004,1,0,0
-758,hti,Haiti,2005,2,0,0
-759,hti,Haiti,2006,0,0,0
-760,hti,Haiti,2007,2,0,0
-761,hti,Haiti,2008,0,0,0
-762,hti,Haiti,2009,0,0,0
-763,hti,Haiti,2010,0,0,0
-764,hti,Haiti,2011,0,0,0
-765,hti,Haiti,2012,0,0,0
-766,hti,Haiti,2013,0,0,0
-767,hti,Haiti,2014,0,0,0
-768,hti,Haiti,2015,0,0,0
-769,hti,Haiti,2016,0,0,0
-770,hti,Haiti,2017,0,0,0
-771,hti,Haiti,2018,0,0,1
-772,hti,Haiti,2019,2,0,1
-773,hti,Haiti,2020,0,0,1
-774,hti,Haiti,2021,1,0,1
-775,hti,Haiti,2022,8,0,1
-776,hti,Haiti,2023,1,0,1
-777,idn,Indonesia,1996,1,0,0
-778,idn,Indonesia,1997,2,0,0
-779,idn,Indonesia,1998,0,0,0
-780,idn,Indonesia,1999,0,0,0
-781,idn,Indonesia,2000,0,0,0
-782,idn,Indonesia,2001,0,0,0
-783,idn,Indonesia,2002,0,0,0
-784,idn,Indonesia,2003,2,0,0
-785,idn,Indonesia,2004,0,0,0
-786,idn,Indonesia,2005,0,0,1
-787,idn,Indonesia,2006,1,0,1
-788,idn,Indonesia,2007,0,0,1
-789,idn,Indonesia,2008,0,0,1
-790,idn,Indonesia,2009,1,0,1
-791,idn,Indonesia,2010,3,0,1
-792,idn,Indonesia,2011,0,0,1
-793,idn,Indonesia,2012,1,0,1
-794,idn,Indonesia,2013,0,0,1
-795,idn,Indonesia,2014,0,0,1
-796,idn,Indonesia,2015,0,0,1
-797,idn,Indonesia,2016,0,0,1
-798,idn,Indonesia,2017,0,0,1
-799,idn,Indonesia,2018,1,0,1
-800,idn,Indonesia,2019,0,0,1
-801,idn,Indonesia,2020,0,0,1
-802,idn,Indonesia,2021,1,0,1
-803,idn,Indonesia,2022,0,0,1
-804,idn,Indonesia,2023,0,0,1
-805,ind,India,1992,3,0,0
-806,ind,India,1993,2,0,0
-807,ind,India,1994,1,0,0
-808,ind,India,1995,1,0,0
-809,ind,India,1996,2,0,0
-810,ind,India,1997,7,0,0
-811,ind,India,1998,0,0,0
-812,ind,India,1999,3,0,0
-813,ind,India,2000,4,0,0
-814,ind,India,2001,1,0,0
-815,ind,India,2002,3,0,0
-816,ind,India,2003,3,0,0
-817,ind,India,2004,3,0,0
-818,ind,India,2005,0,0,0
-819,ind,India,2006,2,0,0
-820,ind,India,2007,3,0,0
-821,ind,India,2008,5,0,0
-822,ind,India,2009,1,0,0
-823,ind,India,2010,3,0,0
-824,ind,India,2011,2,0,0
-825,ind,India,2012,4,0,0
-826,ind,India,2013,6,0,0
-827,ind,India,2014,2,0,0
-828,ind,India,2015,4,0,0
-829,ind,India,2016,5,0,0
-830,ind,India,2017,5,0,0
-831,ind,India,2018,5,0,0
-832,ind,India,2019,1,0,0
-833,ind,India,2020,2,0,0
-834,ind,India,2021,5,0,0
-835,ind,India,2022,2,0,0
-836,ind,India,2023,1,0,0
-837,irl,Ireland,1996,1,0,0
-838,irn,Iran,1997,1,0,0
-839,irn,Iran,1998,1,0,0
-840,irn,Iran,1999,0,0,0
-841,irn,Iran,2000,0,0,0
-842,irn,Iran,2001,0,0,0
-843,irn,Iran,2002,0,0,0
-844,irn,Iran,2003,1,0,0
-845,irn,Iran,2004,0,0,0
-846,irn,Iran,2005,0,0,0
-847,irn,Iran,2006,0,0,0
-848,irn,Iran,2007,0,0,0
-849,irn,Iran,2008,0,0,0
-850,irn,Iran,2009,1,0,0
-851,irn,Iran,2010,0,0,0
-852,irn,Iran,2011,0,0,0
-853,irn,Iran,2012,1,0,0
-854,irn,Iran,2013,0,0,0
-855,irn,Iran,2014,0,0,0
-856,irn,Iran,2015,0,0,0
-857,irn,Iran,2016,0,0,0
-858,irn,Iran,2017,0,0,0
-859,irn,Iran,2018,0,0,0
-860,irn,Iran,2019,0,0,0
-861,irn,Iran,2020,1,0,0
-862,irq,Iraq,1994,1,0,0
-863,irq,Iraq,1995,0,0,0
-864,irq,Iraq,1996,0,0,0
-865,irq,Iraq,1997,0,0,0
-866,irq,Iraq,1998,0,0,0
-867,irq,Iraq,1999,0,0,0
-868,irq,Iraq,2000,0,0,0
-869,irq,Iraq,2001,0,0,0
-870,irq,Iraq,2002,0,0,0
-871,irq,Iraq,2003,21,0,1
-872,irq,Iraq,2004,38,0,2
-873,irq,Iraq,2005,27,0,2
-874,irq,Iraq,2006,56,0,2
-875,irq,Iraq,2007,51,0,2
-876,irq,Iraq,2008,16,0,2
-877,irq,Iraq,2009,4,0,2
-878,irq,Iraq,2010,9,0,2
-879,irq,Iraq,2011,7,0,2
-880,irq,Iraq,2012,3,0,2
-881,irq,Iraq,2013,12,0,2
-882,irq,Iraq,2014,6,0,9
-883,irq,Iraq,2015,6,0,9
-884,irq,Iraq,2016,11,0,9
-885,irq,Iraq,2017,10,0,9
-886,irq,Iraq,2018,0,0,9
-887,irq,Iraq,2019,2,0,9
-888,irq,Iraq,2020,3,0,9
-889,irq,Iraq,2021,0,0,9
-890,irq,Iraq,2022,0,0,9
-891,irq,Iraq,2023,0,0,9
-892,jpn,Japan,2003,1,0,0
-893,kaz,Kazakhstan,2004,1,0,0
-894,kaz,Kazakhstan,2005,0,0,0
-895,kaz,Kazakhstan,2006,0,0,0
-896,kaz,Kazakhstan,2007,1,0,1
-897,kaz,Kazakhstan,2008,0,0,0
-898,kaz,Kazakhstan,2009,1,0,0
-899,kaz,Kazakhstan,2010,0,0,0
-900,kaz,Kazakhstan,2011,0,0,0
-901,kaz,Kazakhstan,2012,0,0,0
-902,kaz,Kazakhstan,2013,0,0,0
-903,kaz,Kazakhstan,2014,0,0,0
-904,kaz,Kazakhstan,2015,0,0,0
-905,kaz,Kazakhstan,2016,0,0,0
-906,kaz,Kazakhstan,2017,0,0,0
-907,kaz,Kazakhstan,2018,0,0,0
-908,kaz,Kazakhstan,2019,0,0,0
-909,kaz,Kazakhstan,2020,0,0,0
-910,kaz,Kazakhstan,2021,0,0,0
-911,kaz,Kazakhstan,2022,1,0,0
-912,ken,Kenya,2000,1,0,0
-913,ken,Kenya,2001,0,0,0
-914,ken,Kenya,2002,0,0,0
-915,ken,Kenya,2003,0,0,0
-916,ken,Kenya,2004,0,0,0
-917,ken,Kenya,2005,0,0,0
-918,ken,Kenya,2006,0,0,0
-919,ken,Kenya,2007,0,0,0
-920,ken,Kenya,2008,1,0,0
-921,ken,Kenya,2009,1,0,0
-922,ken,Kenya,2010,0,0,0
-923,ken,Kenya,2011,0,0,0
-924,ken,Kenya,2012,0,0,0
-925,ken,Kenya,2013,1,0,0
-926,ken,Kenya,2014,0,0,0
-927,ken,Kenya,2015,1,0,0
-928,ken,Kenya,2016,0,0,0
-929,ken,Kenya,2017,0,0,0
-930,ken,Kenya,2018,0,0,0
-931,ken,Kenya,2019,0,0,0
-932,ken,Kenya,2020,0,0,0
-933,ken,Kenya,2021,0,0,0
-934,ken,Kenya,2022,1,0,0
-935,kgz,Kyrgyz Republic,2003,1,0,0
-936,kgz,Kyrgyz Republic,2004,0,0,0
-937,kgz,Kyrgyz Republic,2005,0,0,0
-938,kgz,Kyrgyz Republic,2006,0,0,0
-939,kgz,Kyrgyz Republic,2007,1,0,0
-940,khm,Cambodia,1994,3,0,0
-941,khm,Cambodia,1995,0,0,0
-942,khm,Cambodia,1996,1,0,0
-943,khm,Cambodia,1997,3,0,0
-944,khm,Cambodia,1998,0,0,0
-945,khm,Cambodia,1999,0,0,0
-946,khm,Cambodia,2000,0,0,0
-947,khm,Cambodia,2001,0,0,0
-948,khm,Cambodia,2002,0,0,0
-949,khm,Cambodia,2003,1,0,0
-950,khm,Cambodia,2004,0,0,0
-951,khm,Cambodia,2005,0,0,0
-952,khm,Cambodia,2006,0,0,0
-953,khm,Cambodia,2007,0,0,0
-954,khm,Cambodia,2008,1,0,0
-955,khm,Cambodia,2009,0,0,0
-956,khm,Cambodia,2010,0,0,0
-957,khm,Cambodia,2011,0,0,0
-958,khm,Cambodia,2012,1,0,0
-959,khm,Cambodia,2013,0,0,0
-960,khm,Cambodia,2014,2,0,0
-961,kwt,Kuwait,2001,1,0,0
-962,lbn,Lebanon,1992,2,0,1
-963,lbn,Lebanon,1993,1,0,1
-964,lbn,Lebanon,1994,0,0,1
-965,lbn,Lebanon,1995,0,0,1
-966,lbn,Lebanon,1996,0,0,1
-967,lbn,Lebanon,1997,0,0,1
-968,lbn,Lebanon,1998,0,0,1
-969,lbn,Lebanon,1999,1,0,1
-970,lbn,Lebanon,2000,0,0,1
-971,lbn,Lebanon,2001,0,0,1
-972,lbn,Lebanon,2002,0,0,1
-973,lbn,Lebanon,2003,0,0,1
-974,lbn,Lebanon,2004,0,0,1
-975,lbn,Lebanon,2005,2,0,1
-976,lbn,Lebanon,2006,2,0,1
-977,lbn,Lebanon,2007,0,0,1
-978,lbn,Lebanon,2008,0,0,1
-979,lbn,Lebanon,2009,0,0,1
-980,lbn,Lebanon,2010,1,0,1
-981,lbn,Lebanon,2011,0,0,1
-982,lbn,Lebanon,2012,1,0,1
-983,lbn,Lebanon,2013,0,0,1
-984,lbn,Lebanon,2014,0,0,1
-985,lbn,Lebanon,2015,0,0,1
-986,lbn,Lebanon,2016,0,0,1
-987,lbn,Lebanon,2017,0,0,1
-988,lbn,Lebanon,2018,0,0,1
-989,lbn,Lebanon,2019,0,0,1
-990,lbn,Lebanon,2020,0,0,1
-991,lbn,Lebanon,2021,1,0,1
-992,lbn,Lebanon,2022,0,0,1
-993,lbn,Lebanon,2023,3,0,1
-994,lbr,Liberia,2020,1,0,0
-995,lby,Libya,2005,1,0,0
-996,lby,Libya,2006,0,0,0
-997,lby,Libya,2007,0,0,0
-998,lby,Libya,2008,0,0,0
-999,lby,Libya,2009,0,0,0
-1000,lby,Libya,2010,0,0,0
-1001,lby,Libya,2011,6,0,0
-1002,lby,Libya,2012,0,0,0
-1003,lby,Libya,2013,1,0,0
-1004,lby,Libya,2014,1,0,4
-1005,lby,Libya,2015,1,0,4
-1006,lby,Libya,2016,3,0,4
-1007,lby,Libya,2017,0,0,4
-1008,lby,Libya,2018,1,0,4
-1009,lby,Libya,2019,1,0,4
-1010,lby,Libya,2020,0,0,4
-1011,lby,Libya,2021,0,0,4
-1012,lby,Libya,2022,0,0,4
-1013,lby,Libya,2023,0,0,4
-1014,lka,Sri Lanka,1999,5,0,0
-1015,lka,Sri Lanka,2000,1,0,0
-1016,lka,Sri Lanka,2001,0,0,0
-1017,lka,Sri Lanka,2002,0,0,0
-1018,lka,Sri Lanka,2003,0,0,0
-1019,lka,Sri Lanka,2004,3,0,0
-1020,lka,Sri Lanka,2005,2,0,0
-1021,lka,Sri Lanka,2006,3,0,0
-1022,lka,Sri Lanka,2007,6,0,0
-1023,lka,Sri Lanka,2008,2,0,0
-1024,lka,Sri Lanka,2009,3,0,0
-1025,lka,Sri Lanka,2010,0,0,1
-1026,lka,Sri Lanka,2011,0,0,1
-1027,lka,Sri Lanka,2012,0,0,1
-1028,lka,Sri Lanka,2013,0,0,1
-1029,lka,Sri Lanka,2014,0,0,1
-1030,lka,Sri Lanka,2015,0,0,1
-1031,lka,Sri Lanka,2016,0,0,1
-1032,lka,Sri Lanka,2017,0,0,1
-1033,lka,Sri Lanka,2018,0,0,1
-1034,lka,Sri Lanka,2019,0,0,1
-1035,lka,Sri Lanka,2020,0,0,1
-1036,lka,Sri Lanka,2021,0,0,1
-1037,lka,Sri Lanka,2022,0,0,1
-1038,lka,Sri Lanka,2023,0,0,1
-1039,lso,Lesotho,2023,1,0,0
-1040,ltu,Lithuania,1993,1,0,0
-1041,lva,Latvia,2001,1,0,0
-1042,mdg,Madagascar,1994,1,0,0
-1043,mdg,Madagascar,1995,0,0,0
-1044,mdg,Madagascar,1996,0,0,0
-1045,mdg,Madagascar,1997,0,0,0
-1046,mdg,Madagascar,1998,0,0,0
-1047,mdg,Madagascar,1999,0,0,0
-1048,mdg,Madagascar,2000,0,0,0
-1049,mdg,Madagascar,2001,0,0,0
-1050,mdg,Madagascar,2002,0,0,0
-1051,mdg,Madagascar,2003,0,0,0
-1052,mdg,Madagascar,2004,0,0,0
-1053,mdg,Madagascar,2005,0,0,0
-1054,mdg,Madagascar,2006,0,0,0
-1055,mdg,Madagascar,2007,0,0,0
-1056,mdg,Madagascar,2008,0,0,0
-1057,mdg,Madagascar,2009,1,0,0
-1058,mdv,Maldives,2014,1,0,1
-1059,mdv,Maldives,2015,0,0,0
-1060,mdv,Maldives,2016,0,0,0
-1061,mdv,Maldives,2017,1,0,0
-1062,mex,Mexico,1994,3,0,0
-1063,mex,Mexico,1995,1,0,0
-1064,mex,Mexico,1996,0,0,0
-1065,mex,Mexico,1997,3,0,0
-1066,mex,Mexico,1998,2,0,0
-1067,mex,Mexico,1999,0,0,0
-1068,mex,Mexico,2000,2,0,0
-1069,mex,Mexico,2001,1,0,0
-1070,mex,Mexico,2002,0,0,0
-1071,mex,Mexico,2003,0,0,0
-1072,mex,Mexico,2004,4,0,0
-1073,mex,Mexico,2005,2,0,1
-1074,mex,Mexico,2006,7,0,3
-1075,mex,Mexico,2007,7,0,5
-1076,mex,Mexico,2008,6,0,5
-1077,mex,Mexico,2009,8,0,6
-1078,mex,Mexico,2010,10,0,9
-1079,mex,Mexico,2011,8,0,11
-1080,mex,Mexico,2012,6,0,12
-1081,mex,Mexico,2013,3,0,13
-1082,mex,Mexico,2014,3,0,13
-1083,mex,Mexico,2015,5,0,13
-1084,mex,Mexico,2016,8,0,13
-1085,mex,Mexico,2017,9,0,14
-1086,mex,Mexico,2018,11,0,14
-1087,mex,Mexico,2019,11,0,14
-1088,mex,Mexico,2020,9,0,14
-1089,mex,Mexico,2021,9,0,15
-1090,mex,Mexico,2022,13,0,15
-1091,mex,Mexico,2023,2,0,16
-1092,mli,Mali,2013,2,0,0
-1093,mlt,Malta,2017,1,0,0
-1094,mmr,Myanmar,1999,2,0,0
-1095,mmr,Myanmar,2000,0,0,0
-1096,mmr,Myanmar,2001,0,0,0
-1097,mmr,Myanmar,2002,0,0,0
-1098,mmr,Myanmar,2003,0,0,0
-1099,mmr,Myanmar,2004,0,0,0
-1100,mmr,Myanmar,2005,0,0,0
-1101,mmr,Myanmar,2006,0,0,0
-1102,mmr,Myanmar,2007,1,0,0
-1103,mmr,Myanmar,2008,0,0,0
-1104,mmr,Myanmar,2009,0,0,0
-1105,mmr,Myanmar,2010,0,0,0
-1106,mmr,Myanmar,2011,0,0,0
-1107,mmr,Myanmar,2012,0,0,0
-1108,mmr,Myanmar,2013,0,0,0
-1109,mmr,Myanmar,2014,1,0,0
-1110,mmr,Myanmar,2015,0,0,0
-1111,mmr,Myanmar,2016,1,0,0
-1112,mmr,Myanmar,2017,1,0,0
-1113,mmr,Myanmar,2018,0,0,0
-1114,mmr,Myanmar,2019,0,0,0
-1115,mmr,Myanmar,2020,0,0,0
-1116,mmr,Myanmar,2021,2,0,0
-1117,mmr,Myanmar,2022,2,0,0
-1118,mne,Montenegro,2004,1,0,0
-1119,moz,Mozambique,2000,1,0,0
-1120,moz,Mozambique,2001,0,0,0
-1121,moz,Mozambique,2002,0,0,0
-1122,moz,Mozambique,2003,0,0,0
-1123,moz,Mozambique,2004,0,0,0
-1124,moz,Mozambique,2005,0,0,0
-1125,moz,Mozambique,2006,0,0,0
-1126,moz,Mozambique,2007,0,0,0
-1127,moz,Mozambique,2008,0,0,0
-1128,moz,Mozambique,2009,0,0,0
-1129,moz,Mozambique,2010,0,0,0
-1130,moz,Mozambique,2011,0,0,0
-1131,moz,Mozambique,2012,0,0,0
-1132,moz,Mozambique,2013,0,0,0
-1133,moz,Mozambique,2014,0,0,0
-1134,moz,Mozambique,2015,1,0,0
-1135,moz,Mozambique,2016,0,0,0
-1136,moz,Mozambique,2017,0,0,0
-1137,moz,Mozambique,2018,0,0,0
-1138,moz,Mozambique,2019,0,0,0
-1139,moz,Mozambique,2020,0,0,1
-1140,moz,Mozambique,2021,0,0,1
-1141,moz,Mozambique,2022,0,0,1
-1142,moz,Mozambique,2023,1,0,1
-1143,nga,Nigeria,1996,2,0,0
-1144,nga,Nigeria,1997,0,0,0
-1145,nga,Nigeria,1998,2,0,0
-1146,nga,Nigeria,1999,4,0,0
-1147,nga,Nigeria,2000,0,0,0
-1148,nga,Nigeria,2001,0,0,0
-1149,nga,Nigeria,2002,0,0,0
-1150,nga,Nigeria,2003,0,0,0
-1151,nga,Nigeria,2004,0,0,0
-1152,nga,Nigeria,2005,0,0,0
-1153,nga,Nigeria,2006,1,0,0
-1154,nga,Nigeria,2007,0,0,0
-1155,nga,Nigeria,2008,2,0,0
-1156,nga,Nigeria,2009,1,0,0
-1157,nga,Nigeria,2010,3,0,0
-1158,nga,Nigeria,2011,1,0,0
-1159,nga,Nigeria,2012,2,0,0
-1160,nga,Nigeria,2013,1,0,0
-1161,nga,Nigeria,2014,0,0,0
-1162,nga,Nigeria,2015,0,0,0
-1163,nga,Nigeria,2016,0,0,0
-1164,nga,Nigeria,2017,1,0,0
-1165,nga,Nigeria,2018,0,0,0
-1166,nga,Nigeria,2019,1,0,0
-1167,nga,Nigeria,2020,3,0,0
-1168,nic,Nicaragua,2004,2,0,0
-1169,nic,Nicaragua,2005,0,0,0
-1170,nic,Nicaragua,2006,0,0,0
-1171,nic,Nicaragua,2007,0,0,0
-1172,nic,Nicaragua,2008,0,0,0
-1173,nic,Nicaragua,2009,0,0,0
-1174,nic,Nicaragua,2010,0,0,0
-1175,nic,Nicaragua,2011,0,0,0
-1176,nic,Nicaragua,2012,0,0,0
-1177,nic,Nicaragua,2013,0,0,0
-1178,nic,Nicaragua,2014,0,0,0
-1179,nic,Nicaragua,2015,0,0,0
-1180,nic,Nicaragua,2016,0,0,0
-1181,nic,Nicaragua,2017,0,0,0
-1182,nic,Nicaragua,2018,1,0,0
-1183,nld,Netherlands,2021,1,0,0
-1184,npl,Nepal,2000,1,0,0
-1185,npl,Nepal,2001,0,0,0
-1186,npl,Nepal,2002,3,0,0
-1187,npl,Nepal,2003,2,0,0
-1188,npl,Nepal,2004,1,0,0
-1189,npl,Nepal,2005,1,0,0
-1190,npl,Nepal,2006,0,0,0
-1191,npl,Nepal,2007,3,0,0
-1192,npl,Nepal,2008,1,0,0
-1193,npl,Nepal,2009,1,0,0
-1194,npl,Nepal,2010,3,0,0
-1195,npl,Nepal,2011,0,0,0
-1196,npl,Nepal,2012,1,0,0
-1197,pak,Pakistan,1994,2,0,0
-1198,pak,Pakistan,1995,0,0,0
-1199,pak,Pakistan,1996,0,0,0
-1200,pak,Pakistan,1997,1,0,0
-1201,pak,Pakistan,1998,1,0,0
-1202,pak,Pakistan,1999,1,0,0
-1203,pak,Pakistan,2000,1,0,0
-1204,pak,Pakistan,2001,1,0,0
-1205,pak,Pakistan,2002,2,0,0
-1206,pak,Pakistan,2003,1,0,0
-1207,pak,Pakistan,2004,1,0,0
-1208,pak,Pakistan,2005,2,0,0
-1209,pak,Pakistan,2006,3,0,0
-1210,pak,Pakistan,2007,5,0,0
-1211,pak,Pakistan,2008,6,0,0
-1212,pak,Pakistan,2009,8,0,0
-1213,pak,Pakistan,2010,11,0,0
-1214,pak,Pakistan,2011,11,0,0
-1215,pak,Pakistan,2012,9,0,0
-1216,pak,Pakistan,2013,8,0,0
-1217,pak,Pakistan,2014,7,0,0
-1218,pak,Pakistan,2015,2,0,0
-1219,pak,Pakistan,2016,3,0,0
-1220,pak,Pakistan,2017,3,0,0
-1221,pak,Pakistan,2018,2,0,0
-1222,pak,Pakistan,2019,2,0,0
-1223,pak,Pakistan,2020,1,0,0
-1224,pak,Pakistan,2021,3,0,0
-1225,pan,Panama,2011,1,0,0
-1226,per,Peru,1992,3,0,0
-1227,per,Peru,1993,1,0,0
-1228,per,Peru,1994,0,0,0
-1229,per,Peru,1995,0,0,0
-1230,per,Peru,1996,0,0,0
-1231,per,Peru,1997,1,0,0
-1232,per,Peru,1998,2,0,0
-1233,per,Peru,1999,0,0,0
-1234,per,Peru,2000,0,0,0
-1235,per,Peru,2001,0,0,0
-1236,per,Peru,2002,0,0,0
-1237,per,Peru,2003,0,0,0
-1238,per,Peru,2004,2,0,0
-1239,per,Peru,2005,0,0,0
-1240,per,Peru,2006,0,0,0
-1241,per,Peru,2007,1,0,0
-1242,per,Peru,2008,0,0,0
-1243,per,Peru,2009,0,0,0
-1244,per,Peru,2010,0,0,0
-1245,per,Peru,2011,3,0,0
-1246,per,Peru,2012,0,0,0
-1247,per,Peru,2013,1,0,0
-1248,per,Peru,2014,1,0,0
-1249,per,Peru,2015,0,0,0
-1250,per,Peru,2016,1,0,0
-1251,per,Peru,2017,0,0,0
-1252,per,Peru,2018,0,0,0
-1253,per,Peru,2019,1,0,0
-1254,phl,Philippines,1992,4,0,0
-1255,phl,Philippines,1993,3,0,0
-1256,phl,Philippines,1994,0,0,0
-1257,phl,Philippines,1995,0,0,0
-1258,phl,Philippines,1996,2,0,0
-1259,phl,Philippines,1997,1,0,0
-1260,phl,Philippines,1998,2,0,0
-1261,phl,Philippines,1999,0,0,0
-1262,phl,Philippines,2000,2,0,0
-1263,phl,Philippines,2001,4,0,0
-1264,phl,Philippines,2002,2,0,0
-1265,phl,Philippines,2003,6,0,0
-1266,phl,Philippines,2004,11,0,0
-1267,phl,Philippines,2005,8,0,0
-1268,phl,Philippines,2006,8,0,0
-1269,phl,Philippines,2007,3,0,0
-1270,phl,Philippines,2008,5,0,0
-1271,phl,Philippines,2009,38,0,0
-1272,phl,Philippines,2010,3,0,0
-1273,phl,Philippines,2011,5,0,0
-1274,phl,Philippines,2012,5,0,0
-1275,phl,Philippines,2013,9,0,0
-1276,phl,Philippines,2014,4,0,0
-1277,phl,Philippines,2015,7,0,0
-1278,phl,Philippines,2016,3,0,0
-1279,phl,Philippines,2017,3,0,0
-1280,phl,Philippines,2018,4,0,0
-1281,phl,Philippines,2019,3,0,0
-1282,phl,Philippines,2020,4,0,0
-1283,phl,Philippines,2021,3,0,0
-1284,phl,Philippines,2022,5,0,0
-1285,phl,Philippines,2023,2,0,0
-1286,png,Papua New Guinea,1992,1,0,0
-1287,pol,Poland,1992,1,0,0
-1288,pol,Poland,1993,0,0,0
-1289,pol,Poland,1994,0,0,0
-1290,pol,Poland,1995,0,0,0
-1291,pol,Poland,1996,0,0,0
-1292,pol,Poland,1997,0,0,0
-1293,pol,Poland,1998,0,0,0
-1294,pol,Poland,1999,0,0,0
-1295,pol,Poland,2000,0,0,0
-1296,pol,Poland,2001,0,0,0
-1297,pol,Poland,2002,0,0,0
-1298,pol,Poland,2003,0,0,0
-1299,pol,Poland,2004,0,0,0
-1300,pol,Poland,2005,0,0,0
-1301,pol,Poland,2006,0,0,0
-1302,pol,Poland,2007,0,0,0
-1303,pol,Poland,2008,0,0,0
-1304,pol,Poland,2009,0,0,0
-1305,pol,Poland,2010,0,0,0
-1306,pol,Poland,2011,0,0,0
-1307,pol,Poland,2012,0,0,0
-1308,pol,Poland,2013,0,0,0
-1309,pol,Poland,2014,0,0,0
-1310,pol,Poland,2015,1,0,0
-1311,pry,Paraguay,2001,1,0,0
-1312,pry,Paraguay,2002,0,0,0
-1313,pry,Paraguay,2003,0,0,0
-1314,pry,Paraguay,2004,0,0,0
-1315,pry,Paraguay,2005,0,0,0
-1316,pry,Paraguay,2006,0,0,0
-1317,pry,Paraguay,2007,1,0,0
-1318,pry,Paraguay,2008,0,0,0
-1319,pry,Paraguay,2009,0,0,0
-1320,pry,Paraguay,2010,0,0,0
-1321,pry,Paraguay,2011,1,0,0
-1322,pry,Paraguay,2012,0,0,0
-1323,pry,Paraguay,2013,0,0,0
-1324,pry,Paraguay,2014,3,0,0
-1325,pry,Paraguay,2015,0,0,0
-1326,pry,Paraguay,2016,0,0,0
-1327,pry,Paraguay,2017,1,0,0
-1328,pry,Paraguay,2018,0,0,0
-1329,pry,Paraguay,2019,0,0,0
-1330,pry,Paraguay,2020,1,0,0
-1331,pry,Paraguay,2021,0,0,0
-1332,pry,Paraguay,2022,1,0,0
-1333,pry,Paraguay,2023,1,0,0
-1334,rus,Russia,1993,8,0,0
-1335,rus,Russia,1994,5,0,0
-1336,rus,Russia,1995,11,0,3
-1337,rus,Russia,1996,7,0,6
-1338,rus,Russia,1997,1,0,6
-1339,rus,Russia,1998,3,0,6
-1340,rus,Russia,1999,5,0,6
-1341,rus,Russia,2000,7,0,6
-1342,rus,Russia,2001,2,0,6
-1343,rus,Russia,2002,4,0,6
-1344,rus,Russia,2003,3,0,7
-1345,rus,Russia,2004,2,0,7
-1346,rus,Russia,2005,2,0,7
-1347,rus,Russia,2006,5,0,7
-1348,rus,Russia,2007,2,0,7
-1349,rus,Russia,2008,4,0,7
-1350,rus,Russia,2009,5,0,7
-1351,rus,Russia,2010,0,0,7
-1352,rus,Russia,2011,1,0,7
-1353,rus,Russia,2012,1,0,7
-1354,rus,Russia,2013,2,0,7
-1355,rus,Russia,2014,0,0,7
-1356,rus,Russia,2015,0,0,7
-1357,rus,Russia,2016,0,0,7
-1358,rus,Russia,2017,2,0,7
-1359,rus,Russia,2018,1,0,7
-1360,rus,Russia,2019,0,0,7
-1361,rus,Russia,2020,0,0,7
-1362,rus,Russia,2021,0,0,7
-1363,rus,Russia,2022,0,0,7
-1364,rus,Russia,2023,0,0,7
-1365,rwa,Rwanda,1993,1,0,0
-1366,rwa,Rwanda,1994,20,0,0
-1367,rwa,Rwanda,1995,0,0,1
-1368,rwa,Rwanda,1996,0,0,1
-1369,rwa,Rwanda,1997,0,0,1
-1370,rwa,Rwanda,1998,1,0,2
-1371,rwa,Rwanda,1999,0,0,2
-1372,rwa,Rwanda,2000,0,0,2
-1373,rwa,Rwanda,2001,0,0,2
-1374,rwa,Rwanda,2002,0,0,2
-1375,rwa,Rwanda,2003,0,0,2
-1376,rwa,Rwanda,2004,0,0,2
-1377,rwa,Rwanda,2005,0,0,2
-1378,rwa,Rwanda,2006,0,0,2
-1379,rwa,Rwanda,2007,0,0,2
-1380,rwa,Rwanda,2008,0,0,2
-1381,rwa,Rwanda,2009,0,0,2
-1382,rwa,Rwanda,2010,1,0,2
-1383,rwa,Rwanda,2011,0,0,2
-1384,rwa,Rwanda,2012,0,0,2
-1385,rwa,Rwanda,2013,0,0,2
-1386,rwa,Rwanda,2014,0,0,2
-1387,rwa,Rwanda,2015,0,0,2
-1388,rwa,Rwanda,2016,0,0,2
-1389,rwa,Rwanda,2017,0,0,2
-1390,rwa,Rwanda,2018,0,0,2
-1391,rwa,Rwanda,2019,0,0,2
-1392,rwa,Rwanda,2020,0,0,2
-1393,rwa,Rwanda,2021,0,0,2
-1394,rwa,Rwanda,2022,0,0,2
-1395,rwa,Rwanda,2023,1,0,2
-1396,sau,Saudi Arabia,2004,1,0,0
-1397,sau,Saudi Arabia,2005,0,0,0
-1398,sau,Saudi Arabia,2006,0,0,0
-1399,sau,Saudi Arabia,2007,0,0,0
-1400,sau,Saudi Arabia,2008,0,0,0
-1401,sau,Saudi Arabia,2009,0,0,0
-1402,sau,Saudi Arabia,2010,0,0,0
-1403,sau,Saudi Arabia,2011,0,0,0
-1404,sau,Saudi Arabia,2012,0,0,0
-1405,sau,Saudi Arabia,2013,0,0,0
-1406,sau,Saudi Arabia,2014,0,0,0
-1407,sau,Saudi Arabia,2015,0,0,0
-1408,sau,Saudi Arabia,2016,0,0,0
-1409,sau,Saudi Arabia,2017,0,0,0
-1410,sau,Saudi Arabia,2018,1,0,0
-1411,sdn,Sudan,1992,1,0,0
-1412,sdn,Sudan,1993,0,0,0
-1413,sdn,Sudan,1994,0,0,0
-1414,sdn,Sudan,1995,0,0,0
-1415,sdn,Sudan,1996,0,0,0
-1416,sdn,Sudan,1997,0,0,0
-1417,sdn,Sudan,1998,0,0,0
-1418,sdn,Sudan,1999,0,0,0
-1419,sdn,Sudan,2000,0,0,0
-1420,sdn,Sudan,2001,0,0,0
-1421,sdn,Sudan,2002,0,0,0
-1422,sdn,Sudan,2003,0,0,0
-1423,sdn,Sudan,2004,0,0,0
-1424,sdn,Sudan,2005,0,0,0
-1425,sdn,Sudan,2006,1,0,0
-1426,sdn,Sudan,2007,0,0,0
-1427,sdn,Sudan,2008,0,0,0
-1428,sdn,Sudan,2009,0,0,0
-1429,sdn,Sudan,2010,0,0,0
-1430,sdn,Sudan,2011,0,0,0
-1431,sdn,Sudan,2012,0,0,0
-1432,sdn,Sudan,2013,0,0,0
-1433,sdn,Sudan,2014,0,0,0
-1434,sdn,Sudan,2015,0,0,0
-1435,sdn,Sudan,2016,0,0,0
-1436,sdn,Sudan,2017,0,0,0
-1437,sdn,Sudan,2018,0,0,0
-1438,sdn,Sudan,2019,0,0,0
-1439,sdn,Sudan,2020,0,0,0
-1440,sdn,Sudan,2021,0,0,0
-1441,sdn,Sudan,2022,0,0,0
-1442,sdn,Sudan,2023,1,0,0
-1443,sle,Sierra Leone,1997,1,0,0
-1444,sle,Sierra Leone,1998,1,0,0
-1445,sle,Sierra Leone,1999,10,0,0
-1446,sle,Sierra Leone,2000,3,0,0
-1447,sle,Sierra Leone,2001,0,0,0
-1448,sle,Sierra Leone,2002,0,0,0
-1449,sle,Sierra Leone,2003,0,0,0
-1450,sle,Sierra Leone,2004,0,0,0
-1451,sle,Sierra Leone,2005,1,0,0
-1452,sle,Sierra Leone,2006,0,0,0
-1453,sle,Sierra Leone,2007,0,0,0
-1454,sle,Sierra Leone,2008,0,0,0
-1455,sle,Sierra Leone,2009,0,0,0
-1456,sle,Sierra Leone,2010,0,0,0
-1457,sle,Sierra Leone,2011,1,0,0
-1458,sle,Sierra Leone,2012,0,0,0
-1459,sle,Sierra Leone,2013,0,0,0
-1460,sle,Sierra Leone,2014,0,0,0
-1461,sle,Sierra Leone,2015,0,0,0
-1462,sle,Sierra Leone,2016,0,0,0
-1463,sle,Sierra Leone,2017,0,0,0
-1464,sle,Sierra Leone,2018,1,0,0
-1465,slv,El Salvador,1993,1,0,0
-1466,slv,El Salvador,1994,0,0,0
-1467,slv,El Salvador,1995,0,0,0
-1468,slv,El Salvador,1996,0,0,0
-1469,slv,El Salvador,1997,1,0,0
-1470,slv,El Salvador,1998,0,0,0
-1471,slv,El Salvador,1999,0,0,0
-1472,slv,El Salvador,2000,0,0,0
-1473,slv,El Salvador,2001,0,0,0
-1474,slv,El Salvador,2002,0,0,0
-1475,slv,El Salvador,2003,0,0,0
-1476,slv,El Salvador,2004,0,0,0
-1477,slv,El Salvador,2005,0,0,0
-1478,slv,El Salvador,2006,0,0,0
-1479,slv,El Salvador,2007,1,0,0
-1480,slv,El Salvador,2008,0,0,0
-1481,slv,El Salvador,2009,1,0,0
-1482,slv,El Salvador,2010,0,0,0
-1483,slv,El Salvador,2011,1,0,0
-1484,slv,El Salvador,2012,0,0,0
-1485,slv,El Salvador,2013,0,0,0
-1486,slv,El Salvador,2014,0,0,0
-1487,slv,El Salvador,2015,0,0,0
-1488,slv,El Salvador,2016,1,0,0
-1489,som,Somalia,1993,5,0,0
-1490,som,Somalia,1994,3,0,0
-1491,som,Somalia,1995,1,0,0
-1492,som,Somalia,1996,0,0,0
-1493,som,Somalia,1997,0,0,0
-1494,som,Somalia,1998,0,0,0
-1495,som,Somalia,1999,0,0,0
-1496,som,Somalia,2000,1,0,0
-1497,som,Somalia,2001,0,0,0
-1498,som,Somalia,2002,0,0,0
-1499,som,Somalia,2003,1,0,0
-1500,som,Somalia,2004,0,0,0
-1501,som,Somalia,2005,2,0,0
-1502,som,Somalia,2006,1,0,0
-1503,som,Somalia,2007,8,0,0
-1504,som,Somalia,2008,2,0,0
-1505,som,Somalia,2009,9,0,0
-1506,som,Somalia,2010,3,0,0
-1507,som,Somalia,2011,3,0,0
-1508,som,Somalia,2012,14,0,0
-1509,som,Somalia,2013,5,0,0
-1510,som,Somalia,2014,4,0,0
-1511,som,Somalia,2015,3,0,0
-1512,som,Somalia,2016,3,0,0
-1513,som,Somalia,2017,3,0,0
-1514,som,Somalia,2018,7,0,0
-1515,som,Somalia,2019,2,0,0
-1516,som,Somalia,2020,1,0,0
-1517,som,Somalia,2021,2,0,0
-1518,som,Somalia,2022,2,0,0
-1519,som,Somalia,2023,1,0,0
-1520,srb,Serbia,1994,1,0,0
-1521,srb,Serbia,1995,0,0,0
-1522,srb,Serbia,1996,0,0,0
-1523,srb,Serbia,1997,0,0,0
-1524,srb,Serbia,1998,0,0,0
-1525,srb,Serbia,1999,0,0,0
-1526,srb,Serbia,2000,0,0,0
-1527,srb,Serbia,2001,0,0,0
-1528,srb,Serbia,2002,0,0,0
-1529,srb,Serbia,2003,0,0,0
-1530,srb,Serbia,2004,0,0,0
-1531,srb,Serbia,2005,1,0,0
-1532,ssd,South Sudan,2012,1,0,0
-1533,ssd,South Sudan,2013,0,0,0
-1534,ssd,South Sudan,2014,0,0,0
-1535,ssd,South Sudan,2015,7,0,0
-1536,ssd,South Sudan,2016,1,0,0
-1537,ssd,South Sudan,2017,1,0,0
-1538,svk,Slovak Republic,2018,1,0,0
-1539,syr,Syria,2011,2,0,0
-1540,syr,Syria,2012,37,0,4
-1541,syr,Syria,2013,32,0,6
-1542,syr,Syria,2014,19,0,7
-1543,syr,Syria,2015,16,0,9
-1544,syr,Syria,2016,18,0,9
-1545,syr,Syria,2017,10,0,9
-1546,syr,Syria,2018,9,0,9
-1547,syr,Syria,2019,7,0,8
-1548,syr,Syria,2020,4,0,8
-1549,syr,Syria,2021,0,0,8
-1550,syr,Syria,2022,1,0,8
-1551,syr,Syria,2023,0,0,8
-1552,tcd,Chad,1992,3,0,0
-1553,tcd,Chad,1993,0,0,0
-1554,tcd,Chad,1994,0,0,0
-1555,tcd,Chad,1995,0,0,0
-1556,tcd,Chad,1996,0,0,0
-1557,tcd,Chad,1997,0,0,0
-1558,tcd,Chad,1998,0,0,0
-1559,tcd,Chad,1999,0,0,0
-1560,tcd,Chad,2000,0,0,0
-1561,tcd,Chad,2001,0,0,0
-1562,tcd,Chad,2002,0,0,0
-1563,tcd,Chad,2003,0,0,0
-1564,tcd,Chad,2004,0,0,0
-1565,tcd,Chad,2005,0,0,0
-1566,tcd,Chad,2006,0,0,0
-1567,tcd,Chad,2007,0,0,0
-1568,tcd,Chad,2008,0,0,0
-1569,tcd,Chad,2009,0,0,0
-1570,tcd,Chad,2010,0,0,0
-1571,tcd,Chad,2011,0,0,0
-1572,tcd,Chad,2012,0,0,0
-1573,tcd,Chad,2013,0,0,0
-1574,tcd,Chad,2014,0,0,0
-1575,tcd,Chad,2015,0,0,0
-1576,tcd,Chad,2016,0,0,0
-1577,tcd,Chad,2017,0,0,0
-1578,tcd,Chad,2018,0,0,0
-1579,tcd,Chad,2019,1,0,0
-1580,tcd,Chad,2020,0,0,0
-1581,tcd,Chad,2021,0,0,0
-1582,tcd,Chad,2022,2,0,0
-1583,tha,Thailand,1998,1,0,0
-1584,tha,Thailand,1999,0,0,0
-1585,tha,Thailand,2000,0,0,0
-1586,tha,Thailand,2001,5,0,0
-1587,tha,Thailand,2002,0,0,0
-1588,tha,Thailand,2003,1,0,0
-1589,tha,Thailand,2004,0,0,0
-1590,tha,Thailand,2005,2,0,0
-1591,tha,Thailand,2006,0,0,0
-1592,tha,Thailand,2007,0,0,0
-1593,tha,Thailand,2008,3,0,0
-1594,tha,Thailand,2009,0,0,0
-1595,tha,Thailand,2010,2,0,0
-1596,tha,Thailand,2011,1,0,0
-1597,tha,Thailand,2012,1,0,0
-1598,tjk,Tajikistan,1992,10,0,0
-1599,tjk,Tajikistan,1993,12,0,0
-1600,tjk,Tajikistan,1994,4,0,0
-1601,tjk,Tajikistan,1995,1,0,0
-1602,tjk,Tajikistan,1996,1,0,0
-1603,tjk,Tajikistan,1997,0,0,0
-1604,tjk,Tajikistan,1998,0,0,0
-1605,tjk,Tajikistan,1999,1,0,0
-1606,tkm,Turkmenistan,2006,1,0,0
-1607,tls,Timor-Leste,1999,2,0,0
-1608,tun,Tunisia,2011,1,0,0
-1609,tur,Turkey,1992,11,0,0
-1610,tur,Turkey,1993,4,0,0
-1611,tur,Turkey,1994,2,0,0
-1612,tur,Turkey,1995,1,0,0
-1613,tur,Turkey,1996,1,0,0
-1614,tur,Turkey,1997,0,0,0
-1615,tur,Turkey,1998,0,0,0
-1616,tur,Turkey,1999,1,0,0
-1617,tur,Turkey,2000,0,0,0
-1618,tur,Turkey,2001,0,0,0
-1619,tur,Turkey,2002,0,0,0
-1620,tur,Turkey,2003,0,0,0
-1621,tur,Turkey,2004,0,0,0
-1622,tur,Turkey,2005,0,0,0
-1623,tur,Turkey,2006,0,0,0
-1624,tur,Turkey,2007,1,0,0
-1625,tur,Turkey,2008,0,0,0
-1626,tur,Turkey,2009,1,0,0
-1627,tur,Turkey,2010,1,0,0
-1628,tur,Turkey,2011,0,0,0
-1629,tur,Turkey,2012,0,0,0
-1630,tur,Turkey,2013,0,0,0
-1631,tur,Turkey,2014,1,0,0
-1632,tur,Turkey,2015,3,0,0
-1633,tur,Turkey,2016,2,0,0
-1634,tur,Turkey,2017,2,0,0
-1635,tur,Turkey,2018,0,0,0
-1636,tur,Turkey,2019,0,0,0
-1637,tur,Turkey,2020,0,0,0
-1638,tur,Turkey,2021,0,0,0
-1639,tur,Turkey,2022,1,0,0
-1640,tza,Tanzania,2012,1,0,0
-1641,tza,Tanzania,2013,1,0,0
-1642,tza,Tanzania,2017,0,0,1
-1643,tza,Tanzania,2018,0,0,1
-1644,tza,Tanzania,2019,0,0,1
-1645,tza,Tanzania,2020,0,0,1
-1646,tza,Tanzania,2021,0,0,1
-1647,tza,Tanzania,2022,0,0,1
-1648,tza,Tanzania,2023,0,0,1
-1649,uga,Uganda,1995,1,0,0
-1650,uga,Uganda,1996,0,0,0
-1651,uga,Uganda,1997,0,0,0
-1652,uga,Uganda,1998,0,0,0
-1653,uga,Uganda,1999,0,0,0
-1654,uga,Uganda,2000,0,0,0
-1655,uga,Uganda,2001,0,0,0
-1656,uga,Uganda,2002,1,0,0
-1657,uga,Uganda,2003,0,0,0
-1658,uga,Uganda,2004,0,0,0
-1659,uga,Uganda,2005,0,0,0
-1660,uga,Uganda,2006,0,0,0
-1661,uga,Uganda,2007,0,0,0
-1662,uga,Uganda,2008,0,0,0
-1663,uga,Uganda,2009,0,0,0
-1664,uga,Uganda,2010,2,0,0
-1665,uga,Uganda,2011,1,0,0
-1666,ukr,Ukraine,1995,2,0,0
-1667,ukr,Ukraine,1996,1,0,0
-1668,ukr,Ukraine,1997,2,0,0
-1669,ukr,Ukraine,1998,0,0,0
-1670,ukr,Ukraine,1999,0,0,0
-1671,ukr,Ukraine,2000,2,0,0
-1672,ukr,Ukraine,2001,2,0,0
-1673,ukr,Ukraine,2002,0,0,0
-1674,ukr,Ukraine,2003,0,0,0
-1675,ukr,Ukraine,2004,1,0,0
-1676,ukr,Ukraine,2005,0,0,0
-1677,ukr,Ukraine,2006,0,0,0
-1678,ukr,Ukraine,2007,0,0,0
-1679,ukr,Ukraine,2008,0,0,0
-1680,ukr,Ukraine,2009,0,0,0
-1681,ukr,Ukraine,2010,0,0,1
-1682,ukr,Ukraine,2011,0,0,1
-1683,ukr,Ukraine,2012,0,0,1
-1684,ukr,Ukraine,2013,0,0,1
-1685,ukr,Ukraine,2014,7,0,1
-1686,ukr,Ukraine,2015,1,0,1
-1687,ukr,Ukraine,2016,1,0,1
-1688,ukr,Ukraine,2017,0,0,1
-1689,ukr,Ukraine,2018,0,0,1
-1690,ukr,Ukraine,2019,1,0,1
-1691,ukr,Ukraine,2020,0,0,1
-1692,ukr,Ukraine,2021,0,0,1
-1693,ukr,Ukraine,2022,15,0,1
-1694,ukr,Ukraine,2023,2,0,1
-1695,ury,Uruguay,2000,1,0,0
-1696,usa,United States,1992,1,0,0
-1697,usa,United States,1993,1,0,0
-1698,usa,United States,1994,0,0,0
-1699,usa,United States,1995,0,0,0
-1700,usa,United States,1996,0,0,0
-1701,usa,United States,1997,0,0,0
-1702,usa,United States,1998,0,0,0
-1703,usa,United States,1999,0,0,0
-1704,usa,United States,2000,1,0,0
-1705,usa,United States,2001,2,0,0
-1706,usa,United States,2002,0,0,0
-1707,usa,United States,2003,0,0,0
-1708,usa,United States,2004,0,0,0
-1709,usa,United States,2005,0,0,0
-1710,usa,United States,2006,0,0,0
-1711,usa,United States,2007,1,0,0
-1712,usa,United States,2008,0,0,0
-1713,usa,United States,2009,0,0,0
-1714,usa,United States,2010,0,0,0
-1715,usa,United States,2011,0,0,0
-1716,usa,United States,2012,0,0,0
-1717,usa,United States,2013,0,0,0
-1718,usa,United States,2014,0,0,0
-1719,usa,United States,2015,2,0,0
-1720,usa,United States,2016,1,0,0
-1721,usa,United States,2017,0,0,0
-1722,usa,United States,2018,6,0,0
-1723,usa,United States,2019,0,0,0
-1724,usa,United States,2020,0,0,0
-1725,usa,United States,2021,0,0,0
-1726,usa,United States,2022,1,0,0
-1727,usa,United States,2023,1,0,0
-1728,uzb,Uzbekistan,1996,1,0,0
-1729,ven,Venezuela,1992,1,0,0
-1730,ven,Venezuela,1993,1,0,0
-1731,ven,Venezuela,1994,0,0,0
-1732,ven,Venezuela,1995,0,0,0
-1733,ven,Venezuela,1996,0,0,0
-1734,ven,Venezuela,1997,0,0,0
-1735,ven,Venezuela,1998,0,0,0
-1736,ven,Venezuela,1999,0,0,0
-1737,ven,Venezuela,2000,0,0,0
-1738,ven,Venezuela,2001,0,0,0
-1739,ven,Venezuela,2002,1,0,0
-1740,ven,Venezuela,2003,0,0,0
-1741,ven,Venezuela,2004,1,0,0
-1742,ven,Venezuela,2005,0,0,0
-1743,ven,Venezuela,2006,2,0,0
-1744,ven,Venezuela,2007,0,0,0
-1745,ven,Venezuela,2008,1,0,0
-1746,ven,Venezuela,2009,1,0,0
-1747,ven,Venezuela,2010,0,0,0
-1748,ven,Venezuela,2011,1,0,0
-1749,ven,Venezuela,2012,0,0,0
-1750,ven,Venezuela,2013,0,0,0
-1751,ven,Venezuela,2014,0,0,0
-1752,ven,Venezuela,2015,0,0,0
-1753,ven,Venezuela,2016,0,0,0
-1754,ven,Venezuela,2017,0,0,0
-1755,ven,Venezuela,2018,0,0,0
-1756,ven,Venezuela,2019,0,0,0
-1757,ven,Venezuela,2020,1,0,0
-1758,vnm,Vietnam,2011,1,0,0
-1759,yem,Yemen,2010,1,0,0
-1760,yem,Yemen,2011,3,0,0
-1761,yem,Yemen,2012,0,0,0
-1762,yem,Yemen,2013,0,0,0
-1763,yem,Yemen,2014,2,0,0
-1764,yem,Yemen,2015,8,0,1
-1765,yem,Yemen,2016,6,0,1
-1766,yem,Yemen,2017,2,0,1
-1767,yem,Yemen,2018,8,0,1
-1768,yem,Yemen,2019,1,0,1
-1769,yem,Yemen,2020,2,0,1
-1770,yem,Yemen,2021,1,0,1
-1771,yem,Yemen,2022,1,0,1
-1772,yem,Yemen,2023,0,0,1
-1773,zaf,South Africa,1993,1,0,0
-1774,zaf,South Africa,1994,2,0,0
-1775,zaf,South Africa,1995,0,0,0
-1776,zaf,South Africa,1996,0,0,0
-1777,zaf,South Africa,1997,0,0,0
-1778,zaf,South Africa,1998,0,0,0
-1779,zaf,South Africa,1999,0,0,0
-1780,zaf,South Africa,2000,0,0,0
-1781,zaf,South Africa,2001,0,0,0
-1782,zaf,South Africa,2002,0,0,0
-1783,zaf,South Africa,2003,0,0,0
-1784,zaf,South Africa,2004,0,0,0
-1785,zaf,South Africa,2005,0,0,0
-1786,zaf,South Africa,2006,0,0,0
-1787,zaf,South Africa,2007,0,0,0
-1788,zaf,South Africa,2008,0,0,0
-1789,zaf,South Africa,2009,0,0,0
-1790,zaf,South Africa,2010,0,0,0
-1791,zaf,South Africa,2011,0,0,0
-1792,zaf,South Africa,2012,0,0,0
-1793,zaf,South Africa,2013,0,0,0
-1794,zaf,South Africa,2014,1,0,0
-1795,zaf,South Africa,2015,0,0,0
-1796,zaf,South Africa,2016,0,0,0
-1797,zaf,South Africa,2017,0,0,0
-1798,zaf,South Africa,2018,0,0,0
-1799,zaf,South Africa,2019,1,0,0
-1800,zmb,Zambia,2019,1,0,0
-1801,zwe,Zimbabwe,2007,1,0,0
-1802,,,,#REF!,#REF!,#REF!
-1803,,,,#REF!,#REF!,#REF!
-1804,,,,#REF!,#REF!,#REF!
-1805,,,,#REF!,#REF!,#REF!
-1806,,,,#REF!,#REF!,#REF!
-1807,,,,#REF!,#REF!,#REF!
-1808,,,,#REF!,#REF!,#REF!
-1809,,,,#REF!,#REF!,#REF!
-1810,,,,#REF!,#REF!,#REF!
-1811,,,,#REF!,#REF!,#REF!
-1812,,,,#REF!,#REF!,#REF!
-1813,,,,#REF!,#REF!,#REF!
-1814,,,,#REF!,#REF!,#REF!
-1815,,,,#REF!,#REF!,#REF!
-1816,,,,#REF!,#REF!,#REF!
-1817,,,,#REF!,#REF!,#REF!
-1818,,,,#REF!,#REF!,#REF!
-1819,,,,#REF!,#REF!,#REF!
-1820,,,,#REF!,#REF!,#REF!
-1821,,,,#REF!,#REF!,#REF!
-1822,,,,#REF!,#REF!,#REF!
-1823,,,,#REF!,#REF!,#REF!
-1824,,,,#REF!,#REF!,#REF!
-1825,,,,#REF!,#REF!,#REF!
-1826,,,,#REF!,#REF!,#REF!
-1827,,,,#REF!,#REF!,#REF!
-1828,,,,#REF!,#REF!,#REF!
-1829,,,,#REF!,#REF!,#REF!
-1830,,,,#REF!,#REF!,#REF!
-1831,,,,#REF!,#REF!,#REF!
-1832,,,,#REF!,#REF!,#REF!
-1833,,,,#REF!,#REF!,#REF!
-1834,,,,#REF!,#REF!,#REF!
-1835,,,,#REF!,#REF!,#REF!
-1836,,,,#REF!,#REF!,#REF!
-1837,,,,#REF!,#REF!,#REF!
-1838,,,,#REF!,#REF!,#REF!
-1839,,,,#REF!,#REF!,#REF!
-1840,,,,#REF!,#REF!,#REF!
-1841,,,,#REF!,#REF!,#REF!
-1842,,,,#REF!,#REF!,#REF!
-1843,,,,#REF!,#REF!,#REF!
-1844,,,,#REF!,#REF!,#REF!
-1845,,,,#REF!,#REF!,#REF!
-1846,,,,#REF!,#REF!,#REF!
-1847,,,,#REF!,#REF!,#REF!
-1848,,,,#REF!,#REF!,#REF!
-1849,,,,#REF!,#REF!,#REF!
-1850,,,,#REF!,#REF!,#REF!
-1851,,,,#REF!,#REF!,#REF!
-1852,,,,#REF!,#REF!,#REF!
-1853,,,,#REF!,#REF!,#REF!
-1854,,,,#REF!,#REF!,#REF!
-1855,,,,#REF!,#REF!,#REF!
-1856,,,,#REF!,#REF!,#REF!
-1857,,,,#REF!,#REF!,#REF!
-1858,,,,#REF!,#REF!,#REF!
-1859,,,,#REF!,#REF!,#REF!
-1860,,,,#REF!,#REF!,#REF!
-1861,,,,#REF!,#REF!,#REF!
-1862,,,,#REF!,#REF!,#REF!
-1863,,,,#REF!,#REF!,#REF!
-1864,,,,#REF!,#REF!,#REF!
-1865,,,,#REF!,#REF!,#REF!
-1866,,,,#REF!,#REF!,#REF!
-1867,,,,#REF!,#REF!,#REF!
-1868,,,,#REF!,#REF!,#REF!
-1869,,,,#REF!,#REF!,#REF!
-1870,,,,#REF!,#REF!,#REF!
-1871,,,,#REF!,#REF!,#REF!
-1872,,,,#REF!,#REF!,#REF!
-1873,,,,#REF!,#REF!,#REF!
-1874,,,,#REF!,#REF!,#REF!
-1875,,,,#REF!,#REF!,#REF!
-1876,,,,#REF!,#REF!,#REF!
-1877,,,,#REF!,#REF!,#REF!
-1878,,,,#REF!,#REF!,#REF!
-1879,,,,#REF!,#REF!,#REF!
-1880,,,,#REF!,#REF!,#REF!
-1881,,,,#REF!,#REF!,#REF!
-1882,,,,#REF!,#REF!,#REF!
-1883,,,,#REF!,#REF!,#REF!
-1884,,,,#REF!,#REF!,#REF!
-1885,,,,#REF!,#REF!,#REF!
-1886,,,,#REF!,#REF!,#REF!
-1887,,,,#REF!,#REF!,#REF!
-1888,,,,#REF!,#REF!,#REF!
-1889,,,,#REF!,#REF!,#REF!
-1890,,,,#REF!,#REF!,#REF!
-1891,,,,#REF!,#REF!,#REF!
-1892,,,,#REF!,#REF!,#REF!
-1893,,,,#REF!,#REF!,#REF!
-1894,,,,#REF!,#REF!,#REF!
-1895,,,,#REF!,#REF!,#REF!
-1896,,,,#REF!,#REF!,#REF!
-1897,,,,#REF!,#REF!,#REF!
-1898,,,,#REF!,#REF!,#REF!
-1899,,,,#REF!,#REF!,#REF!
-1900,,,,#REF!,#REF!,#REF!
-1901,,,,#REF!,#REF!,#REF!
-1902,,,,#REF!,#REF!,#REF!
-1903,,,,#REF!,#REF!,#REF!
-1904,,,,#REF!,#REF!,#REF!
-1905,,,,#REF!,#REF!,#REF!
-1906,,,,#REF!,#REF!,#REF!
-1907,,,,#REF!,#REF!,#REF!
-1908,,,,#REF!,#REF!,#REF!
-1909,,,,#REF!,#REF!,#REF!
-1910,,,,#REF!,#REF!,#REF!
-1911,,,,#REF!,#REF!,#REF!
-1912,,,,#REF!,#REF!,#REF!
-1913,,,,#REF!,#REF!,#REF!
-1914,,,,#REF!,#REF!,#REF!
-1915,,,,#REF!,#REF!,#REF!
-1916,,,,#REF!,#REF!,#REF!
-1917,,,,#REF!,#REF!,#REF!
-1918,,,,#REF!,#REF!,#REF!
-1919,,,,#REF!,#REF!,#REF!
-1920,,,,#REF!,#REF!,#REF!
-1921,,,,#REF!,#REF!,#REF!
-1922,,,,#REF!,#REF!,#REF!
-1923,,,,#REF!,#REF!,#REF!
-1924,,,,#REF!,#REF!,#REF!
-1925,,,,#REF!,#REF!,#REF!
-1926,,,,#REF!,#REF!,#REF!
-1927,,,,#REF!,#REF!,#REF!
-1928,,,,#REF!,#REF!,#REF!
-1929,,,,#REF!,#REF!,#REF!
-1930,,,,#REF!,#REF!,#REF!
-1931,,,,#REF!,#REF!,#REF!
-1932,,,,#REF!,#REF!,#REF!
-1933,,,,#REF!,#REF!,#REF!
-1934,,,,#REF!,#REF!,#REF!
-1935,,,,#REF!,#REF!,#REF!
-1936,,,,#REF!,#REF!,#REF!
-1937,,,,#REF!,#REF!,#REF!
-1938,,,,#REF!,#REF!,#REF!
-1939,,,,#REF!,#REF!,#REF!
-1940,,,,#REF!,#REF!,#REF!
-1941,,,,#REF!,#REF!,#REF!
-1942,,,,#REF!,#REF!,#REF!
-1943,,,,#REF!,#REF!,#REF!
-1944,,,,#REF!,#REF!,#REF!
-1945,,,,#REF!,#REF!,#REF!
-1946,,,,#REF!,#REF!,#REF!
-1947,,,,#REF!,#REF!,#REF!
-1948,,,,#REF!,#REF!,#REF!
-1949,,,,#REF!,#REF!,#REF!
-1950,,,,#REF!,#REF!,#REF!
-1951,,,,#REF!,#REF!,#REF!
-1952,,,,#REF!,#REF!,#REF!
-1953,,,,#REF!,#REF!,#REF!
-1954,,,,#REF!,#REF!,#REF!
-1955,,,,#REF!,#REF!,#REF!
-1956,,,,#REF!,#REF!,#REF!
-1957,,,,#REF!,#REF!,#REF!
-1958,,,,#REF!,#REF!,#REF!
-1959,,,,#REF!,#REF!,#REF!
-1960,,,,#REF!,#REF!,#REF!
-1961,,,,#REF!,#REF!,#REF!
-1962,,,,#REF!,#REF!,#REF!
-1963,,,,#REF!,#REF!,#REF!
-1964,,,,#REF!,#REF!,#REF!
-1965,,,,#REF!,#REF!,#REF!
-1966,,,,#REF!,#REF!,#REF!
-1967,,,,#REF!,#REF!,#REF!
-1968,,,,#REF!,#REF!,#REF!
-1969,,,,#REF!,#REF!,#REF!
-1970,,,,#REF!,#REF!,#REF!
-1971,,,,#REF!,#REF!,#REF!
-1972,,,,#REF!,#REF!,#REF!
-1973,,,,#REF!,#REF!,#REF!
-1974,,,,#REF!,#REF!,#REF!
-1975,,,,#REF!,#REF!,#REF!
-1976,,,,#REF!,#REF!,#REF!
-1977,,,,#REF!,#REF!,#REF!
-1978,,,,#REF!,#REF!,#REF!
-1979,,,,#REF!,#REF!,#REF!
-1980,,,,#REF!,#REF!,#REF!
-1981,,,,#REF!,#REF!,#REF!
-1982,,,,#REF!,#REF!,#REF!
-1983,,,,#REF!,#REF!,#REF!
-1984,,,,#REF!,#REF!,#REF!
-1985,,,,#REF!,#REF!,#REF!
-1986,,,,#REF!,#REF!,#REF!
-1987,,,,#REF!,#REF!,#REF!
-1988,,,,#REF!,#REF!,#REF!
-1989,,,,#REF!,#REF!,#REF!
-1990,,,,#REF!,#REF!,#REF!
-1991,,,,#REF!,#REF!,#REF!
-1992,,,,#REF!,#REF!,#REF!
-1993,,,,#REF!,#REF!,#REF!
-1994,,,,#REF!,#REF!,#REF!
-1995,,,,#REF!,#REF!,#REF!
-1996,,,,#REF!,#REF!,#REF!
-1997,,,,#REF!,#REF!,#REF!
-1998,,,,#REF!,#REF!,#REF!
-1999,,,,#REF!,#REF!,#REF!
-2000,,,,#REF!,#REF!,#REF!
-2001,,,,#REF!,#REF!,#REF!
-2002,,,,#REF!,#REF!,#REF!
-2003,,,,#REF!,#REF!,#REF!
-2004,,,,#REF!,#REF!,#REF!
-2005,,,,#REF!,#REF!,#REF!
-2006,,,,#REF!,#REF!,#REF!
-2007,,,,#REF!,#REF!,#REF!
-2008,,,,#REF!,#REF!,#REF!
-2009,,,,#REF!,#REF!,#REF!
-2010,,,,#REF!,#REF!,#REF!
-2011,,,,#REF!,#REF!,#REF!
-2012,,,,#REF!,#REF!,#REF!
-2013,,,,#REF!,#REF!,#REF!
-2014,,,,#REF!,#REF!,#REF!
-2015,,,,#REF!,#REF!,#REF!
-2016,,,,#REF!,#REF!,#REF!
-2017,,,,#REF!,#REF!,#REF!
-2018,,,,#REF!,#REF!,#REF!
-2019,,,,#REF!,#REF!,#REF!
-2020,,,,#REF!,#REF!,#REF!
-2021,,,,#REF!,#REF!,#REF!
-2022,,,,#REF!,#REF!,#REF!
-2023,,,,#REF!,#REF!,#REF!
-2024,,,,#REF!,#REF!,#REF!
-2025,,,,#REF!,#REF!,#REF!
-2026,,,,#REF!,#REF!,#REF!
-2027,,,,#REF!,#REF!,#REF!
-2028,,,,#REF!,#REF!,#REF!
-2029,,,,#REF!,#REF!,#REF!
-2030,,,,#REF!,#REF!,#REF!
-2031,,,,#REF!,#REF!,#REF!
-2032,,,,#REF!,#REF!,#REF!
-2033,,,,#REF!,#REF!,#REF!
-2034,,,,#REF!,#REF!,#REF!
-2035,,,,#REF!,#REF!,#REF!
-2036,,,,#REF!,#REF!,#REF!
-2037,,,,#REF!,#REF!,#REF!
-2038,,,,#REF!,#REF!,#REF!
-2039,,,,#REF!,#REF!,#REF!
-2040,,,,#REF!,#REF!,#REF!
-2041,,,,#REF!,#REF!,#REF!
-2042,,,,#REF!,#REF!,#REF!
-2043,,,,#REF!,#REF!,#REF!
-2044,,,,#REF!,#REF!,#REF!
-2045,,,,#REF!,#REF!,#REF!
-2046,,,,#REF!,#REF!,#REF!
-2047,,,,#REF!,#REF!,#REF!
-2048,,,,#REF!,#REF!,#REF!
-2049,,,,#REF!,#REF!,#REF!
-2050,,,,#REF!,#REF!,#REF!
-2051,,,,#REF!,#REF!,#REF!
-2052,,,,#REF!,#REF!,#REF!
-2053,,,,#REF!,#REF!,#REF!
-2054,,,,#REF!,#REF!,#REF!
-2055,,,,#REF!,#REF!,#REF!
-2056,,,,#REF!,#REF!,#REF!
-2057,,,,#REF!,#REF!,#REF!
-2058,,,,#REF!,#REF!,#REF!
-2059,,,,#REF!,#REF!,#REF!
-2060,,,,#REF!,#REF!,#REF!
-2061,,,,#REF!,#REF!,#REF!
-2062,,,,#REF!,#REF!,#REF!
-2063,,,,#REF!,#REF!,#REF!
-2064,,,,#REF!,#REF!,#REF!
-2065,,,,#REF!,#REF!,#REF!
-2066,,,,#REF!,#REF!,#REF!
-2067,,,,#REF!,#REF!,#REF!
-2068,,,,#REF!,#REF!,#REF!
-2069,,,,#REF!,#REF!,#REF!
-2070,,,,#REF!,#REF!,#REF!
-2071,,,,#REF!,#REF!,#REF!
-2072,,,,#REF!,#REF!,#REF!
-2073,,,,#REF!,#REF!,#REF!
-2074,,,,#REF!,#REF!,#REF!
-2075,,,,#REF!,#REF!,#REF!
-2076,,,,#REF!,#REF!,#REF!
-2077,,,,#REF!,#REF!,#REF!
-2078,,,,#REF!,#REF!,#REF!
-2079,,,,#REF!,#REF!,#REF!
-2080,,,,#REF!,#REF!,#REF!
-2081,,,,#REF!,#REF!,#REF!
-2082,,,,#REF!,#REF!,#REF!
-2083,,,,#REF!,#REF!,#REF!
-2084,,,,#REF!,#REF!,#REF!
-2085,,,,#REF!,#REF!,#REF!
-2086,,,,#REF!,#REF!,#REF!
-2087,,,,#REF!,#REF!,#REF!
-2088,,,,#REF!,#REF!,#REF!
-2089,,,,#REF!,#REF!,#REF!
-2090,,,,#REF!,#REF!,#REF!
-2091,,,,#REF!,#REF!,#REF!
-2092,,,,#REF!,#REF!,#REF!
-2093,,,,#REF!,#REF!,#REF!
-2094,,,,#REF!,#REF!,#REF!
-2095,,,,#REF!,#REF!,#REF!
-2096,,,,#REF!,#REF!,#REF!
-2097,,,,#REF!,#REF!,#REF!
-2098,,,,#REF!,#REF!,#REF!
-2099,,,,#REF!,#REF!,#REF!
-2100,,,,#REF!,#REF!,#REF!
-2101,,,,#REF!,#REF!,#REF!
-2102,,,,#REF!,#REF!,#REF!
-2103,,,,#REF!,#REF!,#REF!
-2104,,,,#REF!,#REF!,#REF!
-2105,,,,#REF!,#REF!,#REF!
-2106,,,,#REF!,#REF!,#REF!
-2107,,,,#REF!,#REF!,#REF!
-2108,,,,#REF!,#REF!,#REF!
-2109,,,,#REF!,#REF!,#REF!
-2110,,,,#REF!,#REF!,#REF!
-2111,,,,#REF!,#REF!,#REF!
-2112,,,,#REF!,#REF!,#REF!
-2113,,,,#REF!,#REF!,#REF!
-2114,,,,#REF!,#REF!,#REF!
-2115,,,,#REF!,#REF!,#REF!
-2116,,,,#REF!,#REF!,#REF!
-2117,,,,#REF!,#REF!,#REF!
-2118,,,,#REF!,#REF!,#REF!
-2119,,,,#REF!,#REF!,#REF!
-2120,,,,#REF!,#REF!,#REF!
-2121,,,,#REF!,#REF!,#REF!
-2122,,,,#REF!,#REF!,#REF!
-2123,,,,#REF!,#REF!,#REF!
-2124,,,,#REF!,#REF!,#REF!
-2125,,,,#REF!,#REF!,#REF!
-2126,,,,#REF!,#REF!,#REF!
-2127,,,,#REF!,#REF!,#REF!
-2128,,,,#REF!,#REF!,#REF!
-2129,,,,#REF!,#REF!,#REF!
-2130,,,,#REF!,#REF!,#REF!
-2131,,,,#REF!,#REF!,#REF!
-2132,,,,#REF!,#REF!,#REF!
-2133,,,,#REF!,#REF!,#REF!
-2134,,,,#REF!,#REF!,#REF!
-2135,,,,#REF!,#REF!,#REF!
-2136,,,,#REF!,#REF!,#REF!
-2137,,,,#REF!,#REF!,#REF!
-2138,,,,#REF!,#REF!,#REF!
-2139,,,,#REF!,#REF!,#REF!
-2140,,,,#REF!,#REF!,#REF!
-2141,,,,#REF!,#REF!,#REF!
-2142,,,,#REF!,#REF!,#REF!
-2143,,,,#REF!,#REF!,#REF!
-2144,,,,#REF!,#REF!,#REF!
-2145,,,,#REF!,#REF!,#REF!
-2146,,,,#REF!,#REF!,#REF!
-2147,,,,#REF!,#REF!,#REF!
-2148,,,,#REF!,#REF!,#REF!
-2149,,,,#REF!,#REF!,#REF!
-2150,,,,#REF!,#REF!,#REF!
-2151,,,,#REF!,#REF!,#REF!
-2152,,,,#REF!,#REF!,#REF!
-2153,,,,#REF!,#REF!,#REF!
-2154,,,,#REF!,#REF!,#REF!
-2155,,,,#REF!,#REF!,#REF!
-2156,,,,#REF!,#REF!,#REF!
-2157,,,,#REF!,#REF!,#REF!
-2158,,,,#REF!,#REF!,#REF!
-2159,,,,#REF!,#REF!,#REF!
-2160,,,,#REF!,#REF!,#REF!
-2161,,,,#REF!,#REF!,#REF!
-2162,,,,#REF!,#REF!,#REF!
-2163,,,,#REF!,#REF!,#REF!
-2164,,,,#REF!,#REF!,#REF!
-2165,,,,#REF!,#REF!,#REF!
-2166,,,,#REF!,#REF!,#REF!
-2167,,,,#REF!,#REF!,#REF!
-2168,,,,#REF!,#REF!,#REF!
-2169,,,,#REF!,#REF!,#REF!
-2170,,,,#REF!,#REF!,#REF!
-2171,,,,#REF!,#REF!,#REF!
-2172,,,,#REF!,#REF!,#REF!
-2173,,,,#REF!,#REF!,#REF!
-2174,,,,#REF!,#REF!,#REF!
-2175,,,,#REF!,#REF!,#REF!
-2176,,,,#REF!,#REF!,#REF!
-2177,,,,#REF!,#REF!,#REF!
-2178,,,,#REF!,#REF!,#REF!
-2179,,,,#REF!,#REF!,#REF!
-2180,,,,#REF!,#REF!,#REF!
-2181,,,,#REF!,#REF!,#REF!
-2182,,,,#REF!,#REF!,#REF!
-2183,,,,#REF!,#REF!,#REF!
-2184,,,,#REF!,#REF!,#REF!
-2185,,,,#REF!,#REF!,#REF!
-2186,,,,#REF!,#REF!,#REF!
-2187,,,,#REF!,#REF!,#REF!
-2188,,,,#REF!,#REF!,#REF!
-2189,,,,#REF!,#REF!,#REF!
-2190,,,,#REF!,#REF!,#REF!
-2191,,,,#REF!,#REF!,#REF!
-2192,,,,#REF!,#REF!,#REF!
-2193,,,,#REF!,#REF!,#REF!
-2194,,,,#REF!,#REF!,#REF!
-2195,,,,#REF!,#REF!,#REF!
-2196,,,,#REF!,#REF!,#REF!
-2197,,,,#REF!,#REF!,#REF!
-2198,,,,#REF!,#REF!,#REF!
-2199,,,,#REF!,#REF!,#REF!
-2200,,,,#REF!,#REF!,#REF!
-2201,,,,#REF!,#REF!,#REF!
-2202,,,,#REF!,#REF!,#REF!
-2203,,,,#REF!,#REF!,#REF!
-2204,,,,#REF!,#REF!,#REF!
-2205,,,,#REF!,#REF!,#REF!
-2206,,,,#REF!,#REF!,#REF!
-2207,,,,#REF!,#REF!,#REF!
-2208,,,,#REF!,#REF!,#REF!
-2209,,,,#REF!,#REF!,#REF!
-2210,,,,#REF!,#REF!,#REF!
-2211,,,,#REF!,#REF!,#REF!
-2212,,,,#REF!,#REF!,#REF!
-2213,,,,#REF!,#REF!,#REF!
-2214,,,,#REF!,#REF!,#REF!
-2215,,,,#REF!,#REF!,#REF!
-2216,,,,#REF!,#REF!,#REF!
-2217,,,,#REF!,#REF!,#REF!
-2218,,,,#REF!,#REF!,#REF!
-2219,,,,#REF!,#REF!,#REF!
-2220,,,,#REF!,#REF!,#REF!
-2221,,,,#REF!,#REF!,#REF!
-2222,,,,#REF!,#REF!,#REF!
-2223,,,,#REF!,#REF!,#REF!
-2224,,,,#REF!,#REF!,#REF!
-2225,,,,#REF!,#REF!,#REF!
-2226,,,,#REF!,#REF!,#REF!
-2227,,,,#REF!,#REF!,#REF!
-2228,,,,#REF!,#REF!,#REF!
-2229,,,,#REF!,#REF!,#REF!
-2230,,,,#REF!,#REF!,#REF!
-2231,,,,#REF!,#REF!,#REF!
-2232,,,,#REF!,#REF!,#REF!
-2233,,,,#REF!,#REF!,#REF!
-2234,,,,#REF!,#REF!,#REF!
-2235,,,,#REF!,#REF!,#REF!
-2236,,,,#REF!,#REF!,#REF!
-2237,,,,#REF!,#REF!,#REF!
-2238,,,,#REF!,#REF!,#REF!
-2239,,,,#REF!,#REF!,#REF!
-2240,,,,#REF!,#REF!,#REF!
-2241,,,,#REF!,#REF!,#REF!
-2242,,,,#REF!,#REF!,#REF!
-2243,,,,#REF!,#REF!,#REF!
-2244,,,,#REF!,#REF!,#REF!
-2245,,,,#REF!,#REF!,#REF!
-2246,,,,#REF!,#REF!,#REF!
-2247,,,,#REF!,#REF!,#REF!
-2248,,,,#REF!,#REF!,#REF!
-2249,,,,#REF!,#REF!,#REF!
-2250,,,,#REF!,#REF!,#REF!
-2251,,,,#REF!,#REF!,#REF!
-2252,,,,#REF!,#REF!,#REF!
-2253,,,,#REF!,#REF!,#REF!
-2254,,,,#REF!,#REF!,#REF!
-2255,,,,#REF!,#REF!,#REF!
-2256,,,,#REF!,#REF!,#REF!
-2257,,,,#REF!,#REF!,#REF!
-2258,,,,#REF!,#REF!,#REF!
-2259,,,,#REF!,#REF!,#REF!
-2260,,,,#REF!,#REF!,#REF!
-2261,,,,#REF!,#REF!,#REF!
-2262,,,,#REF!,#REF!,#REF!
-2263,,,,#REF!,#REF!,#REF!
-2264,,,,#REF!,#REF!,#REF!
-2265,,,,#REF!,#REF!,#REF!
-2266,,,,#REF!,#REF!,#REF!
-2267,,,,#REF!,#REF!,#REF!
-2268,,,,#REF!,#REF!,#REF!
-2269,,,,#REF!,#REF!,#REF!
-2270,,,,#REF!,#REF!,#REF!
-2271,,,,#REF!,#REF!,#REF!
-2272,,,,#REF!,#REF!,#REF!
-2273,,,,#REF!,#REF!,#REF!
-2274,,,,#REF!,#REF!,#REF!
-2275,,,,#REF!,#REF!,#REF!
-2276,,,,#REF!,#REF!,#REF!
-2277,,,,#REF!,#REF!,#REF!
-2278,,,,#REF!,#REF!,#REF!
-2279,,,,#REF!,#REF!,#REF!
-2280,,,,#REF!,#REF!,#REF!
-2281,,,,#REF!,#REF!,#REF!
-2282,,,,#REF!,#REF!,#REF!
-2283,,,,#REF!,#REF!,#REF!
-2284,,,,#REF!,#REF!,#REF!
-2285,,,,#REF!,#REF!,#REF!
-2286,,,,#REF!,#REF!,#REF!
-2287,,,,#REF!,#REF!,#REF!
-2288,,,,#REF!,#REF!,#REF!
-2289,,,,#REF!,#REF!,#REF!
-2290,,,,#REF!,#REF!,#REF!
-2291,,,,#REF!,#REF!,#REF!
-2292,,,,#REF!,#REF!,#REF!
-2293,,,,#REF!,#REF!,#REF!
-2294,,,,#REF!,#REF!,#REF!
-2295,,,,#REF!,#REF!,#REF!
-2296,,,,#REF!,#REF!,#REF!
-2297,,,,#REF!,#REF!,#REF!
-2298,,,,#REF!,#REF!,#REF!
-2299,,,,#REF!,#REF!,#REF!
-2300,,,,#REF!,#REF!,#REF!
-2301,,,,#REF!,#REF!,#REF!
-2302,,,,#REF!,#REF!,#REF!
-2303,,,,#REF!,#REF!,#REF!
-2304,,,,#REF!,#REF!,#REF!
-2305,,,,#REF!,#REF!,#REF!
-2306,,,,#REF!,#REF!,#REF!
-2307,,,,#REF!,#REF!,#REF!
-2308,,,,#REF!,#REF!,#REF!
-2309,,,,#REF!,#REF!,#REF!
-2310,,,,#REF!,#REF!,#REF!
-2311,,,,#REF!,#REF!,#REF!
-2312,,,,#REF!,#REF!,#REF!
-2313,,,,#REF!,#REF!,#REF!
-2314,,,,#REF!,#REF!,#REF!
-2315,,,,#REF!,#REF!,#REF!
-2316,,,,#REF!,#REF!,#REF!
-2317,,,,#REF!,#REF!,#REF!
-2318,,,,#REF!,#REF!,#REF!
-2319,,,,#REF!,#REF!,#REF!
-2320,,,,#REF!,#REF!,#REF!
-2321,,,,#REF!,#REF!,#REF!
-2322,,,,#REF!,#REF!,#REF!
-2323,,,,#REF!,#REF!,#REF!
-2324,,,,#REF!,#REF!,#REF!
-2325,,,,#REF!,#REF!,#REF!
-2326,,,,#REF!,#REF!,#REF!
-2327,,,,#REF!,#REF!,#REF!
-2328,,,,#REF!,#REF!,#REF!
-2329,,,,#REF!,#REF!,#REF!
-2330,,,,#REF!,#REF!,#REF!
-2331,,,,#REF!,#REF!,#REF!
-2332,,,,#REF!,#REF!,#REF!
-2333,,,,#REF!,#REF!,#REF!
-2334,,,,#REF!,#REF!,#REF!
-2335,,,,#REF!,#REF!,#REF!
-2336,,,,#REF!,#REF!,#REF!
-2337,,,,#REF!,#REF!,#REF!
-2338,,,,#REF!,#REF!,#REF!
-2339,,,,#REF!,#REF!,#REF!
-2340,,,,#REF!,#REF!,#REF!
-2341,,,,#REF!,#REF!,#REF!
-2342,,,,#REF!,#REF!,#REF!
-2343,,,,#REF!,#REF!,#REF!
-2344,,,,#REF!,#REF!,#REF!
-2345,,,,#REF!,#REF!,#REF!
-2346,,,,#REF!,#REF!,#REF!
-2347,,,,#REF!,#REF!,#REF!
-2348,,,,#REF!,#REF!,#REF!
-2349,,,,#REF!,#REF!,#REF!
-2350,,,,#REF!,#REF!,#REF!
-2351,,,,#REF!,#REF!,#REF!
-2352,,,,#REF!,#REF!,#REF!
-2353,,,,#REF!,#REF!,#REF!
-2354,,,,#REF!,#REF!,#REF!
-2355,,,,#REF!,#REF!,#REF!
-2356,,,,#REF!,#REF!,#REF!
-2357,,,,#REF!,#REF!,#REF!
-2358,,,,#REF!,#REF!,#REF!
-2359,,,,#REF!,#REF!,#REF!
-2360,,,,#REF!,#REF!,#REF!
-2361,,,,#REF!,#REF!,#REF!
-2362,,,,#REF!,#REF!,#REF!
-2363,,,,#REF!,#REF!,#REF!
-2364,,,,#REF!,#REF!,#REF!
-2365,,,,#REF!,#REF!,#REF!
-2366,,,,#REF!,#REF!,#REF!
-2367,,,,#REF!,#REF!,#REF!
-2368,,,,#REF!,#REF!,#REF!
-2369,,,,#REF!,#REF!,#REF!
-2370,,,,#REF!,#REF!,#REF!
-2371,,,,#REF!,#REF!,#REF!
-2372,,,,#REF!,#REF!,#REF!
-2373,,,,#REF!,#REF!,#REF!
-2374,,,,#REF!,#REF!,#REF!
-2375,,,,#REF!,#REF!,#REF!
-2376,,,,#REF!,#REF!,#REF!
-2377,,,,#REF!,#REF!,#REF!
-2378,,,,#REF!,#REF!,#REF!
-2379,,,,#REF!,#REF!,#REF!
-2380,,,,#REF!,#REF!,#REF!
-2381,,,,#REF!,#REF!,#REF!
-2382,,,,#REF!,#REF!,#REF!
-2383,,,,#REF!,#REF!,#REF!
-2384,,,,#REF!,#REF!,#REF!
-2385,,,,#REF!,#REF!,#REF!
-2386,,,,#REF!,#REF!,#REF!
-2387,,,,#REF!,#REF!,#REF!
-2388,,,,#REF!,#REF!,#REF!
-2389,,,,#REF!,#REF!,#REF!
-2390,,,,#REF!,#REF!,#REF!
-2391,,,,#REF!,#REF!,#REF!
-2392,,,,#REF!,#REF!,#REF!
-2393,,,,#REF!,#REF!,#REF!
-2394,,,,#REF!,#REF!,#REF!
-2395,,,,#REF!,#REF!,#REF!
-2396,,,,#REF!,#REF!,#REF!
-2397,,,,#REF!,#REF!,#REF!
-2398,,,,#REF!,#REF!,#REF!
-2399,,,,#REF!,#REF!,#REF!
-2400,,,,#REF!,#REF!,#REF!
-2401,,,,#REF!,#REF!,#REF!
-2402,,,,#REF!,#REF!,#REF!
-2403,,,,#REF!,#REF!,#REF!
-2404,,,,#REF!,#REF!,#REF!
-2405,,,,#REF!,#REF!,#REF!
-2406,,,,#REF!,#REF!,#REF!
-2407,,,,#REF!,#REF!,#REF!
-2408,,,,#REF!,#REF!,#REF!
-2409,,,,#REF!,#REF!,#REF!
-2410,,,,#REF!,#REF!,#REF!
-2411,,,,#REF!,#REF!,#REF!
-2412,,,,#REF!,#REF!,#REF!
-2413,,,,#REF!,#REF!,#REF!
-2414,,,,#REF!,#REF!,#REF!
-2415,,,,#REF!,#REF!,#REF!
-2416,,,,#REF!,#REF!,#REF!
-2417,,,,#REF!,#REF!,#REF!
-2418,,,,#REF!,#REF!,#REF!
-2419,,,,#REF!,#REF!,#REF!
-2420,,,,#REF!,#REF!,#REF!
-2421,,,,#REF!,#REF!,#REF!
-2422,,,,#REF!,#REF!,#REF!
-2423,,,,#REF!,#REF!,#REF!
-2424,,,,#REF!,#REF!,#REF!
-2425,,,,#REF!,#REF!,#REF!
+0,afg,Afghanistan,1994,1,0,0
+1,afg,Afghanistan,1995,0,0,0
+2,afg,Afghanistan,1996,0,0,0
+3,afg,Afghanistan,1997,0,0,0
+4,afg,Afghanistan,1998,1,0,0
+5,afg,Afghanistan,1999,0,0,0
+6,afg,Afghanistan,2000,0,0,0
+7,afg,Afghanistan,2001,9,0,0
+8,afg,Afghanistan,2002,0,0,0
+9,afg,Afghanistan,2003,0,0,0
+10,afg,Afghanistan,2004,0,0,0
+11,afg,Afghanistan,2005,0,1,0
+12,afg,Afghanistan,2006,3,0,0
+13,afg,Afghanistan,2007,3,1,0
+14,afg,Afghanistan,2008,2,1,0
+15,afg,Afghanistan,2009,3,0,0
+16,afg,Afghanistan,2010,3,1,0
+17,afg,Afghanistan,2011,2,0,0
+18,afg,Afghanistan,2012,1,0,0
+19,afg,Afghanistan,2013,0,0,0
+20,afg,Afghanistan,2014,5,0,0
+21,afg,Afghanistan,2015,0,0,0
+22,afg,Afghanistan,2016,6,0,0
+23,afg,Afghanistan,2017,11,0,0
+24,afg,Afghanistan,2018,16,0,0
+25,afg,Afghanistan,2019,2,0,0
+26,afg,Afghanistan,2020,6,0,0
+27,afg,Afghanistan,2021,4,0,0
+28,afg,Afghanistan,2022,0,3,0
+29,afg,Afghanistan,2023,1,1,0
+30,afg,Afghanistan,2024,0,3,0
+31,afg,Afghanistan,2025,1,2,0
+32,ago,Angola,1992,1,0,0
+33,ago,Angola,1993,3,0,0
+34,ago,Angola,1994,1,0,0
+35,ago,Angola,1995,1,0,0
+36,ago,Angola,1996,1,0,0
+37,ago,Angola,1997,0,0,0
+38,ago,Angola,1998,1,0,0
+39,ago,Angola,1999,1,1,0
+40,ago,Angola,2000,0,0,0
+41,ago,Angola,2001,0,0,0
+42,ago,Angola,2002,0,0,0
+43,ago,Angola,2003,0,0,0
+44,ago,Angola,2004,0,0,0
+45,ago,Angola,2005,0,0,0
+46,ago,Angola,2006,0,0,0
+47,ago,Angola,2007,0,0,0
+48,ago,Angola,2008,0,0,0
+49,ago,Angola,2009,0,0,0
+50,ago,Angola,2010,2,0,0
+51,ago,Angola,2011,0,0,0
+52,ago,Angola,2012,0,0,0
+53,ago,Angola,2013,0,0,0
+54,ago,Angola,2014,0,0,0
+55,ago,Angola,2015,0,0,0
+56,ago,Angola,2016,0,0,0
+57,ago,Angola,2017,0,0,0
+58,ago,Angola,2018,0,0,0
+59,ago,Angola,2019,0,0,0
+60,ago,Angola,2020,0,0,0
+61,ago,Angola,2021,0,0,0
+62,ago,Angola,2022,0,0,0
+63,ago,Angola,2023,0,1,0
+64,ago,Angola,2024,0,1,0
+65,ago,Angola,2025,0,0,0
+66,alb,Albania,2023,1,0,0
+67,alb,Albania,2024,0,0,0
+68,alb,Albania,2025,0,0,0
+69,are,UAE,2015,0,1,0
+70,are,UAE,2016,0,0,0
+71,are,UAE,2017,0,0,0
+72,are,UAE,2018,0,0,0
+73,are,UAE,2019,0,0,0
+74,are,UAE,2020,0,0,0
+75,are,UAE,2021,0,0,0
+76,are,UAE,2022,0,0,0
+77,are,UAE,2023,0,0,0
+78,are,UAE,2024,0,0,0
+79,are,UAE,2025,0,1,0
+80,arg,Argentina,1993,1,0,0
+81,arg,Argentina,1994,0,0,0
+82,arg,Argentina,1995,0,0,0
+83,arg,Argentina,1996,0,0,0
+84,arg,Argentina,1997,1,0,0
+85,arg,Argentina,1998,0,0,0
+86,arg,Argentina,1999,1,0,0
+87,arg,Argentina,2000,0,0,0
+88,arg,Argentina,2001,0,0,0
+89,arg,Argentina,2002,0,0,0
+90,arg,Argentina,2003,0,0,0
+91,arg,Argentina,2004,0,0,0
+92,arg,Argentina,2005,0,0,0
+93,arg,Argentina,2006,0,0,0
+94,arg,Argentina,2007,0,0,0
+95,arg,Argentina,2008,0,0,0
+96,arg,Argentina,2009,0,0,0
+97,arg,Argentina,2010,1,0,0
+98,arg,Argentina,2011,0,0,0
+99,arg,Argentina,2012,0,0,0
+100,arg,Argentina,2013,0,0,0
+101,arg,Argentina,2014,0,0,0
+102,arg,Argentina,2015,0,0,0
+103,arg,Argentina,2016,0,0,0
+104,arg,Argentina,2017,0,0,0
+105,arg,Argentina,2018,0,0,0
+106,arg,Argentina,2019,0,0,0
+107,arg,Argentina,2020,0,0,0
+108,arg,Argentina,2021,0,0,0
+109,arg,Argentina,2022,0,0,0
+110,arg,Argentina,2023,0,0,0
+111,arg,Argentina,2024,0,0,0
+112,arg,Argentina,2025,0,0,0
+113,arm,Armenia,2002,1,0,0
+114,arm,Armenia,2003,0,0,0
+115,arm,Armenia,2004,0,0,0
+116,arm,Armenia,2005,0,0,0
+117,arm,Armenia,2006,0,1,0
+118,arm,Armenia,2007,0,1,0
+119,arm,Armenia,2008,0,1,0
+120,arm,Armenia,2009,0,0,0
+121,arm,Armenia,2010,0,0,0
+122,arm,Armenia,2011,0,0,0
+123,arm,Armenia,2012,0,0,0
+124,arm,Armenia,2013,0,0,0
+125,arm,Armenia,2014,0,0,0
+126,arm,Armenia,2015,0,0,0
+127,arm,Armenia,2016,0,0,0
+128,arm,Armenia,2017,0,0,0
+129,arm,Armenia,2018,0,0,0
+130,arm,Armenia,2019,0,0,0
+131,arm,Armenia,2020,0,0,0
+132,arm,Armenia,2021,0,0,0
+133,arm,Armenia,2022,0,0,0
+134,arm,Armenia,2023,0,0,0
+135,arm,Armenia,2024,0,0,0
+136,arm,Armenia,2025,0,0,0
+137,aze,Azerbaijan,1992,1,0,0
+138,aze,Azerbaijan,1993,0,0,0
+139,aze,Azerbaijan,1994,0,0,0
+140,aze,Azerbaijan,1995,1,0,0
+141,aze,Azerbaijan,1996,0,0,0
+142,aze,Azerbaijan,1997,0,0,0
+143,aze,Azerbaijan,1998,0,0,0
+144,aze,Azerbaijan,1999,0,0,0
+145,aze,Azerbaijan,2000,0,0,0
+146,aze,Azerbaijan,2001,0,0,0
+147,aze,Azerbaijan,2002,0,0,0
+148,aze,Azerbaijan,2003,0,1,0
+149,aze,Azerbaijan,2004,0,1,0
+150,aze,Azerbaijan,2005,1,0,0
+151,aze,Azerbaijan,2006,0,3,0
+152,aze,Azerbaijan,2007,0,11,0
+153,aze,Azerbaijan,2008,0,5,0
+154,aze,Azerbaijan,2009,1,6,0
+155,aze,Azerbaijan,2010,0,1,0
+156,aze,Azerbaijan,2011,1,2,0
+157,aze,Azerbaijan,2012,0,9,0
+158,aze,Azerbaijan,2013,0,8,0
+159,aze,Azerbaijan,2014,0,9,0
+160,aze,Azerbaijan,2015,1,8,0
+161,aze,Azerbaijan,2016,0,6,0
+162,aze,Azerbaijan,2017,0,10,0
+163,aze,Azerbaijan,2018,0,10,0
+164,aze,Azerbaijan,2019,0,6,0
+165,aze,Azerbaijan,2020,0,4,0
+166,aze,Azerbaijan,2021,2,2,0
+167,aze,Azerbaijan,2022,0,2,0
+168,aze,Azerbaijan,2023,0,5,0
+169,aze,Azerbaijan,2024,0,13,0
+170,aze,Azerbaijan,2025,0,24,0
+171,bdi,Burundi,1992,0,1,0
+172,bdi,Burundi,1993,0,0,0
+173,bdi,Burundi,1994,1,0,0
+174,bdi,Burundi,1995,2,0,0
+175,bdi,Burundi,1996,0,1,0
+176,bdi,Burundi,1997,0,0,0
+177,bdi,Burundi,1998,0,0,0
+178,bdi,Burundi,1999,0,0,0
+179,bdi,Burundi,2000,0,0,0
+180,bdi,Burundi,2001,0,0,0
+181,bdi,Burundi,2002,0,0,0
+182,bdi,Burundi,2003,0,0,0
+183,bdi,Burundi,2004,0,0,0
+184,bdi,Burundi,2005,0,0,0
+185,bdi,Burundi,2006,0,3,0
+186,bdi,Burundi,2007,0,0,0
+187,bdi,Burundi,2008,0,1,0
+188,bdi,Burundi,2009,0,0,0
+189,bdi,Burundi,2010,0,1,0
+190,bdi,Burundi,2011,0,1,0
+191,bdi,Burundi,2012,0,1,0
+192,bdi,Burundi,2013,0,0,0
+193,bdi,Burundi,2014,0,0,0
+194,bdi,Burundi,2015,1,0,0
+195,bdi,Burundi,2016,0,0,1
+196,bdi,Burundi,2017,0,0,1
+197,bdi,Burundi,2018,0,0,1
+198,bdi,Burundi,2019,0,4,1
+199,bdi,Burundi,2020,0,4,1
+200,bdi,Burundi,2021,0,0,1
+201,bdi,Burundi,2022,0,1,1
+202,bdi,Burundi,2023,0,1,1
+203,bdi,Burundi,2024,0,1,1
+204,bdi,Burundi,2025,0,1,1
+205,ben,Benin,1993,0,1,0
+206,ben,Benin,1994,0,0,0
+207,ben,Benin,1995,0,0,0
+208,ben,Benin,1996,0,0,0
+209,ben,Benin,1997,0,0,0
+210,ben,Benin,1998,0,0,0
+211,ben,Benin,1999,0,0,0
+212,ben,Benin,2000,0,0,0
+213,ben,Benin,2001,0,0,0
+214,ben,Benin,2002,0,0,0
+215,ben,Benin,2003,0,0,0
+216,ben,Benin,2004,0,0,0
+217,ben,Benin,2005,0,0,0
+218,ben,Benin,2006,0,0,0
+219,ben,Benin,2007,0,0,0
+220,ben,Benin,2008,0,0,0
+221,ben,Benin,2009,0,0,0
+222,ben,Benin,2010,0,0,0
+223,ben,Benin,2011,0,0,0
+224,ben,Benin,2012,0,0,0
+225,ben,Benin,2013,0,0,0
+226,ben,Benin,2014,0,0,0
+227,ben,Benin,2015,0,0,0
+228,ben,Benin,2016,0,0,0
+229,ben,Benin,2017,0,0,0
+230,ben,Benin,2018,0,0,0
+231,ben,Benin,2019,0,0,0
+232,ben,Benin,2020,0,0,0
+233,ben,Benin,2021,0,2,0
+234,ben,Benin,2022,0,0,0
+235,ben,Benin,2023,0,0,0
+236,ben,Benin,2024,0,0,0
+237,ben,Benin,2025,0,2,0
+238,bfa,Burkina Faso,1998,1,0,0
+239,bfa,Burkina Faso,1999,0,0,0
+240,bfa,Burkina Faso,2000,0,0,0
+241,bfa,Burkina Faso,2001,0,0,0
+242,bfa,Burkina Faso,2002,0,0,0
+243,bfa,Burkina Faso,2003,0,0,0
+244,bfa,Burkina Faso,2004,0,0,0
+245,bfa,Burkina Faso,2005,0,0,0
+246,bfa,Burkina Faso,2006,0,0,0
+247,bfa,Burkina Faso,2007,0,0,0
+248,bfa,Burkina Faso,2008,0,0,0
+249,bfa,Burkina Faso,2009,0,0,0
+250,bfa,Burkina Faso,2010,0,0,0
+251,bfa,Burkina Faso,2011,0,0,0
+252,bfa,Burkina Faso,2012,0,1,0
+253,bfa,Burkina Faso,2013,0,0,0
+254,bfa,Burkina Faso,2014,0,0,0
+255,bfa,Burkina Faso,2015,0,0,0
+256,bfa,Burkina Faso,2016,0,0,0
+257,bfa,Burkina Faso,2017,0,0,0
+258,bfa,Burkina Faso,2018,0,0,0
+259,bfa,Burkina Faso,2019,0,0,0
+260,bfa,Burkina Faso,2020,0,0,0
+261,bfa,Burkina Faso,2021,2,0,0
+262,bfa,Burkina Faso,2022,0,0,0
+263,bfa,Burkina Faso,2023,0,0,0
+264,bfa,Burkina Faso,2024,0,2,0
+265,bfa,Burkina Faso,2025,0,2,0
+266,bgd,Bangladesh,1996,2,0,0
+267,bgd,Bangladesh,1997,0,0,0
+268,bgd,Bangladesh,1998,1,0,0
+269,bgd,Bangladesh,1999,0,0,0
+270,bgd,Bangladesh,2000,2,0,0
+271,bgd,Bangladesh,2001,2,0,0
+272,bgd,Bangladesh,2002,3,1,0
+273,bgd,Bangladesh,2003,0,1,0
+274,bgd,Bangladesh,2004,4,1,0
+275,bgd,Bangladesh,2005,2,0,0
+276,bgd,Bangladesh,2006,0,1,0
+277,bgd,Bangladesh,2007,0,3,0
+278,bgd,Bangladesh,2008,0,1,0
+279,bgd,Bangladesh,2009,0,0,0
+280,bgd,Bangladesh,2010,0,1,0
+281,bgd,Bangladesh,2011,0,0,0
+282,bgd,Bangladesh,2012,3,0,0
+283,bgd,Bangladesh,2013,1,1,0
+284,bgd,Bangladesh,2014,3,3,0
+285,bgd,Bangladesh,2015,6,4,0
+286,bgd,Bangladesh,2016,1,2,0
+287,bgd,Bangladesh,2017,1,4,1
+288,bgd,Bangladesh,2018,0,0,0
+289,bgd,Bangladesh,2019,0,0,0
+290,bgd,Bangladesh,2020,1,6,0
+291,bgd,Bangladesh,2021,1,1,0
+292,bgd,Bangladesh,2022,2,0,0
+293,bgd,Bangladesh,2023,2,0,0
+294,bgd,Bangladesh,2024,2,5,0
+295,bgd,Bangladesh,2025,1,5,0
+296,bgr,Bulgaria,2008,1,0,0
+297,bgr,Bulgaria,2009,0,0,0
+298,bgr,Bulgaria,2010,1,0,0
+299,bgr,Bulgaria,2011,0,0,0
+300,bgr,Bulgaria,2012,0,0,0
+301,bgr,Bulgaria,2013,0,0,0
+302,bgr,Bulgaria,2014,0,0,0
+303,bgr,Bulgaria,2015,0,0,0
+304,bgr,Bulgaria,2016,0,0,0
+305,bgr,Bulgaria,2017,0,0,0
+306,bgr,Bulgaria,2018,1,0,0
+307,bgr,Bulgaria,2019,0,0,0
+308,bgr,Bulgaria,2020,0,0,0
+309,bgr,Bulgaria,2021,0,0,0
+310,bgr,Bulgaria,2022,0,0,0
+311,bgr,Bulgaria,2023,0,0,0
+312,bgr,Bulgaria,2024,0,0,0
+313,bgr,Bulgaria,2025,0,0,0
+314,bhr,Bahrain,2010,0,2,0
+315,bhr,Bahrain,2011,2,1,0
+316,bhr,Bahrain,2012,1,1,0
+317,bhr,Bahrain,2013,0,3,0
+318,bhr,Bahrain,2014,0,6,0
+319,bhr,Bahrain,2015,0,5,0
+320,bhr,Bahrain,2016,0,7,0
+321,bhr,Bahrain,2017,0,6,0
+322,bhr,Bahrain,2018,0,6,0
+323,bhr,Bahrain,2019,0,6,0
+324,bhr,Bahrain,2020,0,6,0
+325,bhr,Bahrain,2021,0,6,0
+326,bhr,Bahrain,2022,0,5,0
+327,bhr,Bahrain,2023,0,5,0
+328,bhr,Bahrain,2024,0,3,0
+329,bhr,Bahrain,2025,0,3,0
+330,bih,Bosnia and Herzegovina,1992,8,0,0
+331,bih,Bosnia and Herzegovina,1993,9,0,0
+332,bih,Bosnia and Herzegovina,1994,7,1,0
+333,bih,Bosnia and Herzegovina,1995,1,0,0
+334,bih,Bosnia and Herzegovina,1996,0,0,0
+335,bih,Bosnia and Herzegovina,1997,0,0,0
+336,bih,Bosnia and Herzegovina,1998,0,0,0
+337,bih,Bosnia and Herzegovina,1999,0,0,0
+338,bih,Bosnia and Herzegovina,2000,0,0,0
+339,bih,Bosnia and Herzegovina,2001,0,0,0
+340,bih,Bosnia and Herzegovina,2002,0,0,0
+341,bih,Bosnia and Herzegovina,2003,0,0,0
+342,bih,Bosnia and Herzegovina,2004,0,0,0
+343,bih,Bosnia and Herzegovina,2005,0,0,0
+344,bih,Bosnia and Herzegovina,2006,0,0,0
+345,bih,Bosnia and Herzegovina,2007,0,0,0
+346,bih,Bosnia and Herzegovina,2008,0,0,0
+347,bih,Bosnia and Herzegovina,2009,0,0,0
+348,bih,Bosnia and Herzegovina,2010,0,0,0
+349,bih,Bosnia and Herzegovina,2011,0,0,0
+350,bih,Bosnia and Herzegovina,2012,0,0,0
+351,bih,Bosnia and Herzegovina,2013,0,0,0
+352,bih,Bosnia and Herzegovina,2014,0,0,0
+353,bih,Bosnia and Herzegovina,2015,0,0,0
+354,bih,Bosnia and Herzegovina,2016,0,0,0
+355,bih,Bosnia and Herzegovina,2017,0,0,0
+356,bih,Bosnia and Herzegovina,2018,0,0,0
+357,bih,Bosnia and Herzegovina,2019,0,0,0
+358,bih,Bosnia and Herzegovina,2020,0,0,0
+359,bih,Bosnia and Herzegovina,2021,0,0,0
+360,bih,Bosnia and Herzegovina,2022,0,0,0
+361,bih,Bosnia and Herzegovina,2023,0,0,0
+362,bih,Bosnia and Herzegovina,2024,0,0,0
+363,bih,Bosnia and Herzegovina,2025,0,0,0
+364,blr,Belarus,1994,1,0,0
+365,blr,Belarus,1995,0,0,0
+366,blr,Belarus,1996,0,0,0
+367,blr,Belarus,1997,0,0,0
+368,blr,Belarus,1998,0,0,0
+369,blr,Belarus,1999,0,0,0
+370,blr,Belarus,2000,0,0,0
+371,blr,Belarus,2001,0,0,0
+372,blr,Belarus,2002,1,2,0
+373,blr,Belarus,2003,1,0,0
+374,blr,Belarus,2004,1,0,0
+375,blr,Belarus,2005,1,0,0
+376,blr,Belarus,2006,0,0,0
+377,blr,Belarus,2007,0,0,0
+378,blr,Belarus,2008,0,0,0
+379,blr,Belarus,2009,0,0,0
+380,blr,Belarus,2010,1,0,0
+381,blr,Belarus,2011,0,0,0
+382,blr,Belarus,2012,0,0,0
+383,blr,Belarus,2013,0,0,0
+384,blr,Belarus,2014,0,1,0
+385,blr,Belarus,2015,0,0,0
+386,blr,Belarus,2016,0,0,0
+387,blr,Belarus,2017,0,0,0
+388,blr,Belarus,2018,0,0,0
+389,blr,Belarus,2019,0,0,0
+390,blr,Belarus,2020,0,10,0
+391,blr,Belarus,2021,0,19,0
+392,blr,Belarus,2022,0,27,0
+393,blr,Belarus,2023,0,31,0
+394,blr,Belarus,2024,0,33,0
+395,blr,Belarus,2025,0,27,0
+396,bol,Bolivia,2001,1,0,0
+397,bol,Bolivia,2002,0,0,0
+398,bol,Bolivia,2003,0,0,0
+399,bol,Bolivia,2004,0,0,0
+400,bol,Bolivia,2005,0,0,0
+401,bol,Bolivia,2006,0,0,0
+402,bol,Bolivia,2007,0,0,0
+403,bol,Bolivia,2008,1,0,0
+404,bol,Bolivia,2009,0,0,0
+405,bol,Bolivia,2010,0,0,0
+406,bol,Bolivia,2011,1,0,0
+407,bol,Bolivia,2012,0,0,0
+408,bol,Bolivia,2013,0,0,0
+409,bol,Bolivia,2014,0,0,0
+410,bol,Bolivia,2015,0,0,0
+411,bol,Bolivia,2016,0,0,0
+412,bol,Bolivia,2017,0,0,0
+413,bol,Bolivia,2018,0,0,0
+414,bol,Bolivia,2019,0,0,0
+415,bol,Bolivia,2020,0,0,0
+416,bol,Bolivia,2021,0,0,0
+417,bol,Bolivia,2022,0,0,0
+418,bol,Bolivia,2023,0,0,0
+419,bol,Bolivia,2024,0,0,0
+420,bol,Bolivia,2025,0,0,0
+421,bra,Brazil,1994,1,0,0
+422,bra,Brazil,1995,4,0,0
+423,bra,Brazil,1996,0,0,0
+424,bra,Brazil,1997,2,0,0
+425,bra,Brazil,1998,2,0,0
+426,bra,Brazil,1999,0,0,0
+427,bra,Brazil,2000,1,0,0
+428,bra,Brazil,2001,1,0,0
+429,bra,Brazil,2002,2,0,0
+430,bra,Brazil,2003,2,0,0
+431,bra,Brazil,2004,3,0,0
+432,bra,Brazil,2005,1,0,0
+433,bra,Brazil,2006,0,0,0
+434,bra,Brazil,2007,1,0,0
+435,bra,Brazil,2008,0,0,0
+436,bra,Brazil,2009,1,0,0
+437,bra,Brazil,2010,1,0,0
+438,bra,Brazil,2011,6,0,0
+439,bra,Brazil,2012,5,0,0
+440,bra,Brazil,2013,4,0,0
+441,bra,Brazil,2014,3,0,0
+442,bra,Brazil,2015,8,0,0
+443,bra,Brazil,2016,3,0,0
+444,bra,Brazil,2017,1,0,0
+445,bra,Brazil,2018,3,1,0
+446,bra,Brazil,2019,2,0,0
+447,bra,Brazil,2020,1,0,0
+448,bra,Brazil,2021,0,1,0
+449,bra,Brazil,2022,2,0,0
+450,bra,Brazil,2023,0,0,0
+451,bra,Brazil,2024,0,0,0
+452,bra,Brazil,2025,0,0,0
+453,brb,Barbados,2020,1,0,0
+454,brb,Barbados,2021,0,0,0
+455,brb,Barbados,2022,0,0,0
+456,brb,Barbados,2023,0,0,0
+457,brb,Barbados,2024,0,0,0
+458,brb,Barbados,2025,0,0,0
+459,caf,Central African Republic,1995,0,1,0
+460,caf,Central African Republic,1996,0,1,0
+461,caf,Central African Republic,1997,0,0,0
+462,caf,Central African Republic,1998,0,0,0
+463,caf,Central African Republic,1999,0,0,0
+464,caf,Central African Republic,2000,0,0,0
+465,caf,Central African Republic,2001,0,0,0
+466,caf,Central African Republic,2002,0,0,0
+467,caf,Central African Republic,2003,0,0,0
+468,caf,Central African Republic,2004,0,0,0
+469,caf,Central African Republic,2005,0,0,0
+470,caf,Central African Republic,2006,0,0,0
+471,caf,Central African Republic,2007,0,0,0
+472,caf,Central African Republic,2008,0,0,0
+473,caf,Central African Republic,2009,0,0,0
+474,caf,Central African Republic,2010,0,0,0
+475,caf,Central African Republic,2011,0,0,0
+476,caf,Central African Republic,2012,0,0,0
+477,caf,Central African Republic,2013,0,0,0
+478,caf,Central African Republic,2014,1,0,0
+479,caf,Central African Republic,2015,0,0,0
+480,caf,Central African Republic,2016,0,0,0
+481,caf,Central African Republic,2017,0,0,0
+482,caf,Central African Republic,2018,3,0,0
+483,caf,Central African Republic,2019,0,0,0
+484,caf,Central African Republic,2020,0,0,0
+485,caf,Central African Republic,2021,0,1,0
+486,caf,Central African Republic,2022,1,0,0
+487,caf,Central African Republic,2023,0,0,0
+488,caf,Central African Republic,2024,0,0,0
+489,caf,Central African Republic,2025,0,0,0
+490,can,Canada,1995,1,0,0
+491,can,Canada,1996,0,0,0
+492,can,Canada,1997,0,0,0
+493,can,Canada,1998,1,0,0
+494,can,Canada,1999,0,0,0
+495,can,Canada,2000,0,0,0
+496,can,Canada,2001,0,0,0
+497,can,Canada,2002,0,0,0
+498,can,Canada,2003,0,0,0
+499,can,Canada,2004,0,0,0
+500,can,Canada,2005,0,0,0
+501,can,Canada,2006,0,0,0
+502,can,Canada,2007,0,0,0
+503,can,Canada,2008,0,0,0
+504,can,Canada,2009,0,0,0
+505,can,Canada,2010,0,0,0
+506,can,Canada,2011,0,0,0
+507,can,Canada,2012,0,0,0
+508,can,Canada,2013,0,0,0
+509,can,Canada,2014,0,0,0
+510,can,Canada,2015,0,0,0
+511,can,Canada,2016,0,0,0
+512,can,Canada,2017,0,0,0
+513,can,Canada,2018,0,0,0
+514,can,Canada,2019,0,0,0
+515,can,Canada,2020,0,0,0
+516,can,Canada,2021,0,0,0
+517,can,Canada,2022,0,0,0
+518,can,Canada,2023,0,0,0
+519,can,Canada,2024,0,0,0
+520,can,Canada,2025,0,0,0
+521,chl,Chile,2022,1,0,0
+522,chl,Chile,2023,0,0,0
+523,chl,Chile,2024,0,0,0
+524,chl,Chile,2025,0,0,0
+525,chn,China,1992,0,34,0
+526,chn,China,1993,0,29,0
+527,chn,China,1994,0,28,0
+528,chn,China,1995,0,28,0
+529,chn,China,1996,0,26,0
+530,chn,China,1997,0,19,0
+531,chn,China,1998,0,17,0
+532,chn,China,1999,0,26,0
+533,chn,China,2000,0,27,0
+534,chn,China,2001,1,35,0
+535,chn,China,2002,0,39,0
+536,chn,China,2003,0,39,0
+537,chn,China,2004,0,40,0
+538,chn,China,2005,0,33,0
+539,chn,China,2006,1,31,0
+540,chn,China,2007,1,29,0
+541,chn,China,2008,0,30,0
+542,chn,China,2009,0,35,0
+543,chn,China,2010,1,43,0
+544,chn,China,2011,1,33,0
+545,chn,China,2012,0,33,0
+546,chn,China,2013,0,36,0
+547,chn,China,2014,0,45,0
+548,chn,China,2015,0,40,0
+549,chn,China,2016,0,40,0
+550,chn,China,2017,0,43,1
+551,chn,China,2018,0,48,1
+552,chn,China,2019,0,47,1
+553,chn,China,2020,0,47,1
+554,chn,China,2021,0,50,1
+555,chn,China,2022,0,46,1
+556,chn,China,2023,0,46,1
+557,chn,China,2024,0,50,1
+558,chn,China,2025,0,47,1
+559,civ,Cote d'Ivoire,1996,0,3,0
+560,civ,Cote d'Ivoire,1997,0,0,0
+561,civ,Cote d'Ivoire,1998,0,0,0
+562,civ,Cote d'Ivoire,1999,1,0,0
+563,civ,Cote d'Ivoire,2000,0,0,0
+564,civ,Cote d'Ivoire,2001,0,0,0
+565,civ,Cote d'Ivoire,2002,0,0,0
+566,civ,Cote d'Ivoire,2003,2,0,0
+567,civ,Cote d'Ivoire,2004,1,0,1
+568,civ,Cote d'Ivoire,2005,0,0,1
+569,civ,Cote d'Ivoire,2006,0,0,1
+570,civ,Cote d'Ivoire,2007,0,0,1
+571,civ,Cote d'Ivoire,2008,0,1,1
+572,civ,Cote d'Ivoire,2009,0,0,1
+573,civ,Cote d'Ivoire,2010,0,0,1
+574,civ,Cote d'Ivoire,2011,2,4,1
+575,civ,Cote d'Ivoire,2012,0,0,1
+576,civ,Cote d'Ivoire,2013,0,0,1
+577,civ,Cote d'Ivoire,2014,0,0,1
+578,civ,Cote d'Ivoire,2015,0,0,1
+579,civ,Cote d'Ivoire,2016,0,0,1
+580,civ,Cote d'Ivoire,2017,0,0,1
+581,civ,Cote d'Ivoire,2018,0,0,1
+582,civ,Cote d'Ivoire,2019,0,0,1
+583,civ,Cote d'Ivoire,2020,0,0,1
+584,civ,Cote d'Ivoire,2021,0,0,1
+585,civ,Cote d'Ivoire,2022,0,0,1
+586,civ,Cote d'Ivoire,2023,0,0,1
+587,civ,Cote d'Ivoire,2024,0,0,1
+588,civ,Cote d'Ivoire,2025,0,0,1
+589,cmr,Cameroon,1995,0,1,0
+590,cmr,Cameroon,1996,0,0,0
+591,cmr,Cameroon,1997,0,1,0
+592,cmr,Cameroon,1998,0,1,0
+593,cmr,Cameroon,1999,0,1,0
+594,cmr,Cameroon,2000,0,0,0
+595,cmr,Cameroon,2001,0,0,0
+596,cmr,Cameroon,2002,0,0,0
+597,cmr,Cameroon,2003,0,0,0
+598,cmr,Cameroon,2004,0,1,0
+599,cmr,Cameroon,2005,0,0,0
+600,cmr,Cameroon,2006,0,0,0
+601,cmr,Cameroon,2007,0,0,0
+602,cmr,Cameroon,2008,0,2,0
+603,cmr,Cameroon,2009,0,1,0
+604,cmr,Cameroon,2010,1,0,0
+605,cmr,Cameroon,2011,0,0,0
+606,cmr,Cameroon,2012,0,0,0
+607,cmr,Cameroon,2013,0,0,0
+608,cmr,Cameroon,2014,0,2,0
+609,cmr,Cameroon,2015,0,1,0
+610,cmr,Cameroon,2016,0,2,0
+611,cmr,Cameroon,2017,0,5,0
+612,cmr,Cameroon,2018,0,8,0
+613,cmr,Cameroon,2019,1,7,0
+614,cmr,Cameroon,2020,0,9,0
+615,cmr,Cameroon,2021,0,6,0
+616,cmr,Cameroon,2022,0,5,0
+617,cmr,Cameroon,2023,2,6,0
+618,cmr,Cameroon,2024,0,5,0
+619,cmr,Cameroon,2025,0,4,0
+620,cod,"Congo, Dem. Rep.",1994,2,0,0
+621,cod,"Congo, Dem. Rep.",1995,0,3,0
+622,cod,"Congo, Dem. Rep.",1996,0,2,0
+623,cod,"Congo, Dem. Rep.",1997,0,0,0
+624,cod,"Congo, Dem. Rep.",1998,0,2,1
+625,cod,"Congo, Dem. Rep.",1999,0,2,1
+626,cod,"Congo, Dem. Rep.",2000,0,3,1
+627,cod,"Congo, Dem. Rep.",2001,0,0,1
+628,cod,"Congo, Dem. Rep.",2002,0,1,1
+629,cod,"Congo, Dem. Rep.",2003,0,0,2
+630,cod,"Congo, Dem. Rep.",2004,0,0,2
+631,cod,"Congo, Dem. Rep.",2005,1,1,2
+632,cod,"Congo, Dem. Rep.",2006,1,1,2
+633,cod,"Congo, Dem. Rep.",2007,2,0,2
+634,cod,"Congo, Dem. Rep.",2008,1,2,2
+635,cod,"Congo, Dem. Rep.",2009,1,0,2
+636,cod,"Congo, Dem. Rep.",2010,1,0,2
+637,cod,"Congo, Dem. Rep.",2011,1,0,2
+638,cod,"Congo, Dem. Rep.",2012,0,3,2
+639,cod,"Congo, Dem. Rep.",2013,0,1,2
+640,cod,"Congo, Dem. Rep.",2014,2,1,2
+641,cod,"Congo, Dem. Rep.",2015,1,1,2
+642,cod,"Congo, Dem. Rep.",2016,1,0,2
+643,cod,"Congo, Dem. Rep.",2017,0,5,2
+644,cod,"Congo, Dem. Rep.",2018,0,2,2
+645,cod,"Congo, Dem. Rep.",2019,1,1,2
+646,cod,"Congo, Dem. Rep.",2020,0,0,2
+647,cod,"Congo, Dem. Rep.",2021,1,1,2
+648,cod,"Congo, Dem. Rep.",2022,0,2,2
+649,cod,"Congo, Dem. Rep.",2023,0,1,2
+650,cod,"Congo, Dem. Rep.",2024,0,1,2
+651,cod,"Congo, Dem. Rep.",2025,1,0,2
+652,cog,"Congo, Rep.",1993,1,0,0
+653,cog,"Congo, Rep.",1994,0,0,0
+654,cog,"Congo, Rep.",1995,0,0,0
+655,cog,"Congo, Rep.",1996,0,0,0
+656,cog,"Congo, Rep.",1997,0,0,0
+657,cog,"Congo, Rep.",1998,1,0,0
+658,cog,"Congo, Rep.",1999,0,0,0
+659,cog,"Congo, Rep.",2000,0,0,0
+660,cog,"Congo, Rep.",2001,0,0,0
+661,cog,"Congo, Rep.",2002,0,0,0
+662,cog,"Congo, Rep.",2003,0,0,0
+663,cog,"Congo, Rep.",2004,0,0,0
+664,cog,"Congo, Rep.",2005,0,0,0
+665,cog,"Congo, Rep.",2006,0,0,0
+666,cog,"Congo, Rep.",2007,0,0,0
+667,cog,"Congo, Rep.",2008,0,0,0
+668,cog,"Congo, Rep.",2009,1,0,0
+669,cog,"Congo, Rep.",2010,0,0,0
+670,cog,"Congo, Rep.",2011,0,0,0
+671,cog,"Congo, Rep.",2012,0,0,0
+672,cog,"Congo, Rep.",2013,0,1,0
+673,cog,"Congo, Rep.",2014,0,0,0
+674,cog,"Congo, Rep.",2015,0,0,0
+675,cog,"Congo, Rep.",2016,0,0,0
+676,cog,"Congo, Rep.",2017,0,1,0
+677,cog,"Congo, Rep.",2018,0,0,0
+678,cog,"Congo, Rep.",2019,0,0,0
+679,cog,"Congo, Rep.",2020,0,0,0
+680,cog,"Congo, Rep.",2021,0,0,0
+681,cog,"Congo, Rep.",2022,0,0,0
+682,cog,"Congo, Rep.",2023,0,0,0
+683,cog,"Congo, Rep.",2024,0,0,0
+684,cog,"Congo, Rep.",2025,0,0,0
+685,col,Colombia,1992,1,0,0
+686,col,Colombia,1993,4,0,0
+687,col,Colombia,1994,2,0,0
+688,col,Colombia,1995,3,0,0
+689,col,Colombia,1996,1,0,0
+690,col,Colombia,1997,5,0,0
+691,col,Colombia,1998,9,0,0
+692,col,Colombia,1999,7,0,0
+693,col,Colombia,2000,7,0,0
+694,col,Colombia,2001,8,0,0
+695,col,Colombia,2002,9,0,0
+696,col,Colombia,2003,6,0,0
+697,col,Colombia,2004,2,0,0
+698,col,Colombia,2005,2,0,0
+699,col,Colombia,2006,3,1,0
+700,col,Colombia,2007,1,0,0
+701,col,Colombia,2008,0,0,0
+702,col,Colombia,2009,3,0,0
+703,col,Colombia,2010,2,0,0
+704,col,Colombia,2011,1,0,0
+705,col,Colombia,2012,2,0,0
+706,col,Colombia,2013,2,0,0
+707,col,Colombia,2014,1,0,0
+708,col,Colombia,2015,3,0,0
+709,col,Colombia,2016,0,0,0
+710,col,Colombia,2017,1,0,0
+711,col,Colombia,2018,3,0,0
+712,col,Colombia,2019,2,0,0
+713,col,Colombia,2020,2,0,0
+714,col,Colombia,2021,1,0,0
+715,col,Colombia,2022,2,0,0
+716,col,Colombia,2023,1,0,0
+717,col,Colombia,2024,1,0,0
+718,col,Colombia,2025,1,0,0
+719,com,Comoros,2000,0,1,0
+720,com,Comoros,2001,0,1,0
+721,com,Comoros,2002,0,0,0
+722,com,Comoros,2003,0,0,0
+723,com,Comoros,2004,0,0,0
+724,com,Comoros,2005,0,0,0
+725,com,Comoros,2006,0,0,0
+726,com,Comoros,2007,0,0,0
+727,com,Comoros,2008,0,0,0
+728,com,Comoros,2009,0,0,0
+729,com,Comoros,2010,0,0,0
+730,com,Comoros,2011,0,0,0
+731,com,Comoros,2012,0,0,0
+732,com,Comoros,2013,0,0,0
+733,com,Comoros,2014,0,0,0
+734,com,Comoros,2015,0,0,0
+735,com,Comoros,2016,0,0,0
+736,com,Comoros,2017,0,0,0
+737,com,Comoros,2018,0,0,0
+738,com,Comoros,2019,0,1,0
+739,com,Comoros,2020,0,0,0
+740,com,Comoros,2021,0,0,0
+741,com,Comoros,2022,0,0,0
+742,com,Comoros,2023,0,0,0
+743,com,Comoros,2024,0,0,0
+744,com,Comoros,2025,0,0,0
+745,cri,Costa Rica,2001,1,0,0
+746,cri,Costa Rica,2002,0,0,0
+747,cri,Costa Rica,2003,0,0,0
+748,cri,Costa Rica,2004,0,0,0
+749,cri,Costa Rica,2005,0,0,0
+750,cri,Costa Rica,2006,0,0,0
+751,cri,Costa Rica,2007,0,0,0
+752,cri,Costa Rica,2008,0,0,0
+753,cri,Costa Rica,2009,0,0,0
+754,cri,Costa Rica,2010,0,0,0
+755,cri,Costa Rica,2011,0,0,0
+756,cri,Costa Rica,2012,0,0,0
+757,cri,Costa Rica,2013,0,0,0
+758,cri,Costa Rica,2014,0,0,0
+759,cri,Costa Rica,2015,0,0,0
+760,cri,Costa Rica,2016,0,0,0
+761,cri,Costa Rica,2017,0,0,0
+762,cri,Costa Rica,2018,0,0,0
+763,cri,Costa Rica,2019,0,0,0
+764,cri,Costa Rica,2020,0,0,0
+765,cri,Costa Rica,2021,0,0,0
+766,cri,Costa Rica,2022,0,0,0
+767,cri,Costa Rica,2023,0,0,0
+768,cri,Costa Rica,2024,0,0,0
+769,cri,Costa Rica,2025,0,0,0
+770,cub,Cuba,1992,0,1,0
+771,cub,Cuba,1993,0,1,0
+772,cub,Cuba,1994,0,2,0
+773,cub,Cuba,1995,0,0,0
+774,cub,Cuba,1996,0,0,0
+775,cub,Cuba,1997,0,2,0
+776,cub,Cuba,1998,0,5,0
+777,cub,Cuba,1999,0,4,0
+778,cub,Cuba,2000,0,3,0
+779,cub,Cuba,2001,0,1,0
+780,cub,Cuba,2002,0,1,0
+781,cub,Cuba,2003,0,29,0
+782,cub,Cuba,2004,0,24,0
+783,cub,Cuba,2005,0,25,0
+784,cub,Cuba,2006,0,24,0
+785,cub,Cuba,2007,0,24,0
+786,cub,Cuba,2008,0,21,0
+787,cub,Cuba,2009,0,22,0
+788,cub,Cuba,2010,0,4,0
+789,cub,Cuba,2011,0,0,0
+790,cub,Cuba,2012,0,1,0
+791,cub,Cuba,2013,0,1,0
+792,cub,Cuba,2014,0,1,0
+793,cub,Cuba,2015,0,0,0
+794,cub,Cuba,2016,0,2,0
+795,cub,Cuba,2017,0,0,0
+796,cub,Cuba,2018,0,0,0
+797,cub,Cuba,2019,0,1,0
+798,cub,Cuba,2020,0,0,0
+799,cub,Cuba,2021,0,2,0
+800,cub,Cuba,2022,0,1,0
+801,cub,Cuba,2023,0,1,0
+802,cub,Cuba,2024,0,2,0
+803,cub,Cuba,2025,0,2,0
+804,cyp,Cyprus,1996,1,0,0
+805,cyp,Cyprus,1997,0,0,0
+806,cyp,Cyprus,1998,0,0,0
+807,cyp,Cyprus,1999,0,0,0
+808,cyp,Cyprus,2000,0,0,0
+809,cyp,Cyprus,2001,0,0,0
+810,cyp,Cyprus,2002,0,0,0
+811,cyp,Cyprus,2003,0,0,0
+812,cyp,Cyprus,2004,0,0,0
+813,cyp,Cyprus,2005,0,0,0
+814,cyp,Cyprus,2006,0,0,0
+815,cyp,Cyprus,2007,0,0,0
+816,cyp,Cyprus,2008,0,0,0
+817,cyp,Cyprus,2009,0,0,0
+818,cyp,Cyprus,2010,0,0,0
+819,cyp,Cyprus,2011,0,0,0
+820,cyp,Cyprus,2012,0,0,0
+821,cyp,Cyprus,2013,0,0,0
+822,cyp,Cyprus,2014,0,0,0
+823,cyp,Cyprus,2015,0,0,0
+824,cyp,Cyprus,2016,0,0,0
+825,cyp,Cyprus,2017,0,0,0
+826,cyp,Cyprus,2018,0,0,0
+827,cyp,Cyprus,2019,0,0,0
+828,cyp,Cyprus,2020,0,0,0
+829,cyp,Cyprus,2021,0,0,0
+830,cyp,Cyprus,2022,0,0,0
+831,cyp,Cyprus,2023,0,0,0
+832,cyp,Cyprus,2024,0,0,0
+833,cyp,Cyprus,2025,0,0,0
+834,dnk,Denmark,2017,1,0,0
+835,dnk,Denmark,2018,0,0,0
+836,dnk,Denmark,2019,0,0,0
+837,dnk,Denmark,2020,0,0,0
+838,dnk,Denmark,2021,0,0,0
+839,dnk,Denmark,2022,0,0,0
+840,dnk,Denmark,2023,0,0,0
+841,dnk,Denmark,2024,0,0,0
+842,dnk,Denmark,2025,0,0,0
+843,dom,Dominican Republic,1995,1,0,0
+844,dom,Dominican Republic,1996,0,0,0
+845,dom,Dominican Republic,1997,0,0,0
+846,dom,Dominican Republic,1998,0,0,0
+847,dom,Dominican Republic,1999,0,0,0
+848,dom,Dominican Republic,2000,0,0,0
+849,dom,Dominican Republic,2001,0,0,0
+850,dom,Dominican Republic,2002,0,0,0
+851,dom,Dominican Republic,2003,0,0,0
+852,dom,Dominican Republic,2004,1,0,0
+853,dom,Dominican Republic,2005,0,0,0
+854,dom,Dominican Republic,2006,0,0,0
+855,dom,Dominican Republic,2007,0,0,0
+856,dom,Dominican Republic,2008,1,0,0
+857,dom,Dominican Republic,2009,0,0,0
+858,dom,Dominican Republic,2010,0,0,0
+859,dom,Dominican Republic,2011,1,0,0
+860,dom,Dominican Republic,2012,0,0,0
+861,dom,Dominican Republic,2013,0,0,0
+862,dom,Dominican Republic,2014,0,0,0
+863,dom,Dominican Republic,2015,0,0,0
+864,dom,Dominican Republic,2016,0,0,0
+865,dom,Dominican Republic,2017,2,0,0
+866,dom,Dominican Republic,2018,0,0,0
+867,dom,Dominican Republic,2019,0,0,0
+868,dom,Dominican Republic,2020,0,0,0
+869,dom,Dominican Republic,2021,0,0,0
+870,dom,Dominican Republic,2022,0,0,0
+871,dom,Dominican Republic,2023,0,0,0
+872,dom,Dominican Republic,2024,0,0,0
+873,dom,Dominican Republic,2025,0,0,0
+874,dza,Algeria,1992,1,1,0
+875,dza,Algeria,1993,8,1,0
+876,dza,Algeria,1994,18,0,1
+877,dza,Algeria,1995,24,3,2
+878,dza,Algeria,1996,7,1,2
+879,dza,Algeria,1997,0,0,3
+880,dza,Algeria,1998,0,0,3
+881,dza,Algeria,1999,0,0,3
+882,dza,Algeria,2000,0,0,3
+883,dza,Algeria,2001,2,0,3
+884,dza,Algeria,2002,0,0,3
+885,dza,Algeria,2003,0,0,3
+886,dza,Algeria,2004,0,2,3
+887,dza,Algeria,2005,0,1,3
+888,dza,Algeria,2006,0,0,3
+889,dza,Algeria,2007,0,0,3
+890,dza,Algeria,2008,0,0,3
+891,dza,Algeria,2009,0,0,3
+892,dza,Algeria,2010,0,0,3
+893,dza,Algeria,2011,0,0,3
+894,dza,Algeria,2012,0,0,3
+895,dza,Algeria,2013,0,1,3
+896,dza,Algeria,2014,0,1,3
+897,dza,Algeria,2015,0,0,3
+898,dza,Algeria,2016,0,0,3
+899,dza,Algeria,2017,0,1,3
+900,dza,Algeria,2018,0,0,3
+901,dza,Algeria,2019,0,3,3
+902,dza,Algeria,2020,0,2,3
+903,dza,Algeria,2021,0,2,3
+904,dza,Algeria,2022,0,1,3
+905,dza,Algeria,2023,0,3,3
+906,dza,Algeria,2024,0,3,3
+907,dza,Algeria,2025,0,4,3
+908,ecu,Ecuador,2005,1,0,0
+909,ecu,Ecuador,2006,1,0,0
+910,ecu,Ecuador,2007,0,0,0
+911,ecu,Ecuador,2008,0,1,0
+912,ecu,Ecuador,2009,0,0,0
+913,ecu,Ecuador,2010,0,0,0
+914,ecu,Ecuador,2011,0,0,0
+915,ecu,Ecuador,2012,1,0,0
+916,ecu,Ecuador,2013,0,0,0
+917,ecu,Ecuador,2014,0,0,0
+918,ecu,Ecuador,2015,0,0,0
+919,ecu,Ecuador,2016,0,0,0
+920,ecu,Ecuador,2017,0,1,0
+921,ecu,Ecuador,2018,0,0,0
+922,ecu,Ecuador,2019,0,0,0
+923,ecu,Ecuador,2020,0,0,0
+924,ecu,Ecuador,2021,0,0,0
+925,ecu,Ecuador,2022,1,0,0
+926,ecu,Ecuador,2023,0,0,0
+927,ecu,Ecuador,2024,0,0,0
+928,ecu,Ecuador,2025,1,0,0
+929,egy,Egypt,1992,1,0,0
+930,egy,Egypt,1993,0,0,0
+931,egy,Egypt,1994,1,0,0
+932,egy,Egypt,1995,0,0,0
+933,egy,Egypt,1996,0,0,0
+934,egy,Egypt,1997,0,0,0
+935,egy,Egypt,1998,0,0,0
+936,egy,Egypt,1999,0,1,0
+937,egy,Egypt,2000,0,1,0
+938,egy,Egypt,2001,0,1,0
+939,egy,Egypt,2002,0,1,0
+940,egy,Egypt,2003,0,0,1
+941,egy,Egypt,2004,0,0,1
+942,egy,Egypt,2005,0,0,1
+943,egy,Egypt,2006,0,1,1
+944,egy,Egypt,2007,0,1,1
+945,egy,Egypt,2008,0,3,1
+946,egy,Egypt,2009,0,4,1
+947,egy,Egypt,2010,0,1,1
+948,egy,Egypt,2011,2,2,1
+949,egy,Egypt,2012,1,0,1
+950,egy,Egypt,2013,7,11,1
+951,egy,Egypt,2014,1,22,1
+952,egy,Egypt,2015,0,26,1
+953,egy,Egypt,2016,0,27,1
+954,egy,Egypt,2017,0,22,1
+955,egy,Egypt,2018,0,28,1
+956,egy,Egypt,2019,0,32,1
+957,egy,Egypt,2020,0,35,1
+958,egy,Egypt,2021,0,26,1
+959,egy,Egypt,2022,0,21,1
+960,egy,Egypt,2023,0,13,1
+961,egy,Egypt,2024,0,18,1
+962,egy,Egypt,2025,0,18,1
+963,eri,Eritrea,1997,0,1,0
+964,eri,Eritrea,1998,0,1,0
+965,eri,Eritrea,1999,0,1,0
+966,eri,Eritrea,2000,0,2,0
+967,eri,Eritrea,2001,0,17,0
+968,eri,Eritrea,2002,0,21,0
+969,eri,Eritrea,2003,0,20,0
+970,eri,Eritrea,2004,0,20,0
+971,eri,Eritrea,2005,0,19,0
+972,eri,Eritrea,2006,0,27,0
+973,eri,Eritrea,2007,2,18,0
+974,eri,Eritrea,2008,0,17,0
+975,eri,Eritrea,2009,0,34,0
+976,eri,Eritrea,2010,0,33,0
+977,eri,Eritrea,2011,0,36,0
+978,eri,Eritrea,2012,0,35,0
+979,eri,Eritrea,2013,0,26,0
+980,eri,Eritrea,2014,0,25,0
+981,eri,Eritrea,2015,0,19,0
+982,eri,Eritrea,2016,0,19,0
+983,eri,Eritrea,2017,0,16,0
+984,eri,Eritrea,2018,0,16,0
+985,eri,Eritrea,2019,0,16,0
+986,eri,Eritrea,2020,0,16,0
+987,eri,Eritrea,2021,0,16,0
+988,eri,Eritrea,2022,0,16,0
+989,eri,Eritrea,2023,0,16,0
+990,eri,Eritrea,2024,0,16,0
+991,eri,Eritrea,2025,0,16,0
+992,esh,Western Sahara,1992,0,2,0
+993,esh,Western Sahara,1993,0,1,0
+994,esh,Western Sahara,1994,0,1,0
+995,esh,Western Sahara,1995,0,1,0
+996,esh,Western Sahara,1996,0,0,0
+997,esh,Western Sahara,1997,0,0,0
+998,esh,Western Sahara,1998,0,0,0
+999,esh,Western Sahara,1999,0,0,0
+1000,esh,Western Sahara,2000,0,0,0
+1001,esh,Western Sahara,2001,0,0,0
+1002,esh,Western Sahara,2002,0,0,0
+1003,esh,Western Sahara,2003,0,0,0
+1004,esh,Western Sahara,2004,0,0,0
+1005,esh,Western Sahara,2005,0,0,0
+1006,esh,Western Sahara,2006,0,0,0
+1007,esh,Western Sahara,2007,0,0,0
+1008,esh,Western Sahara,2008,0,0,0
+1009,esh,Western Sahara,2009,0,0,0
+1010,esh,Western Sahara,2010,0,0,0
+1011,esh,Western Sahara,2011,0,0,0
+1012,esh,Western Sahara,2012,0,0,0
+1013,esh,Western Sahara,2013,0,0,0
+1014,esh,Western Sahara,2014,0,0,0
+1015,esh,Western Sahara,2015,0,0,0
+1016,esh,Western Sahara,2016,0,0,0
+1017,esh,Western Sahara,2017,0,0,0
+1018,esh,Western Sahara,2018,0,0,0
+1019,esh,Western Sahara,2019,0,0,0
+1020,esh,Western Sahara,2020,0,0,0
+1021,esh,Western Sahara,2021,0,0,0
+1022,esh,Western Sahara,2022,0,0,0
+1023,esh,Western Sahara,2023,0,0,0
+1024,esh,Western Sahara,2024,0,0,0
+1025,esh,Western Sahara,2025,0,0,0
+1026,esp,Spain,2000,1,0,0
+1027,esp,Spain,2001,0,0,0
+1028,esp,Spain,2002,0,0,0
+1029,esp,Spain,2003,0,0,0
+1030,esp,Spain,2004,0,0,0
+1031,esp,Spain,2005,0,0,0
+1032,esp,Spain,2006,0,0,0
+1033,esp,Spain,2007,0,0,0
+1034,esp,Spain,2008,0,0,0
+1035,esp,Spain,2009,0,0,0
+1036,esp,Spain,2010,0,0,0
+1037,esp,Spain,2011,0,0,0
+1038,esp,Spain,2012,0,0,0
+1039,esp,Spain,2013,0,0,0
+1040,esp,Spain,2014,0,0,0
+1041,esp,Spain,2015,0,0,0
+1042,esp,Spain,2016,0,0,0
+1043,esp,Spain,2017,0,0,0
+1044,esp,Spain,2018,0,0,0
+1045,esp,Spain,2019,0,0,0
+1046,esp,Spain,2020,0,0,0
+1047,esp,Spain,2021,0,0,0
+1048,esp,Spain,2022,0,0,0
+1049,esp,Spain,2023,0,0,0
+1050,esp,Spain,2024,0,0,0
+1051,esp,Spain,2025,0,0,0
+1052,eth,Ethiopia,1993,0,2,0
+1053,eth,Ethiopia,1994,0,6,0
+1054,eth,Ethiopia,1995,0,30,0
+1055,eth,Ethiopia,1996,0,9,0
+1056,eth,Ethiopia,1997,0,13,0
+1057,eth,Ethiopia,1998,2,13,0
+1058,eth,Ethiopia,1999,0,8,0
+1059,eth,Ethiopia,2000,0,7,0
+1060,eth,Ethiopia,2001,0,1,0
+1061,eth,Ethiopia,2002,0,1,0
+1062,eth,Ethiopia,2003,0,1,0
+1063,eth,Ethiopia,2004,0,0,0
+1064,eth,Ethiopia,2005,0,13,0
+1065,eth,Ethiopia,2006,0,18,0
+1066,eth,Ethiopia,2007,0,2,0
+1067,eth,Ethiopia,2008,0,2,0
+1068,eth,Ethiopia,2009,0,4,0
+1069,eth,Ethiopia,2010,0,4,0
+1070,eth,Ethiopia,2011,0,7,0
+1071,eth,Ethiopia,2012,0,6,0
+1072,eth,Ethiopia,2013,0,8,0
+1073,eth,Ethiopia,2014,0,18,0
+1074,eth,Ethiopia,2015,0,10,0
+1075,eth,Ethiopia,2016,0,16,0
+1076,eth,Ethiopia,2017,0,5,0
+1077,eth,Ethiopia,2018,1,0,0
+1078,eth,Ethiopia,2019,0,1,0
+1079,eth,Ethiopia,2020,0,7,0
+1080,eth,Ethiopia,2021,2,14,0
+1081,eth,Ethiopia,2022,0,1,0
+1082,eth,Ethiopia,2023,0,8,0
+1083,eth,Ethiopia,2024,0,6,0
+1084,eth,Ethiopia,2025,1,5,0
+1085,fra,France,2001,1,0,0
+1086,fra,France,2002,0,0,0
+1087,fra,France,2003,0,0,0
+1088,fra,France,2004,0,0,0
+1089,fra,France,2005,0,0,0
+1090,fra,France,2006,0,0,0
+1091,fra,France,2007,0,0,0
+1092,fra,France,2008,0,0,0
+1093,fra,France,2009,0,0,0
+1094,fra,France,2010,0,0,0
+1095,fra,France,2011,0,0,0
+1096,fra,France,2012,0,0,0
+1097,fra,France,2013,0,0,0
+1098,fra,France,2014,0,0,0
+1099,fra,France,2015,9,0,0
+1100,fra,France,2016,0,0,0
+1101,fra,France,2017,0,0,0
+1102,fra,France,2018,0,0,0
+1103,fra,France,2019,0,0,0
+1104,fra,France,2020,0,0,0
+1105,fra,France,2021,0,0,0
+1106,fra,France,2022,0,0,0
+1107,fra,France,2023,0,0,0
+1108,fra,France,2024,0,0,0
+1109,fra,France,2025,0,0,0
+1110,gab,Gabon,1998,0,3,0
+1111,gab,Gabon,1999,0,0,0
+1112,gab,Gabon,2000,0,0,0
+1113,gab,Gabon,2001,0,0,0
+1114,gab,Gabon,2002,0,0,0
+1115,gab,Gabon,2003,1,0,0
+1116,gab,Gabon,2004,0,0,0
+1117,gab,Gabon,2005,0,0,0
+1118,gab,Gabon,2006,0,0,0
+1119,gab,Gabon,2007,0,0,0
+1120,gab,Gabon,2008,0,0,0
+1121,gab,Gabon,2009,0,0,0
+1122,gab,Gabon,2010,0,0,0
+1123,gab,Gabon,2011,0,0,0
+1124,gab,Gabon,2012,0,0,0
+1125,gab,Gabon,2013,0,0,0
+1126,gab,Gabon,2014,0,0,0
+1127,gab,Gabon,2015,0,0,0
+1128,gab,Gabon,2016,0,0,0
+1129,gab,Gabon,2017,0,0,0
+1130,gab,Gabon,2018,0,0,0
+1131,gab,Gabon,2019,0,0,0
+1132,gab,Gabon,2020,0,0,0
+1133,gab,Gabon,2021,0,0,0
+1134,gab,Gabon,2022,0,0,0
+1135,gab,Gabon,2023,0,0,0
+1136,gab,Gabon,2024,0,0,0
+1137,gab,Gabon,2025,0,0,0
+1138,gbr,UK,1995,1,0,0
+1139,gbr,UK,1996,0,0,0
+1140,gbr,UK,1997,0,0,0
+1141,gbr,UK,1998,0,0,0
+1142,gbr,UK,1999,1,0,0
+1143,gbr,UK,2000,0,0,0
+1144,gbr,UK,2001,1,0,0
+1145,gbr,UK,2002,0,0,0
+1146,gbr,UK,2003,0,0,0
+1147,gbr,UK,2004,0,0,0
+1148,gbr,UK,2005,0,0,0
+1149,gbr,UK,2006,0,0,0
+1150,gbr,UK,2007,0,0,0
+1151,gbr,UK,2008,0,0,0
+1152,gbr,UK,2009,0,0,0
+1153,gbr,UK,2010,0,0,0
+1154,gbr,UK,2011,0,0,0
+1155,gbr,UK,2012,0,0,0
+1156,gbr,UK,2013,0,0,0
+1157,gbr,UK,2014,0,0,0
+1158,gbr,UK,2015,0,0,0
+1159,gbr,UK,2016,0,0,0
+1160,gbr,UK,2017,0,0,0
+1161,gbr,UK,2018,0,0,0
+1162,gbr,UK,2019,1,0,0
+1163,gbr,UK,2020,0,0,0
+1164,gbr,UK,2021,0,0,0
+1165,gbr,UK,2022,0,0,0
+1166,gbr,UK,2023,0,0,0
+1167,gbr,UK,2024,0,0,0
+1168,gbr,UK,2025,0,0,0
+1169,geo,Georgia,1993,3,0,0
+1170,geo,Georgia,1994,0,0,0
+1171,geo,Georgia,1995,0,0,0
+1172,geo,Georgia,1996,0,0,0
+1173,geo,Georgia,1997,0,0,0
+1174,geo,Georgia,1998,1,0,0
+1175,geo,Georgia,1999,0,0,0
+1176,geo,Georgia,2000,1,0,0
+1177,geo,Georgia,2001,1,0,0
+1178,geo,Georgia,2002,0,0,0
+1179,geo,Georgia,2003,0,0,0
+1180,geo,Georgia,2004,0,0,0
+1181,geo,Georgia,2005,0,0,0
+1182,geo,Georgia,2006,0,0,0
+1183,geo,Georgia,2007,0,0,0
+1184,geo,Georgia,2008,3,0,0
+1185,geo,Georgia,2009,0,0,0
+1186,geo,Georgia,2010,0,0,0
+1187,geo,Georgia,2011,0,0,0
+1188,geo,Georgia,2012,0,0,0
+1189,geo,Georgia,2013,0,0,0
+1190,geo,Georgia,2014,0,0,0
+1191,geo,Georgia,2015,0,0,0
+1192,geo,Georgia,2016,0,0,0
+1193,geo,Georgia,2017,0,0,0
+1194,geo,Georgia,2018,0,0,0
+1195,geo,Georgia,2019,0,0,0
+1196,geo,Georgia,2020,0,0,0
+1197,geo,Georgia,2021,1,0,0
+1198,geo,Georgia,2022,0,1,0
+1199,geo,Georgia,2023,0,0,0
+1200,geo,Georgia,2024,0,0,0
+1201,geo,Georgia,2025,0,1,0
+1202,gha,Ghana,1992,0,1,0
+1203,gha,Ghana,1993,0,0,0
+1204,gha,Ghana,1994,0,0,0
+1205,gha,Ghana,1995,0,0,0
+1206,gha,Ghana,1996,0,0,0
+1207,gha,Ghana,1997,0,0,0
+1208,gha,Ghana,1998,0,0,0
+1209,gha,Ghana,1999,0,0,0
+1210,gha,Ghana,2000,0,0,0
+1211,gha,Ghana,2001,0,0,0
+1212,gha,Ghana,2002,0,0,0
+1213,gha,Ghana,2003,0,0,0
+1214,gha,Ghana,2004,0,0,0
+1215,gha,Ghana,2005,0,0,0
+1216,gha,Ghana,2006,0,0,0
+1217,gha,Ghana,2007,0,0,0
+1218,gha,Ghana,2008,0,0,0
+1219,gha,Ghana,2009,0,0,0
+1220,gha,Ghana,2010,0,0,0
+1221,gha,Ghana,2011,0,0,0
+1222,gha,Ghana,2012,0,0,0
+1223,gha,Ghana,2013,0,0,0
+1224,gha,Ghana,2014,0,0,0
+1225,gha,Ghana,2015,1,0,0
+1226,gha,Ghana,2016,0,0,0
+1227,gha,Ghana,2017,0,0,0
+1228,gha,Ghana,2018,0,0,0
+1229,gha,Ghana,2019,1,0,0
+1230,gha,Ghana,2020,0,0,0
+1231,gha,Ghana,2021,0,0,0
+1232,gha,Ghana,2022,0,0,0
+1233,gha,Ghana,2023,0,0,0
+1234,gha,Ghana,2024,0,0,0
+1235,gha,Ghana,2025,0,0,0
+1236,gin,Guinea,2014,3,0,0
+1237,gin,Guinea,2015,0,0,0
+1238,gin,Guinea,2016,1,0,0
+1239,gin,Guinea,2017,0,0,0
+1240,gin,Guinea,2018,0,0,0
+1241,gin,Guinea,2019,0,0,0
+1242,gin,Guinea,2020,0,0,0
+1243,gin,Guinea,2021,0,0,0
+1244,gin,Guinea,2022,0,0,0
+1245,gin,Guinea,2023,0,0,0
+1246,gin,Guinea,2024,0,1,0
+1247,gin,Guinea,2025,0,0,0
+1248,gmb,Gambia,2004,1,0,0
+1249,gmb,Gambia,2005,0,0,0
+1250,gmb,Gambia,2006,0,1,0
+1251,gmb,Gambia,2007,0,1,0
+1252,gmb,Gambia,2008,0,1,0
+1253,gmb,Gambia,2009,1,0,0
+1254,gmb,Gambia,2010,0,0,0
+1255,gmb,Gambia,2011,0,0,0
+1256,gmb,Gambia,2012,0,0,0
+1257,gmb,Gambia,2013,0,0,0
+1258,gmb,Gambia,2014,0,0,0
+1259,gmb,Gambia,2015,0,1,0
+1260,gmb,Gambia,2016,0,2,0
+1261,gmb,Gambia,2017,0,0,0
+1262,gmb,Gambia,2018,0,0,0
+1263,gmb,Gambia,2019,0,0,0
+1264,gmb,Gambia,2020,0,0,0
+1265,gmb,Gambia,2021,0,0,0
+1266,gmb,Gambia,2022,0,0,0
+1267,gmb,Gambia,2023,0,0,0
+1268,gmb,Gambia,2024,0,0,0
+1269,gmb,Gambia,2025,0,0,0
+1270,gnq,Equatorial Guinea,2017,0,1,0
+1271,gnq,Equatorial Guinea,2018,0,0,0
+1272,gnq,Equatorial Guinea,2019,0,0,0
+1273,gnq,Equatorial Guinea,2020,0,0,0
+1274,gnq,Equatorial Guinea,2021,0,0,0
+1275,gnq,Equatorial Guinea,2022,0,0,0
+1276,gnq,Equatorial Guinea,2023,0,0,0
+1277,gnq,Equatorial Guinea,2024,0,0,0
+1278,gnq,Equatorial Guinea,2025,0,0,0
+1279,grc,Greece,2010,1,0,0
+1280,grc,Greece,2011,0,0,0
+1281,grc,Greece,2012,0,0,0
+1282,grc,Greece,2013,0,0,0
+1283,grc,Greece,2014,0,0,0
+1284,grc,Greece,2015,0,0,0
+1285,grc,Greece,2016,0,0,0
+1286,grc,Greece,2017,0,0,0
+1287,grc,Greece,2018,0,0,0
+1288,grc,Greece,2019,0,0,0
+1289,grc,Greece,2020,0,0,0
+1290,grc,Greece,2021,1,0,0
+1291,grc,Greece,2022,0,0,0
+1292,grc,Greece,2023,0,0,0
+1293,grc,Greece,2024,0,0,0
+1294,grc,Greece,2025,0,0,0
+1295,gtm,Guatemala,1994,1,0,0
+1296,gtm,Guatemala,1995,1,0,0
+1297,gtm,Guatemala,1996,2,0,0
+1298,gtm,Guatemala,1997,3,0,0
+1299,gtm,Guatemala,1998,0,0,0
+1300,gtm,Guatemala,1999,1,0,0
+1301,gtm,Guatemala,2000,1,0,0
+1302,gtm,Guatemala,2001,1,0,0
+1303,gtm,Guatemala,2002,0,0,0
+1304,gtm,Guatemala,2003,1,0,0
+1305,gtm,Guatemala,2004,0,0,0
+1306,gtm,Guatemala,2005,0,0,0
+1307,gtm,Guatemala,2006,1,0,0
+1308,gtm,Guatemala,2007,1,0,0
+1309,gtm,Guatemala,2008,2,0,0
+1310,gtm,Guatemala,2009,2,0,0
+1311,gtm,Guatemala,2010,0,0,0
+1312,gtm,Guatemala,2011,1,0,0
+1313,gtm,Guatemala,2012,0,0,0
+1314,gtm,Guatemala,2013,2,0,0
+1315,gtm,Guatemala,2014,0,0,0
+1316,gtm,Guatemala,2015,2,0,0
+1317,gtm,Guatemala,2016,1,0,0
+1318,gtm,Guatemala,2017,0,1,0
+1319,gtm,Guatemala,2018,1,0,0
+1320,gtm,Guatemala,2019,0,0,0
+1321,gtm,Guatemala,2020,2,0,0
+1322,gtm,Guatemala,2021,0,0,0
+1323,gtm,Guatemala,2022,1,1,0
+1324,gtm,Guatemala,2023,0,1,0
+1325,gtm,Guatemala,2024,0,1,0
+1326,gtm,Guatemala,2025,2,1,0
+1327,hnd,Honduras,1993,1,0,0
+1328,hnd,Honduras,1994,0,0,0
+1329,hnd,Honduras,1995,0,0,0
+1330,hnd,Honduras,1996,0,0,0
+1331,hnd,Honduras,1997,0,0,0
+1332,hnd,Honduras,1998,0,0,0
+1333,hnd,Honduras,1999,0,0,0
+1334,hnd,Honduras,2000,0,0,0
+1335,hnd,Honduras,2001,0,0,0
+1336,hnd,Honduras,2002,0,0,0
+1337,hnd,Honduras,2003,1,0,0
+1338,hnd,Honduras,2004,0,0,0
+1339,hnd,Honduras,2005,0,0,0
+1340,hnd,Honduras,2006,0,0,0
+1341,hnd,Honduras,2007,1,0,0
+1342,hnd,Honduras,2008,0,0,0
+1343,hnd,Honduras,2009,2,0,0
+1344,hnd,Honduras,2010,9,0,0
+1345,hnd,Honduras,2011,4,0,0
+1346,hnd,Honduras,2012,1,0,0
+1347,hnd,Honduras,2013,2,0,0
+1348,hnd,Honduras,2014,2,0,0
+1349,hnd,Honduras,2015,0,0,0
+1350,hnd,Honduras,2016,0,0,0
+1351,hnd,Honduras,2017,4,0,0
+1352,hnd,Honduras,2018,0,0,0
+1353,hnd,Honduras,2019,4,1,0
+1354,hnd,Honduras,2020,4,0,0
+1355,hnd,Honduras,2021,0,0,0
+1356,hnd,Honduras,2022,2,0,0
+1357,hnd,Honduras,2023,1,0,0
+1358,hnd,Honduras,2024,1,0,0
+1359,hnd,Honduras,2025,1,0,0
+1360,hrv,Croatia,1992,1,0,0
+1361,hrv,Croatia,1993,0,0,0
+1362,hrv,Croatia,1994,0,0,0
+1363,hrv,Croatia,1995,1,0,0
+1364,hrv,Croatia,1996,0,0,0
+1365,hrv,Croatia,1997,0,0,0
+1366,hrv,Croatia,1998,0,0,0
+1367,hrv,Croatia,1999,0,0,0
+1368,hrv,Croatia,2000,0,0,0
+1369,hrv,Croatia,2001,0,0,0
+1370,hrv,Croatia,2002,0,0,0
+1371,hrv,Croatia,2003,0,0,0
+1372,hrv,Croatia,2004,0,0,0
+1373,hrv,Croatia,2005,0,0,0
+1374,hrv,Croatia,2006,0,0,0
+1375,hrv,Croatia,2007,0,0,0
+1376,hrv,Croatia,2008,2,0,0
+1377,hrv,Croatia,2009,0,0,0
+1378,hrv,Croatia,2010,0,0,0
+1379,hrv,Croatia,2011,0,0,0
+1380,hrv,Croatia,2012,0,0,0
+1381,hrv,Croatia,2013,0,0,0
+1382,hrv,Croatia,2014,0,0,0
+1383,hrv,Croatia,2015,0,0,0
+1384,hrv,Croatia,2016,0,0,0
+1385,hrv,Croatia,2017,0,0,0
+1386,hrv,Croatia,2018,0,0,0
+1387,hrv,Croatia,2019,0,0,0
+1388,hrv,Croatia,2020,0,0,0
+1389,hrv,Croatia,2021,0,0,0
+1390,hrv,Croatia,2022,0,0,0
+1391,hrv,Croatia,2023,0,0,0
+1392,hrv,Croatia,2024,0,0,0
+1393,hrv,Croatia,2025,0,0,0
+1394,hti,Haiti,1992,1,0,0
+1395,hti,Haiti,1993,0,0,0
+1396,hti,Haiti,1994,0,0,0
+1397,hti,Haiti,1995,0,0,0
+1398,hti,Haiti,1996,0,0,0
+1399,hti,Haiti,1997,0,0,0
+1400,hti,Haiti,1998,0,0,0
+1401,hti,Haiti,1999,0,0,0
+1402,hti,Haiti,2000,2,0,0
+1403,hti,Haiti,2001,1,0,0
+1404,hti,Haiti,2002,0,0,0
+1405,hti,Haiti,2003,0,0,0
+1406,hti,Haiti,2004,1,0,0
+1407,hti,Haiti,2005,2,0,0
+1408,hti,Haiti,2006,0,0,0
+1409,hti,Haiti,2007,2,0,0
+1410,hti,Haiti,2008,0,0,0
+1411,hti,Haiti,2009,0,0,0
+1412,hti,Haiti,2010,0,0,0
+1413,hti,Haiti,2011,0,0,0
+1414,hti,Haiti,2012,0,0,0
+1415,hti,Haiti,2013,0,0,0
+1416,hti,Haiti,2014,0,0,0
+1417,hti,Haiti,2015,0,0,0
+1418,hti,Haiti,2016,0,0,0
+1419,hti,Haiti,2017,0,0,0
+1420,hti,Haiti,2018,0,0,1
+1421,hti,Haiti,2019,2,0,1
+1422,hti,Haiti,2020,0,0,1
+1423,hti,Haiti,2021,1,0,1
+1424,hti,Haiti,2022,8,0,1
+1425,hti,Haiti,2023,1,0,1
+1426,hti,Haiti,2024,2,0,1
+1427,hti,Haiti,2025,0,0,1
+1428,idn,Indonesia,1992,0,2,0
+1429,idn,Indonesia,1993,0,1,0
+1430,idn,Indonesia,1994,0,1,0
+1431,idn,Indonesia,1995,0,4,0
+1432,idn,Indonesia,1996,1,4,0
+1433,idn,Indonesia,1997,2,2,0
+1434,idn,Indonesia,1998,0,0,0
+1435,idn,Indonesia,1999,0,0,0
+1436,idn,Indonesia,2000,0,0,0
+1437,idn,Indonesia,2001,0,0,0
+1438,idn,Indonesia,2002,0,1,0
+1439,idn,Indonesia,2003,2,0,0
+1440,idn,Indonesia,2004,0,0,0
+1441,idn,Indonesia,2005,0,0,1
+1442,idn,Indonesia,2006,1,0,1
+1443,idn,Indonesia,2007,0,0,1
+1444,idn,Indonesia,2008,0,0,1
+1445,idn,Indonesia,2009,1,0,1
+1446,idn,Indonesia,2010,3,1,1
+1447,idn,Indonesia,2011,0,0,1
+1448,idn,Indonesia,2012,1,0,1
+1449,idn,Indonesia,2013,0,0,1
+1450,idn,Indonesia,2014,0,0,1
+1451,idn,Indonesia,2015,0,0,1
+1452,idn,Indonesia,2016,0,0,1
+1453,idn,Indonesia,2017,0,0,1
+1454,idn,Indonesia,2018,1,0,1
+1455,idn,Indonesia,2019,0,0,1
+1456,idn,Indonesia,2020,0,0,1
+1457,idn,Indonesia,2021,1,0,1
+1458,idn,Indonesia,2022,0,0,1
+1459,idn,Indonesia,2023,0,0,1
+1460,idn,Indonesia,2024,1,0,1
+1461,idn,Indonesia,2025,0,0,1
+1462,ind,India,1992,3,1,0
+1463,ind,India,1993,2,0,0
+1464,ind,India,1994,1,1,0
+1465,ind,India,1995,1,0,0
+1466,ind,India,1996,2,0,0
+1467,ind,India,1997,7,0,0
+1468,ind,India,1998,0,0,0
+1469,ind,India,1999,3,0,0
+1470,ind,India,2000,4,0,0
+1471,ind,India,2001,1,0,0
+1472,ind,India,2002,3,1,0
+1473,ind,India,2003,3,0,0
+1474,ind,India,2004,3,0,0
+1475,ind,India,2005,0,0,0
+1476,ind,India,2006,2,0,0
+1477,ind,India,2007,3,0,0
+1478,ind,India,2008,5,0,0
+1479,ind,India,2009,1,1,0
+1480,ind,India,2010,3,0,0
+1481,ind,India,2011,2,2,0
+1482,ind,India,2012,4,3,0
+1483,ind,India,2013,6,1,0
+1484,ind,India,2014,2,1,0
+1485,ind,India,2015,4,4,0
+1486,ind,India,2016,5,1,0
+1487,ind,India,2017,5,2,0
+1488,ind,India,2018,5,1,0
+1489,ind,India,2019,1,2,0
+1490,ind,India,2020,2,4,0
+1491,ind,India,2021,5,7,0
+1492,ind,India,2022,2,7,0
+1493,ind,India,2023,1,7,0
+1494,ind,India,2024,1,3,0
+1495,ind,India,2025,2,2,0
+1496,irl,Ireland,1996,1,0,0
+1497,irl,Ireland,1997,0,0,0
+1498,irl,Ireland,1998,0,0,0
+1499,irl,Ireland,1999,0,0,0
+1500,irl,Ireland,2000,0,0,0
+1501,irl,Ireland,2001,0,0,0
+1502,irl,Ireland,2002,0,0,0
+1503,irl,Ireland,2003,0,0,0
+1504,irl,Ireland,2004,0,0,0
+1505,irl,Ireland,2005,0,0,0
+1506,irl,Ireland,2006,0,0,0
+1507,irl,Ireland,2007,0,0,0
+1508,irl,Ireland,2008,0,0,0
+1509,irl,Ireland,2009,0,0,0
+1510,irl,Ireland,2010,0,0,0
+1511,irl,Ireland,2011,0,0,0
+1512,irl,Ireland,2012,0,0,0
+1513,irl,Ireland,2013,0,0,0
+1514,irl,Ireland,2014,0,0,0
+1515,irl,Ireland,2015,0,0,0
+1516,irl,Ireland,2016,0,0,0
+1517,irl,Ireland,2017,0,0,0
+1518,irl,Ireland,2018,0,0,0
+1519,irl,Ireland,2019,0,0,0
+1520,irl,Ireland,2020,0,0,0
+1521,irl,Ireland,2021,0,0,0
+1522,irl,Ireland,2022,0,0,0
+1523,irl,Ireland,2023,0,0,0
+1524,irl,Ireland,2024,0,0,0
+1525,irl,Ireland,2025,0,0,0
+1526,irn,Iran,1992,0,3,0
+1527,irn,Iran,1993,0,3,0
+1528,irn,Iran,1994,0,1,0
+1529,irn,Iran,1995,0,1,0
+1530,irn,Iran,1996,0,1,0
+1531,irn,Iran,1997,1,2,0
+1532,irn,Iran,1998,1,0,0
+1533,irn,Iran,1999,0,2,0
+1534,irn,Iran,2000,0,6,0
+1535,irn,Iran,2001,0,5,0
+1536,irn,Iran,2002,0,2,0
+1537,irn,Iran,2003,1,3,0
+1538,irn,Iran,2004,0,1,0
+1539,irn,Iran,2005,0,2,0
+1540,irn,Iran,2006,0,1,0
+1541,irn,Iran,2007,0,11,0
+1542,irn,Iran,2008,0,6,0
+1543,irn,Iran,2009,1,28,0
+1544,irn,Iran,2010,0,36,0
+1545,irn,Iran,2011,0,47,0
+1546,irn,Iran,2012,1,44,0
+1547,irn,Iran,2013,0,33,0
+1548,irn,Iran,2014,0,30,0
+1549,irn,Iran,2015,0,19,0
+1550,irn,Iran,2016,0,9,0
+1551,irn,Iran,2017,0,4,0
+1552,irn,Iran,2018,0,10,0
+1553,irn,Iran,2019,0,12,0
+1554,irn,Iran,2020,1,12,0
+1555,irn,Iran,2021,0,11,0
+1556,irn,Iran,2022,0,55,0
+1557,irn,Iran,2023,0,17,0
+1558,irn,Iran,2024,0,18,0
+1559,irn,Iran,2025,3,5,0
+1560,irq,Iraq,1992,0,1,0
+1561,irq,Iraq,1993,0,1,0
+1562,irq,Iraq,1994,1,2,0
+1563,irq,Iraq,1995,0,1,0
+1564,irq,Iraq,1996,0,1,0
+1565,irq,Iraq,1997,0,1,0
+1566,irq,Iraq,1998,0,1,0
+1567,irq,Iraq,1999,0,0,0
+1568,irq,Iraq,2000,0,0,0
+1569,irq,Iraq,2001,0,0,0
+1570,irq,Iraq,2002,0,0,0
+1571,irq,Iraq,2003,21,0,1
+1572,irq,Iraq,2004,38,0,2
+1573,irq,Iraq,2005,27,4,2
+1574,irq,Iraq,2006,55,1,2
+1575,irq,Iraq,2007,51,2,2
+1576,irq,Iraq,2008,16,1,2
+1577,irq,Iraq,2009,4,0,2
+1578,irq,Iraq,2010,9,1,2
+1579,irq,Iraq,2011,7,1,2
+1580,irq,Iraq,2012,3,1,2
+1581,irq,Iraq,2013,12,0,2
+1582,irq,Iraq,2014,6,0,9
+1583,irq,Iraq,2015,6,0,9
+1584,irq,Iraq,2016,11,0,9
+1585,irq,Iraq,2017,10,1,9
+1586,irq,Iraq,2018,0,0,9
+1587,irq,Iraq,2019,2,1,9
+1588,irq,Iraq,2020,3,3,10
+1589,irq,Iraq,2021,0,4,10
+1590,irq,Iraq,2022,0,3,10
+1591,irq,Iraq,2023,0,4,10
+1592,irq,Iraq,2024,3,3,10
+1593,irq,Iraq,2025,1,3,10
+1594,isr,Israel,1992,0,2,0
+1595,isr,Israel,1993,0,2,0
+1596,isr,Israel,1994,0,1,0
+1597,isr,Israel,1995,0,0,0
+1598,isr,Israel,1996,0,0,0
+1599,isr,Israel,1997,0,0,0
+1600,isr,Israel,1998,0,0,0
+1601,isr,Israel,1999,0,0,0
+1602,isr,Israel,2000,0,0,0
+1603,isr,Israel,2001,0,0,0
+1604,isr,Israel,2002,0,0,0
+1605,isr,Israel,2003,0,0,0
+1606,isr,Israel,2004,0,0,0
+1607,isr,Israel,2005,0,0,0
+1608,isr,Israel,2006,0,0,0
+1609,isr,Israel,2007,0,2,0
+1610,isr,Israel,2008,0,4,0
+1611,isr,Israel,2009,0,0,0
+1612,isr,Israel,2010,0,0,0
+1613,isr,Israel,2011,0,7,0
+1614,isr,Israel,2012,0,3,0
+1615,isr,Israel,2013,0,3,0
+1616,isr,Israel,2014,0,4,0
+1617,isr,Israel,2015,0,1,0
+1618,isr,Israel,2016,0,7,0
+1619,isr,Israel,2017,0,4,0
+1620,isr,Israel,2018,0,3,0
+1621,isr,Israel,2019,0,0,0
+1622,isr,Israel,2020,0,3,0
+1623,isr,Israel,2021,0,2,0
+1624,isr,Israel,2022,0,0,0
+1625,isr,Israel,2023,4,26,0
+1626,isr,Israel,2024,1,52,0
+1627,isr,Israel,2025,0,30,0
+1628,ita,Italy,2012,0,1,0
+1629,ita,Italy,2013,0,1,0
+1630,ita,Italy,2014,0,0,0
+1631,ita,Italy,2015,0,0,0
+1632,ita,Italy,2016,0,0,0
+1633,ita,Italy,2017,0,0,0
+1634,ita,Italy,2018,0,0,0
+1635,ita,Italy,2019,0,0,0
+1636,ita,Italy,2020,0,0,0
+1637,ita,Italy,2021,0,0,0
+1638,ita,Italy,2022,0,0,0
+1639,ita,Italy,2023,0,0,0
+1640,ita,Italy,2024,0,0,0
+1641,ita,Italy,2025,0,0,0
+1642,jor,Jordan,2013,0,2,0
+1643,jor,Jordan,2014,0,0,0
+1644,jor,Jordan,2015,0,0,0
+1645,jor,Jordan,2016,0,0,0
+1646,jor,Jordan,2017,0,0,0
+1647,jor,Jordan,2018,0,0,0
+1648,jor,Jordan,2019,0,0,0
+1649,jor,Jordan,2020,0,1,0
+1650,jor,Jordan,2021,0,1,0
+1651,jor,Jordan,2022,0,1,0
+1652,jor,Jordan,2023,0,0,0
+1653,jor,Jordan,2024,0,2,0
+1654,jor,Jordan,2025,0,0,0
+1655,jpn,Japan,2003,1,0,0
+1656,jpn,Japan,2004,0,0,0
+1657,jpn,Japan,2005,0,0,0
+1658,jpn,Japan,2006,0,0,0
+1659,jpn,Japan,2007,0,0,0
+1660,jpn,Japan,2008,0,0,0
+1661,jpn,Japan,2009,0,0,0
+1662,jpn,Japan,2010,0,0,0
+1663,jpn,Japan,2011,0,0,0
+1664,jpn,Japan,2012,0,0,0
+1665,jpn,Japan,2013,0,0,0
+1666,jpn,Japan,2014,0,0,0
+1667,jpn,Japan,2015,0,0,0
+1668,jpn,Japan,2016,0,0,0
+1669,jpn,Japan,2017,0,0,0
+1670,jpn,Japan,2018,0,0,0
+1671,jpn,Japan,2019,0,0,0
+1672,jpn,Japan,2020,0,0,0
+1673,jpn,Japan,2021,0,0,0
+1674,jpn,Japan,2022,0,0,0
+1675,jpn,Japan,2023,0,0,0
+1676,jpn,Japan,2024,0,0,0
+1677,jpn,Japan,2025,0,0,0
+1678,kaz,Kazakhstan,2002,0,1,0
+1679,kaz,Kazakhstan,2003,0,1,0
+1680,kaz,Kazakhstan,2004,1,0,0
+1681,kaz,Kazakhstan,2005,0,0,0
+1682,kaz,Kazakhstan,2006,0,0,0
+1683,kaz,Kazakhstan,2007,1,0,0
+1684,kaz,Kazakhstan,2008,0,0,0
+1685,kaz,Kazakhstan,2009,1,1,0
+1686,kaz,Kazakhstan,2010,0,1,0
+1687,kaz,Kazakhstan,2011,0,1,0
+1688,kaz,Kazakhstan,2012,0,0,0
+1689,kaz,Kazakhstan,2013,0,0,0
+1690,kaz,Kazakhstan,2014,0,0,0
+1691,kaz,Kazakhstan,2015,0,0,0
+1692,kaz,Kazakhstan,2016,0,3,0
+1693,kaz,Kazakhstan,2017,0,2,0
+1694,kaz,Kazakhstan,2018,0,0,0
+1695,kaz,Kazakhstan,2019,0,1,0
+1696,kaz,Kazakhstan,2020,0,1,0
+1697,kaz,Kazakhstan,2021,0,1,0
+1698,kaz,Kazakhstan,2022,1,0,0
+1699,kaz,Kazakhstan,2023,0,0,0
+1700,kaz,Kazakhstan,2024,0,0,0
+1701,kaz,Kazakhstan,2025,0,0,0
+1702,ken,Kenya,2000,1,0,0
+1703,ken,Kenya,2001,0,0,0
+1704,ken,Kenya,2002,0,0,0
+1705,ken,Kenya,2003,0,0,0
+1706,ken,Kenya,2004,0,0,0
+1707,ken,Kenya,2005,0,0,0
+1708,ken,Kenya,2006,0,0,0
+1709,ken,Kenya,2007,0,0,0
+1710,ken,Kenya,2008,1,0,0
+1711,ken,Kenya,2009,1,0,0
+1712,ken,Kenya,2010,0,0,0
+1713,ken,Kenya,2011,0,0,0
+1714,ken,Kenya,2012,0,0,0
+1715,ken,Kenya,2013,1,0,0
+1716,ken,Kenya,2014,0,0,0
+1717,ken,Kenya,2015,1,0,0
+1718,ken,Kenya,2016,0,0,0
+1719,ken,Kenya,2017,0,0,0
+1720,ken,Kenya,2018,0,0,0
+1721,ken,Kenya,2019,0,0,0
+1722,ken,Kenya,2020,0,0,0
+1723,ken,Kenya,2021,0,0,0
+1724,ken,Kenya,2022,1,0,0
+1725,ken,Kenya,2023,0,0,0
+1726,ken,Kenya,2024,0,0,0
+1727,ken,Kenya,2025,0,0,0
+1728,kgz,Kyrgyz Republic,2003,1,0,0
+1729,kgz,Kyrgyz Republic,2004,0,0,0
+1730,kgz,Kyrgyz Republic,2005,0,0,0
+1731,kgz,Kyrgyz Republic,2006,0,0,0
+1732,kgz,Kyrgyz Republic,2007,1,0,0
+1733,kgz,Kyrgyz Republic,2008,0,0,0
+1734,kgz,Kyrgyz Republic,2009,0,0,0
+1735,kgz,Kyrgyz Republic,2010,0,2,0
+1736,kgz,Kyrgyz Republic,2011,0,1,0
+1737,kgz,Kyrgyz Republic,2012,0,1,0
+1738,kgz,Kyrgyz Republic,2013,0,1,0
+1739,kgz,Kyrgyz Republic,2014,0,1,0
+1740,kgz,Kyrgyz Republic,2015,0,1,0
+1741,kgz,Kyrgyz Republic,2016,0,1,0
+1742,kgz,Kyrgyz Republic,2017,0,1,0
+1743,kgz,Kyrgyz Republic,2018,0,1,0
+1744,kgz,Kyrgyz Republic,2019,0,1,0
+1745,kgz,Kyrgyz Republic,2020,0,0,0
+1746,kgz,Kyrgyz Republic,2021,0,0,0
+1747,kgz,Kyrgyz Republic,2022,0,0,0
+1748,kgz,Kyrgyz Republic,2023,0,0,0
+1749,kgz,Kyrgyz Republic,2024,0,2,0
+1750,kgz,Kyrgyz Republic,2025,0,1,0
+1751,khm,Cambodia,1994,3,0,0
+1752,khm,Cambodia,1995,0,0,0
+1753,khm,Cambodia,1996,1,0,0
+1754,khm,Cambodia,1997,3,0,0
+1755,khm,Cambodia,1998,0,0,0
+1756,khm,Cambodia,1999,0,0,0
+1757,khm,Cambodia,2000,0,0,0
+1758,khm,Cambodia,2001,0,0,0
+1759,khm,Cambodia,2002,0,0,0
+1760,khm,Cambodia,2003,1,0,0
+1761,khm,Cambodia,2004,0,0,0
+1762,khm,Cambodia,2005,0,1,0
+1763,khm,Cambodia,2006,0,1,0
+1764,khm,Cambodia,2007,0,1,0
+1765,khm,Cambodia,2008,1,0,0
+1766,khm,Cambodia,2009,0,1,0
+1767,khm,Cambodia,2010,0,0,0
+1768,khm,Cambodia,2011,0,0,0
+1769,khm,Cambodia,2012,1,1,0
+1770,khm,Cambodia,2013,0,0,0
+1771,khm,Cambodia,2014,2,0,0
+1772,khm,Cambodia,2015,0,0,0
+1773,khm,Cambodia,2016,0,0,0
+1774,khm,Cambodia,2017,0,2,0
+1775,khm,Cambodia,2018,0,0,0
+1776,khm,Cambodia,2019,0,0,0
+1777,khm,Cambodia,2020,0,2,0
+1778,khm,Cambodia,2021,0,3,0
+1779,khm,Cambodia,2022,0,2,0
+1780,khm,Cambodia,2023,0,0,0
+1781,khm,Cambodia,2024,1,0,0
+1782,khm,Cambodia,2025,0,4,0
+1783,kor,South Korea,1992,0,1,0
+1784,kor,South Korea,1993,0,2,0
+1785,kor,South Korea,1994,0,1,0
+1786,kor,South Korea,1995,0,0,0
+1787,kor,South Korea,1996,0,0,0
+1788,kor,South Korea,1997,0,0,0
+1789,kor,South Korea,1998,0,2,0
+1790,kor,South Korea,1999,0,1,0
+1791,kor,South Korea,2000,0,0,0
+1792,kor,South Korea,2001,0,3,0
+1793,kor,South Korea,2002,0,0,0
+1794,kor,South Korea,2003,0,0,0
+1795,kor,South Korea,2004,0,0,0
+1796,kor,South Korea,2005,0,0,0
+1797,kor,South Korea,2006,0,0,0
+1798,kor,South Korea,2007,0,0,0
+1799,kor,South Korea,2008,0,0,0
+1800,kor,South Korea,2009,0,0,0
+1801,kor,South Korea,2010,0,0,0
+1802,kor,South Korea,2011,0,0,0
+1803,kor,South Korea,2012,0,0,0
+1804,kor,South Korea,2013,0,0,0
+1805,kor,South Korea,2014,0,0,0
+1806,kor,South Korea,2015,0,0,0
+1807,kor,South Korea,2016,0,0,0
+1808,kor,South Korea,2017,0,0,0
+1809,kor,South Korea,2018,0,0,0
+1810,kor,South Korea,2019,0,0,0
+1811,kor,South Korea,2020,0,0,0
+1812,kor,South Korea,2021,0,0,0
+1813,kor,South Korea,2022,0,0,0
+1814,kor,South Korea,2023,0,0,0
+1815,kor,South Korea,2024,0,0,0
+1816,kor,South Korea,2025,0,0,0
+1817,kwt,Kuwait,1992,0,18,0
+1818,kwt,Kuwait,1993,0,18,0
+1819,kwt,Kuwait,1994,0,18,0
+1820,kwt,Kuwait,1995,0,18,0
+1821,kwt,Kuwait,1996,0,15,0
+1822,kwt,Kuwait,1997,0,8,0
+1823,kwt,Kuwait,1998,0,5,0
+1824,kwt,Kuwait,1999,0,2,0
+1825,kwt,Kuwait,2000,0,2,0
+1826,kwt,Kuwait,2001,1,2,0
+1827,kwt,Kuwait,2002,0,2,0
+1828,kwt,Kuwait,2003,0,2,0
+1829,kwt,Kuwait,2004,0,0,0
+1830,kwt,Kuwait,2005,0,0,0
+1831,kwt,Kuwait,2006,0,0,0
+1832,kwt,Kuwait,2007,0,0,0
+1833,kwt,Kuwait,2008,0,0,0
+1834,kwt,Kuwait,2009,0,0,0
+1835,kwt,Kuwait,2010,0,1,0
+1836,kwt,Kuwait,2011,0,0,0
+1837,kwt,Kuwait,2012,0,0,0
+1838,kwt,Kuwait,2013,0,1,0
+1839,kwt,Kuwait,2014,0,1,0
+1840,kwt,Kuwait,2015,0,1,0
+1841,kwt,Kuwait,2016,0,0,0
+1842,kwt,Kuwait,2017,0,0,0
+1843,kwt,Kuwait,2018,0,0,0
+1844,kwt,Kuwait,2019,0,0,0
+1845,kwt,Kuwait,2020,0,0,0
+1846,kwt,Kuwait,2021,0,0,0
+1847,kwt,Kuwait,2022,0,0,0
+1848,kwt,Kuwait,2023,0,0,0
+1849,kwt,Kuwait,2024,0,0,0
+1850,kwt,Kuwait,2025,0,0,0
+1851,lbn,Lebanon,1992,2,0,1
+1852,lbn,Lebanon,1993,1,0,1
+1853,lbn,Lebanon,1994,0,0,1
+1854,lbn,Lebanon,1995,0,0,1
+1855,lbn,Lebanon,1996,0,0,1
+1856,lbn,Lebanon,1997,0,0,1
+1857,lbn,Lebanon,1998,0,0,1
+1858,lbn,Lebanon,1999,1,1,1
+1859,lbn,Lebanon,2000,0,0,1
+1860,lbn,Lebanon,2001,0,0,1
+1861,lbn,Lebanon,2002,0,0,1
+1862,lbn,Lebanon,2003,0,0,1
+1863,lbn,Lebanon,2004,0,0,1
+1864,lbn,Lebanon,2005,2,0,1
+1865,lbn,Lebanon,2006,2,0,1
+1866,lbn,Lebanon,2007,0,0,1
+1867,lbn,Lebanon,2008,0,0,1
+1868,lbn,Lebanon,2009,0,0,1
+1869,lbn,Lebanon,2010,1,0,1
+1870,lbn,Lebanon,2011,0,0,1
+1871,lbn,Lebanon,2012,1,0,1
+1872,lbn,Lebanon,2013,0,0,1
+1873,lbn,Lebanon,2014,0,0,1
+1874,lbn,Lebanon,2015,0,0,1
+1875,lbn,Lebanon,2016,0,0,1
+1876,lbn,Lebanon,2017,0,0,1
+1877,lbn,Lebanon,2018,0,1,1
+1878,lbn,Lebanon,2019,0,0,1
+1879,lbn,Lebanon,2020,0,0,1
+1880,lbn,Lebanon,2021,1,0,1
+1881,lbn,Lebanon,2022,0,0,1
+1882,lbn,Lebanon,2023,3,0,1
+1883,lbn,Lebanon,2024,4,0,1
+1884,lbn,Lebanon,2025,0,0,1
+1885,lbr,Liberia,2020,1,0,0
+1886,lbr,Liberia,2021,0,0,0
+1887,lbr,Liberia,2022,0,0,0
+1888,lbr,Liberia,2023,0,0,0
+1889,lbr,Liberia,2024,0,0,0
+1890,lbr,Liberia,2025,0,0,0
+1891,lby,Libya,2005,1,1,0
+1892,lby,Libya,2006,0,0,0
+1893,lby,Libya,2007,0,0,0
+1894,lby,Libya,2008,0,0,0
+1895,lby,Libya,2009,0,0,0
+1896,lby,Libya,2010,0,0,0
+1897,lby,Libya,2011,6,1,0
+1898,lby,Libya,2012,0,0,0
+1899,lby,Libya,2013,1,0,0
+1900,lby,Libya,2014,1,0,4
+1901,lby,Libya,2015,1,0,4
+1902,lby,Libya,2016,3,0,4
+1903,lby,Libya,2017,0,0,4
+1904,lby,Libya,2018,1,0,4
+1905,lby,Libya,2019,1,0,4
+1906,lby,Libya,2020,0,0,4
+1907,lby,Libya,2021,0,0,4
+1908,lby,Libya,2022,0,0,4
+1909,lby,Libya,2023,0,0,4
+1910,lby,Libya,2024,0,1,4
+1911,lby,Libya,2025,0,1,4
+1912,lka,Sri Lanka,1999,5,0,0
+1913,lka,Sri Lanka,2000,1,0,0
+1914,lka,Sri Lanka,2001,0,0,0
+1915,lka,Sri Lanka,2002,0,0,0
+1916,lka,Sri Lanka,2003,0,0,0
+1917,lka,Sri Lanka,2004,3,0,0
+1918,lka,Sri Lanka,2005,2,0,0
+1919,lka,Sri Lanka,2006,3,1,0
+1920,lka,Sri Lanka,2007,6,0,1
+1921,lka,Sri Lanka,2008,2,3,1
+1922,lka,Sri Lanka,2009,3,1,1
+1923,lka,Sri Lanka,2010,0,0,2
+1924,lka,Sri Lanka,2011,0,0,2
+1925,lka,Sri Lanka,2012,0,0,2
+1926,lka,Sri Lanka,2013,0,0,2
+1927,lka,Sri Lanka,2014,0,0,2
+1928,lka,Sri Lanka,2015,0,0,2
+1929,lka,Sri Lanka,2016,0,0,2
+1930,lka,Sri Lanka,2017,0,0,2
+1931,lka,Sri Lanka,2018,0,0,2
+1932,lka,Sri Lanka,2019,0,0,2
+1933,lka,Sri Lanka,2020,0,0,2
+1934,lka,Sri Lanka,2021,0,1,2
+1935,lka,Sri Lanka,2022,0,0,2
+1936,lka,Sri Lanka,2023,0,0,2
+1937,lka,Sri Lanka,2024,0,0,2
+1938,lka,Sri Lanka,2025,0,0,2
+1939,lso,Lesotho,2023,1,0,0
+1940,lso,Lesotho,2024,0,0,0
+1941,lso,Lesotho,2025,0,0,0
+1942,ltu,Lithuania,1993,1,0,0
+1943,ltu,Lithuania,1994,0,0,0
+1944,ltu,Lithuania,1995,0,0,0
+1945,ltu,Lithuania,1996,0,0,0
+1946,ltu,Lithuania,1997,0,0,0
+1947,ltu,Lithuania,1998,0,0,0
+1948,ltu,Lithuania,1999,0,0,0
+1949,ltu,Lithuania,2000,0,0,0
+1950,ltu,Lithuania,2001,0,0,0
+1951,ltu,Lithuania,2002,0,0,0
+1952,ltu,Lithuania,2003,0,0,0
+1953,ltu,Lithuania,2004,0,0,0
+1954,ltu,Lithuania,2005,0,0,0
+1955,ltu,Lithuania,2006,0,0,0
+1956,ltu,Lithuania,2007,0,0,0
+1957,ltu,Lithuania,2008,0,0,0
+1958,ltu,Lithuania,2009,0,0,0
+1959,ltu,Lithuania,2010,0,0,0
+1960,ltu,Lithuania,2011,0,0,0
+1961,ltu,Lithuania,2012,0,0,0
+1962,ltu,Lithuania,2013,0,0,0
+1963,ltu,Lithuania,2014,0,0,0
+1964,ltu,Lithuania,2015,0,0,0
+1965,ltu,Lithuania,2016,0,0,0
+1966,ltu,Lithuania,2017,0,0,0
+1967,ltu,Lithuania,2018,0,0,0
+1968,ltu,Lithuania,2019,0,0,0
+1969,ltu,Lithuania,2020,0,0,0
+1970,ltu,Lithuania,2021,0,0,0
+1971,ltu,Lithuania,2022,0,0,0
+1972,ltu,Lithuania,2023,0,0,0
+1973,ltu,Lithuania,2024,0,0,0
+1974,ltu,Lithuania,2025,0,0,0
+1975,lva,Latvia,2001,1,0,0
+1976,lva,Latvia,2002,0,0,0
+1977,lva,Latvia,2003,0,0,0
+1978,lva,Latvia,2004,0,0,0
+1979,lva,Latvia,2005,0,0,0
+1980,lva,Latvia,2006,0,0,0
+1981,lva,Latvia,2007,0,0,0
+1982,lva,Latvia,2008,0,0,0
+1983,lva,Latvia,2009,0,0,0
+1984,lva,Latvia,2010,0,0,0
+1985,lva,Latvia,2011,0,0,0
+1986,lva,Latvia,2012,0,0,0
+1987,lva,Latvia,2013,0,0,0
+1988,lva,Latvia,2014,0,0,0
+1989,lva,Latvia,2015,0,0,0
+1990,lva,Latvia,2016,0,0,0
+1991,lva,Latvia,2017,0,0,0
+1992,lva,Latvia,2018,0,0,0
+1993,lva,Latvia,2019,0,0,0
+1994,lva,Latvia,2020,0,0,0
+1995,lva,Latvia,2021,0,0,0
+1996,lva,Latvia,2022,0,0,0
+1997,lva,Latvia,2023,0,0,0
+1998,lva,Latvia,2024,0,0,0
+1999,lva,Latvia,2025,0,0,0
+2000,mar,Morocco,2001,0,1,0
+2001,mar,Morocco,2002,0,0,0
+2002,mar,Morocco,2003,0,2,0
+2003,mar,Morocco,2004,0,1,0
+2004,mar,Morocco,2005,0,1,0
+2005,mar,Morocco,2006,0,0,0
+2006,mar,Morocco,2007,0,0,0
+2007,mar,Morocco,2008,0,0,0
+2008,mar,Morocco,2009,0,1,0
+2009,mar,Morocco,2010,0,0,0
+2010,mar,Morocco,2011,0,2,0
+2011,mar,Morocco,2012,0,2,0
+2012,mar,Morocco,2013,0,1,0
+2013,mar,Morocco,2014,0,1,0
+2014,mar,Morocco,2015,0,1,0
+2015,mar,Morocco,2016,0,0,0
+2016,mar,Morocco,2017,0,4,0
+2017,mar,Morocco,2018,0,4,0
+2018,mar,Morocco,2019,0,4,0
+2019,mar,Morocco,2020,0,4,0
+2020,mar,Morocco,2021,0,3,0
+2021,mar,Morocco,2022,0,3,0
+2022,mar,Morocco,2023,0,3,0
+2023,mar,Morocco,2024,0,0,0
+2024,mar,Morocco,2025,0,0,0
+2025,mda,Moldova,2010,0,1,0
+2026,mda,Moldova,2011,0,0,0
+2027,mda,Moldova,2012,0,0,0
+2028,mda,Moldova,2013,0,0,0
+2029,mda,Moldova,2014,0,0,0
+2030,mda,Moldova,2015,0,0,0
+2031,mda,Moldova,2016,0,0,0
+2032,mda,Moldova,2017,0,0,0
+2033,mda,Moldova,2018,0,0,0
+2034,mda,Moldova,2019,0,0,0
+2035,mda,Moldova,2020,0,0,0
+2036,mda,Moldova,2021,0,0,0
+2037,mda,Moldova,2022,0,0,0
+2038,mda,Moldova,2023,0,0,0
+2039,mda,Moldova,2024,0,0,0
+2040,mda,Moldova,2025,0,0,0
+2041,mdg,Madagascar,1994,1,0,0
+2042,mdg,Madagascar,1995,0,0,0
+2043,mdg,Madagascar,1996,0,0,0
+2044,mdg,Madagascar,1997,0,0,0
+2045,mdg,Madagascar,1998,0,0,0
+2046,mdg,Madagascar,1999,0,0,0
+2047,mdg,Madagascar,2000,0,0,0
+2048,mdg,Madagascar,2001,0,0,0
+2049,mdg,Madagascar,2002,0,0,0
+2050,mdg,Madagascar,2003,0,0,0
+2051,mdg,Madagascar,2004,0,0,0
+2052,mdg,Madagascar,2005,0,0,0
+2053,mdg,Madagascar,2006,0,0,0
+2054,mdg,Madagascar,2007,0,0,0
+2055,mdg,Madagascar,2008,0,0,0
+2056,mdg,Madagascar,2009,1,0,0
+2057,mdg,Madagascar,2010,0,0,0
+2058,mdg,Madagascar,2011,0,0,0
+2059,mdg,Madagascar,2012,0,0,0
+2060,mdg,Madagascar,2013,0,0,0
+2061,mdg,Madagascar,2014,0,0,0
+2062,mdg,Madagascar,2015,0,0,0
+2063,mdg,Madagascar,2016,0,0,0
+2064,mdg,Madagascar,2017,0,0,0
+2065,mdg,Madagascar,2018,0,0,0
+2066,mdg,Madagascar,2019,0,0,0
+2067,mdg,Madagascar,2020,0,0,0
+2068,mdg,Madagascar,2021,0,0,0
+2069,mdg,Madagascar,2022,0,0,0
+2070,mdg,Madagascar,2023,0,1,0
+2071,mdg,Madagascar,2024,0,1,0
+2072,mdg,Madagascar,2025,0,0,0
+2073,mdv,Maldives,1992,0,3,0
+2074,mdv,Maldives,1993,0,0,0
+2075,mdv,Maldives,1994,0,1,0
+2076,mdv,Maldives,1995,0,0,0
+2077,mdv,Maldives,1996,0,0,0
+2078,mdv,Maldives,1997,0,0,0
+2079,mdv,Maldives,1998,0,0,0
+2080,mdv,Maldives,1999,0,0,0
+2081,mdv,Maldives,2000,0,0,0
+2082,mdv,Maldives,2001,0,0,0
+2083,mdv,Maldives,2002,0,3,0
+2084,mdv,Maldives,2003,0,2,0
+2085,mdv,Maldives,2004,0,2,0
+2086,mdv,Maldives,2005,0,2,0
+2087,mdv,Maldives,2006,0,1,0
+2088,mdv,Maldives,2007,0,1,0
+2089,mdv,Maldives,2008,0,1,0
+2090,mdv,Maldives,2009,0,0,0
+2091,mdv,Maldives,2010,0,0,0
+2092,mdv,Maldives,2011,0,0,0
+2093,mdv,Maldives,2012,0,0,0
+2094,mdv,Maldives,2013,0,0,0
+2095,mdv,Maldives,2014,1,0,0
+2096,mdv,Maldives,2015,0,0,0
+2097,mdv,Maldives,2016,0,0,0
+2098,mdv,Maldives,2017,1,0,0
+2099,mdv,Maldives,2018,0,0,0
+2100,mdv,Maldives,2019,0,0,0
+2101,mdv,Maldives,2020,0,0,0
+2102,mdv,Maldives,2021,0,0,0
+2103,mdv,Maldives,2022,0,0,0
+2104,mdv,Maldives,2023,0,0,0
+2105,mdv,Maldives,2024,0,0,0
+2106,mdv,Maldives,2025,0,0,0
+2107,mex,Mexico,1994,3,0,0
+2108,mex,Mexico,1995,1,0,0
+2109,mex,Mexico,1996,0,0,0
+2110,mex,Mexico,1997,3,0,0
+2111,mex,Mexico,1998,2,0,0
+2112,mex,Mexico,1999,0,0,0
+2113,mex,Mexico,2000,2,0,0
+2114,mex,Mexico,2001,1,0,0
+2115,mex,Mexico,2002,0,0,0
+2116,mex,Mexico,2003,0,0,0
+2117,mex,Mexico,2004,4,0,0
+2118,mex,Mexico,2005,2,0,1
+2119,mex,Mexico,2006,7,1,3
+2120,mex,Mexico,2007,7,0,5
+2121,mex,Mexico,2008,6,0,5
+2122,mex,Mexico,2009,8,0,6
+2123,mex,Mexico,2010,10,0,9
+2124,mex,Mexico,2011,8,0,11
+2125,mex,Mexico,2012,6,0,12
+2126,mex,Mexico,2013,3,0,13
+2127,mex,Mexico,2014,3,1,13
+2128,mex,Mexico,2015,5,0,13
+2129,mex,Mexico,2016,8,0,13
+2130,mex,Mexico,2017,9,0,14
+2131,mex,Mexico,2018,11,0,14
+2132,mex,Mexico,2019,11,0,14
+2133,mex,Mexico,2020,9,0,14
+2134,mex,Mexico,2021,9,0,15
+2135,mex,Mexico,2022,13,0,15
+2136,mex,Mexico,2023,2,0,16
+2137,mex,Mexico,2024,5,0,16
+2138,mex,Mexico,2025,6,0,17
+2139,mkd,North Macedonia,2013,0,1,0
+2140,mkd,North Macedonia,2014,0,1,0
+2141,mkd,North Macedonia,2015,0,0,0
+2142,mkd,North Macedonia,2016,0,0,0
+2143,mkd,North Macedonia,2017,0,0,0
+2144,mkd,North Macedonia,2018,0,0,0
+2145,mkd,North Macedonia,2019,0,0,0
+2146,mkd,North Macedonia,2020,0,0,0
+2147,mkd,North Macedonia,2021,0,0,0
+2148,mkd,North Macedonia,2022,0,0,0
+2149,mkd,North Macedonia,2023,0,0,0
+2150,mkd,North Macedonia,2024,0,0,0
+2151,mkd,North Macedonia,2025,0,0,0
+2152,mli,Mali,2013,2,0,0
+2153,mli,Mali,2014,0,0,0
+2154,mli,Mali,2015,0,0,0
+2155,mli,Mali,2016,0,0,0
+2156,mli,Mali,2017,0,0,0
+2157,mli,Mali,2018,0,0,0
+2158,mli,Mali,2019,0,0,0
+2159,mli,Mali,2020,0,2,0
+2160,mli,Mali,2021,0,0,0
+2161,mli,Mali,2022,0,0,0
+2162,mli,Mali,2023,0,0,0
+2163,mli,Mali,2024,0,0,0
+2164,mli,Mali,2025,0,0,0
+2165,mlt,Malta,2017,1,0,0
+2166,mlt,Malta,2018,0,0,0
+2167,mlt,Malta,2019,0,0,0
+2168,mlt,Malta,2020,0,0,0
+2169,mlt,Malta,2021,0,0,0
+2170,mlt,Malta,2022,0,0,0
+2171,mlt,Malta,2023,0,0,0
+2172,mlt,Malta,2024,0,0,0
+2173,mlt,Malta,2025,0,0,0
+2174,mmr,Myanmar,1992,0,8,0
+2175,mmr,Myanmar,1993,0,8,0
+2176,mmr,Myanmar,1994,0,10,0
+2177,mmr,Myanmar,1995,0,11,0
+2178,mmr,Myanmar,1996,0,11,0
+2179,mmr,Myanmar,1997,0,10,0
+2180,mmr,Myanmar,1998,0,13,0
+2181,mmr,Myanmar,1999,2,15,0
+2182,mmr,Myanmar,2000,0,15,0
+2183,mmr,Myanmar,2001,0,12,0
+2184,mmr,Myanmar,2002,0,9,0
+2185,mmr,Myanmar,2003,0,10,0
+2186,mmr,Myanmar,2004,0,11,0
+2187,mmr,Myanmar,2005,0,5,0
+2188,mmr,Myanmar,2006,0,7,0
+2189,mmr,Myanmar,2007,1,8,0
+2190,mmr,Myanmar,2008,0,16,0
+2191,mmr,Myanmar,2009,0,15,0
+2192,mmr,Myanmar,2010,0,15,0
+2193,mmr,Myanmar,2011,0,12,0
+2194,mmr,Myanmar,2012,0,0,0
+2195,mmr,Myanmar,2013,0,0,0
+2196,mmr,Myanmar,2014,1,10,0
+2197,mmr,Myanmar,2015,0,5,0
+2198,mmr,Myanmar,2016,1,2,0
+2199,mmr,Myanmar,2017,1,3,0
+2200,mmr,Myanmar,2018,0,2,0
+2201,mmr,Myanmar,2019,0,1,0
+2202,mmr,Myanmar,2020,0,0,0
+2203,mmr,Myanmar,2021,2,30,0
+2204,mmr,Myanmar,2022,2,48,0
+2205,mmr,Myanmar,2023,0,48,0
+2206,mmr,Myanmar,2024,3,38,0
+2207,mmr,Myanmar,2025,0,31,0
+2208,mne,Montenegro,2004,1,0,0
+2209,mne,Montenegro,2005,0,0,0
+2210,mne,Montenegro,2006,0,0,0
+2211,mne,Montenegro,2007,0,0,0
+2212,mne,Montenegro,2008,0,0,0
+2213,mne,Montenegro,2009,0,0,0
+2214,mne,Montenegro,2010,0,0,0
+2215,mne,Montenegro,2011,0,0,0
+2216,mne,Montenegro,2012,0,0,0
+2217,mne,Montenegro,2013,0,0,0
+2218,mne,Montenegro,2014,0,0,0
+2219,mne,Montenegro,2015,0,1,0
+2220,mne,Montenegro,2016,0,1,0
+2221,mne,Montenegro,2017,0,0,0
+2222,mne,Montenegro,2018,0,0,0
+2223,mne,Montenegro,2019,0,0,0
+2224,mne,Montenegro,2020,0,0,0
+2225,mne,Montenegro,2021,0,0,0
+2226,mne,Montenegro,2022,0,0,0
+2227,mne,Montenegro,2023,0,0,0
+2228,mne,Montenegro,2024,0,0,0
+2229,mne,Montenegro,2025,0,0,0
+2230,moz,Mozambique,2000,1,0,0
+2231,moz,Mozambique,2001,0,0,0
+2232,moz,Mozambique,2002,0,0,0
+2233,moz,Mozambique,2003,0,0,0
+2234,moz,Mozambique,2004,0,0,0
+2235,moz,Mozambique,2005,0,0,0
+2236,moz,Mozambique,2006,0,0,0
+2237,moz,Mozambique,2007,0,0,0
+2238,moz,Mozambique,2008,0,0,0
+2239,moz,Mozambique,2009,0,0,0
+2240,moz,Mozambique,2010,0,0,0
+2241,moz,Mozambique,2011,0,0,0
+2242,moz,Mozambique,2012,0,0,0
+2243,moz,Mozambique,2013,0,0,0
+2244,moz,Mozambique,2014,0,0,0
+2245,moz,Mozambique,2015,1,0,0
+2246,moz,Mozambique,2016,0,0,0
+2247,moz,Mozambique,2017,0,0,0
+2248,moz,Mozambique,2018,0,0,0
+2249,moz,Mozambique,2019,0,0,0
+2250,moz,Mozambique,2020,0,0,1
+2251,moz,Mozambique,2021,0,0,1
+2252,moz,Mozambique,2022,0,0,1
+2253,moz,Mozambique,2023,1,0,1
+2254,moz,Mozambique,2024,1,0,1
+2255,moz,Mozambique,2025,0,0,2
+2256,mrt,Mauritania,2009,0,1,0
+2257,mrt,Mauritania,2010,0,0,0
+2258,mrt,Mauritania,2011,0,0,0
+2259,mrt,Mauritania,2012,0,0,0
+2260,mrt,Mauritania,2013,0,0,0
+2261,mrt,Mauritania,2014,0,1,0
+2262,mrt,Mauritania,2015,0,1,0
+2263,mrt,Mauritania,2016,0,1,0
+2264,mrt,Mauritania,2017,0,1,0
+2265,mrt,Mauritania,2018,0,1,0
+2266,mrt,Mauritania,2019,0,0,0
+2267,mrt,Mauritania,2020,0,0,0
+2268,mrt,Mauritania,2021,0,0,0
+2269,mrt,Mauritania,2022,0,0,0
+2270,mrt,Mauritania,2023,0,0,0
+2271,mrt,Mauritania,2024,0,0,0
+2272,mrt,Mauritania,2025,0,1,0
+2273,mys,Malaysia,1996,0,1,0
+2274,mys,Malaysia,1997,0,1,0
+2275,mys,Malaysia,1998,0,0,0
+2276,mys,Malaysia,1999,0,0,0
+2277,mys,Malaysia,2000,0,0,0
+2278,mys,Malaysia,2001,0,0,0
+2279,mys,Malaysia,2002,0,0,0
+2280,mys,Malaysia,2003,0,0,0
+2281,mys,Malaysia,2004,0,0,0
+2282,mys,Malaysia,2005,0,0,0
+2283,mys,Malaysia,2006,0,0,0
+2284,mys,Malaysia,2007,0,0,0
+2285,mys,Malaysia,2008,0,0,0
+2286,mys,Malaysia,2009,0,0,0
+2287,mys,Malaysia,2010,0,0,0
+2288,mys,Malaysia,2011,0,0,0
+2289,mys,Malaysia,2012,0,0,0
+2290,mys,Malaysia,2013,0,0,0
+2291,mys,Malaysia,2014,0,0,0
+2292,mys,Malaysia,2015,0,0,0
+2293,mys,Malaysia,2016,0,0,0
+2294,mys,Malaysia,2017,0,0,0
+2295,mys,Malaysia,2018,0,0,0
+2296,mys,Malaysia,2019,0,0,0
+2297,mys,Malaysia,2020,0,0,0
+2298,mys,Malaysia,2021,0,0,0
+2299,mys,Malaysia,2022,0,0,0
+2300,mys,Malaysia,2023,0,0,0
+2301,mys,Malaysia,2024,0,0,0
+2302,mys,Malaysia,2025,0,0,0
+2303,ner,Niger,2000,0,1,0
+2304,ner,Niger,2001,0,0,0
+2305,ner,Niger,2002,0,1,0
+2306,ner,Niger,2003,0,1,0
+2307,ner,Niger,2004,0,0,0
+2308,ner,Niger,2005,0,1,0
+2309,ner,Niger,2006,0,0,0
+2310,ner,Niger,2007,0,2,0
+2311,ner,Niger,2008,0,0,0
+2312,ner,Niger,2009,0,0,0
+2313,ner,Niger,2010,0,0,0
+2314,ner,Niger,2011,0,0,0
+2315,ner,Niger,2012,0,0,0
+2316,ner,Niger,2013,0,0,0
+2317,ner,Niger,2014,0,0,0
+2318,ner,Niger,2015,0,0,0
+2319,ner,Niger,2016,0,0,0
+2320,ner,Niger,2017,0,1,0
+2321,ner,Niger,2018,0,0,0
+2322,ner,Niger,2019,0,0,0
+2323,ner,Niger,2020,0,0,0
+2324,ner,Niger,2021,0,0,0
+2325,ner,Niger,2022,0,0,0
+2326,ner,Niger,2023,0,0,0
+2327,ner,Niger,2024,0,0,0
+2328,ner,Niger,2025,0,5,0
+2329,nga,Nigeria,1995,0,7,0
+2330,nga,Nigeria,1996,2,5,0
+2331,nga,Nigeria,1997,0,13,0
+2332,nga,Nigeria,1998,2,1,0
+2333,nga,Nigeria,1999,4,0,0
+2334,nga,Nigeria,2000,0,0,0
+2335,nga,Nigeria,2001,0,0,0
+2336,nga,Nigeria,2002,0,0,0
+2337,nga,Nigeria,2003,0,0,0
+2338,nga,Nigeria,2004,0,0,0
+2339,nga,Nigeria,2005,0,1,0
+2340,nga,Nigeria,2006,1,0,0
+2341,nga,Nigeria,2007,0,0,0
+2342,nga,Nigeria,2008,2,0,0
+2343,nga,Nigeria,2009,1,0,0
+2344,nga,Nigeria,2010,3,0,0
+2345,nga,Nigeria,2011,1,0,0
+2346,nga,Nigeria,2012,2,0,0
+2347,nga,Nigeria,2013,1,0,0
+2348,nga,Nigeria,2014,0,0,0
+2349,nga,Nigeria,2015,0,0,0
+2350,nga,Nigeria,2016,0,2,0
+2351,nga,Nigeria,2017,1,1,0
+2352,nga,Nigeria,2018,0,0,0
+2353,nga,Nigeria,2019,1,1,0
+2354,nga,Nigeria,2020,3,0,0
+2355,nga,Nigeria,2021,0,1,0
+2356,nga,Nigeria,2022,0,1,0
+2357,nga,Nigeria,2023,0,1,0
+2358,nga,Nigeria,2024,1,4,0
+2359,nga,Nigeria,2025,0,1,0
+2360,nic,Nicaragua,2004,2,0,0
+2361,nic,Nicaragua,2005,0,0,0
+2362,nic,Nicaragua,2006,0,0,0
+2363,nic,Nicaragua,2007,0,0,0
+2364,nic,Nicaragua,2008,0,0,0
+2365,nic,Nicaragua,2009,0,0,0
+2366,nic,Nicaragua,2010,0,0,0
+2367,nic,Nicaragua,2011,0,0,0
+2368,nic,Nicaragua,2012,0,0,0
+2369,nic,Nicaragua,2013,0,0,0
+2370,nic,Nicaragua,2014,0,0,0
+2371,nic,Nicaragua,2015,0,0,0
+2372,nic,Nicaragua,2016,0,0,0
+2373,nic,Nicaragua,2017,0,0,0
+2374,nic,Nicaragua,2018,1,0,0
+2375,nic,Nicaragua,2019,0,0,0
+2376,nic,Nicaragua,2020,0,0,0
+2377,nic,Nicaragua,2021,0,2,0
+2378,nic,Nicaragua,2022,0,2,0
+2379,nic,Nicaragua,2023,0,1,0
+2380,nic,Nicaragua,2024,0,1,0
+2381,nic,Nicaragua,2025,0,1,0
+2382,nld,Netherlands,2021,1,0,0
+2383,nld,Netherlands,2022,0,0,0
+2384,nld,Netherlands,2023,0,0,0
+2385,nld,Netherlands,2024,0,0,0
+2386,nld,Netherlands,2025,0,0,0
+2387,npl,Nepal,1999,0,1,0
+2388,npl,Nepal,2000,1,1,0
+2389,npl,Nepal,2001,0,8,0
+2390,npl,Nepal,2002,3,17,0
+2391,npl,Nepal,2003,2,2,0
+2392,npl,Nepal,2004,1,3,0
+2393,npl,Nepal,2005,1,1,0
+2394,npl,Nepal,2006,0,0,0
+2395,npl,Nepal,2007,3,0,0
+2396,npl,Nepal,2008,1,0,0
+2397,npl,Nepal,2009,1,0,0
+2398,npl,Nepal,2010,3,0,0
+2399,npl,Nepal,2011,0,0,0
+2400,npl,Nepal,2012,1,0,0
+2401,npl,Nepal,2013,0,0,0
+2402,npl,Nepal,2014,0,0,0
+2403,npl,Nepal,2015,0,0,0
+2404,npl,Nepal,2016,0,0,0
+2405,npl,Nepal,2017,0,0,0
+2406,npl,Nepal,2018,0,0,0
+2407,npl,Nepal,2019,0,0,0
+2408,npl,Nepal,2020,0,1,0
+2409,npl,Nepal,2021,0,0,0
+2410,npl,Nepal,2022,0,0,0
+2411,npl,Nepal,2023,0,0,0
+2412,npl,Nepal,2024,0,0,0
+2413,npl,Nepal,2025,1,0,0
+2414,pak,Pakistan,1994,2,0,0
+2415,pak,Pakistan,1995,0,1,0
+2416,pak,Pakistan,1996,0,2,0
+2417,pak,Pakistan,1997,1,0,0
+2418,pak,Pakistan,1998,1,0,0
+2419,pak,Pakistan,1999,1,0,0
+2420,pak,Pakistan,2000,1,0,0
+2421,pak,Pakistan,2001,1,1,0
+2422,pak,Pakistan,2002,2,1,0
+2423,pak,Pakistan,2003,1,1,0
+2424,pak,Pakistan,2004,1,0,0
+2425,pak,Pakistan,2005,2,0,0
+2426,pak,Pakistan,2006,3,0,0
+2427,pak,Pakistan,2007,5,0,0
+2428,pak,Pakistan,2008,6,0,0
+2429,pak,Pakistan,2009,8,0,0
+2430,pak,Pakistan,2010,11,0,0
+2431,pak,Pakistan,2011,11,0,0
+2432,pak,Pakistan,2012,9,0,0
+2433,pak,Pakistan,2013,8,1,0
+2434,pak,Pakistan,2014,7,0,0
+2435,pak,Pakistan,2015,2,0,0
+2436,pak,Pakistan,2016,3,2,0
+2437,pak,Pakistan,2017,3,2,0
+2438,pak,Pakistan,2018,2,1,0
+2439,pak,Pakistan,2019,2,0,0
+2440,pak,Pakistan,2020,2,0,0
+2441,pak,Pakistan,2021,3,0,0
+2442,pak,Pakistan,2022,0,0,0
+2443,pak,Pakistan,2023,0,0,0
+2444,pak,Pakistan,2024,6,0,0
+2445,pak,Pakistan,2025,2,1,0
+2446,pan,Panama,2011,1,0,0
+2447,pan,Panama,2012,0,0,0
+2448,pan,Panama,2013,0,0,0
+2449,pan,Panama,2014,0,0,0
+2450,pan,Panama,2015,0,0,0
+2451,pan,Panama,2016,0,1,0
+2452,pan,Panama,2017,0,0,0
+2453,pan,Panama,2018,0,0,0
+2454,pan,Panama,2019,0,0,0
+2455,pan,Panama,2020,0,0,0
+2456,pan,Panama,2021,0,0,0
+2457,pan,Panama,2022,0,0,0
+2458,pan,Panama,2023,0,0,0
+2459,pan,Panama,2024,0,0,0
+2460,pan,Panama,2025,0,0,0
+2461,per,Peru,1992,3,5,0
+2462,per,Peru,1993,1,7,0
+2463,per,Peru,1994,0,9,0
+2464,per,Peru,1995,0,8,0
+2465,per,Peru,1996,0,4,0
+2466,per,Peru,1997,1,4,0
+2467,per,Peru,1998,2,5,0
+2468,per,Peru,1999,0,0,0
+2469,per,Peru,2000,0,0,0
+2470,per,Peru,2001,0,0,0
+2471,per,Peru,2002,0,0,0
+2472,per,Peru,2003,0,0,0
+2473,per,Peru,2004,2,0,0
+2474,per,Peru,2005,0,0,0
+2475,per,Peru,2006,0,0,0
+2476,per,Peru,2007,1,0,0
+2477,per,Peru,2008,0,2,0
+2478,per,Peru,2009,0,0,0
+2479,per,Peru,2010,0,0,0
+2480,per,Peru,2011,3,0,0
+2481,per,Peru,2012,0,0,0
+2482,per,Peru,2013,1,0,0
+2483,per,Peru,2014,1,0,0
+2484,per,Peru,2015,0,0,0
+2485,per,Peru,2016,1,0,0
+2486,per,Peru,2017,0,0,0
+2487,per,Peru,2018,0,0,0
+2488,per,Peru,2019,1,0,0
+2489,per,Peru,2020,0,0,0
+2490,per,Peru,2021,0,0,0
+2491,per,Peru,2022,0,0,0
+2492,per,Peru,2023,0,0,0
+2493,per,Peru,2024,0,0,0
+2494,per,Peru,2025,4,0,0
+2495,phl,Philippines,1992,4,0,0
+2496,phl,Philippines,1993,3,0,0
+2497,phl,Philippines,1994,0,0,0
+2498,phl,Philippines,1995,0,0,0
+2499,phl,Philippines,1996,2,0,0
+2500,phl,Philippines,1997,1,0,0
+2501,phl,Philippines,1998,2,0,0
+2502,phl,Philippines,1999,0,0,0
+2503,phl,Philippines,2000,2,0,0
+2504,phl,Philippines,2001,4,0,0
+2505,phl,Philippines,2002,2,0,0
+2506,phl,Philippines,2003,6,0,0
+2507,phl,Philippines,2004,11,0,0
+2508,phl,Philippines,2005,8,0,0
+2509,phl,Philippines,2006,8,0,0
+2510,phl,Philippines,2007,3,1,0
+2511,phl,Philippines,2008,5,1,0
+2512,phl,Philippines,2009,38,0,0
+2513,phl,Philippines,2010,3,0,0
+2514,phl,Philippines,2011,5,0,0
+2515,phl,Philippines,2012,5,0,0
+2516,phl,Philippines,2013,9,0,0
+2517,phl,Philippines,2014,4,0,0
+2518,phl,Philippines,2015,7,0,0
+2519,phl,Philippines,2016,3,0,0
+2520,phl,Philippines,2017,3,0,0
+2521,phl,Philippines,2018,4,0,0
+2522,phl,Philippines,2019,3,0,0
+2523,phl,Philippines,2020,4,1,0
+2524,phl,Philippines,2021,3,1,0
+2525,phl,Philippines,2022,5,1,0
+2526,phl,Philippines,2023,2,1,0
+2527,phl,Philippines,2024,0,1,0
+2528,phl,Philippines,2025,3,1,0
+2529,png,Papua New Guinea,1992,1,0,0
+2530,png,Papua New Guinea,1993,0,0,0
+2531,png,Papua New Guinea,1994,0,0,0
+2532,png,Papua New Guinea,1995,0,0,0
+2533,png,Papua New Guinea,1996,0,0,0
+2534,png,Papua New Guinea,1997,0,0,0
+2535,png,Papua New Guinea,1998,0,0,0
+2536,png,Papua New Guinea,1999,0,0,0
+2537,png,Papua New Guinea,2000,0,0,0
+2538,png,Papua New Guinea,2001,0,0,0
+2539,png,Papua New Guinea,2002,0,0,0
+2540,png,Papua New Guinea,2003,0,0,0
+2541,png,Papua New Guinea,2004,0,0,0
+2542,png,Papua New Guinea,2005,0,0,0
+2543,png,Papua New Guinea,2006,0,0,0
+2544,png,Papua New Guinea,2007,0,0,0
+2545,png,Papua New Guinea,2008,0,0,0
+2546,png,Papua New Guinea,2009,0,0,0
+2547,png,Papua New Guinea,2010,0,0,0
+2548,png,Papua New Guinea,2011,0,0,0
+2549,png,Papua New Guinea,2012,0,0,0
+2550,png,Papua New Guinea,2013,0,0,0
+2551,png,Papua New Guinea,2014,0,0,0
+2552,png,Papua New Guinea,2015,0,0,0
+2553,png,Papua New Guinea,2016,0,0,0
+2554,png,Papua New Guinea,2017,0,0,0
+2555,png,Papua New Guinea,2018,0,0,0
+2556,png,Papua New Guinea,2019,0,0,0
+2557,png,Papua New Guinea,2020,0,0,0
+2558,png,Papua New Guinea,2021,0,0,0
+2559,png,Papua New Guinea,2022,0,0,0
+2560,png,Papua New Guinea,2023,0,0,0
+2561,png,Papua New Guinea,2024,0,0,0
+2562,png,Papua New Guinea,2025,0,0,0
+2563,pol,Poland,1992,1,0,0
+2564,pol,Poland,1993,0,0,0
+2565,pol,Poland,1994,0,0,0
+2566,pol,Poland,1995,0,0,0
+2567,pol,Poland,1996,0,0,0
+2568,pol,Poland,1997,0,0,0
+2569,pol,Poland,1998,0,0,0
+2570,pol,Poland,1999,0,0,0
+2571,pol,Poland,2000,0,0,0
+2572,pol,Poland,2001,0,0,0
+2573,pol,Poland,2002,0,0,0
+2574,pol,Poland,2003,0,0,0
+2575,pol,Poland,2004,0,0,0
+2576,pol,Poland,2005,0,0,0
+2577,pol,Poland,2006,0,0,0
+2578,pol,Poland,2007,0,0,0
+2579,pol,Poland,2008,0,0,0
+2580,pol,Poland,2009,0,0,0
+2581,pol,Poland,2010,0,0,0
+2582,pol,Poland,2011,0,0,0
+2583,pol,Poland,2012,0,0,0
+2584,pol,Poland,2013,0,0,0
+2585,pol,Poland,2014,0,0,0
+2586,pol,Poland,2015,1,0,0
+2587,pol,Poland,2016,0,0,0
+2588,pol,Poland,2017,0,0,0
+2589,pol,Poland,2018,0,0,0
+2590,pol,Poland,2019,0,0,0
+2591,pol,Poland,2020,0,0,0
+2592,pol,Poland,2021,0,0,0
+2593,pol,Poland,2022,0,0,0
+2594,pol,Poland,2023,0,0,0
+2595,pol,Poland,2024,0,0,0
+2596,pol,Poland,2025,0,0,0
+2597,pry,Paraguay,2001,1,0,0
+2598,pry,Paraguay,2002,0,0,0
+2599,pry,Paraguay,2003,0,0,0
+2600,pry,Paraguay,2004,0,0,0
+2601,pry,Paraguay,2005,0,0,0
+2602,pry,Paraguay,2006,0,0,0
+2603,pry,Paraguay,2007,1,0,0
+2604,pry,Paraguay,2008,0,0,0
+2605,pry,Paraguay,2009,0,0,0
+2606,pry,Paraguay,2010,0,0,0
+2607,pry,Paraguay,2011,1,0,0
+2608,pry,Paraguay,2012,0,0,0
+2609,pry,Paraguay,2013,0,0,0
+2610,pry,Paraguay,2014,3,0,0
+2611,pry,Paraguay,2015,0,0,0
+2612,pry,Paraguay,2016,0,0,0
+2613,pry,Paraguay,2017,1,0,0
+2614,pry,Paraguay,2018,0,0,0
+2615,pry,Paraguay,2019,0,0,0
+2616,pry,Paraguay,2020,1,0,0
+2617,pry,Paraguay,2021,0,0,0
+2618,pry,Paraguay,2022,1,0,0
+2619,pry,Paraguay,2023,1,0,0
+2620,pry,Paraguay,2024,0,0,0
+2621,pry,Paraguay,2025,0,0,0
+2622,pse,Palestine,2000,1,0,0
+2623,pse,Palestine,2001,1,0,0
+2624,pse,Palestine,2002,3,0,0
+2625,pse,Palestine,2003,2,0,0
+2626,pse,Palestine,2004,1,0,0
+2627,pse,Palestine,2005,0,0,0
+2628,pse,Palestine,2006,0,0,0
+2629,pse,Palestine,2007,2,0,0
+2630,pse,Palestine,2008,1,0,0
+2631,pse,Palestine,2009,1,0,0
+2632,pse,Palestine,2010,0,0,0
+2633,pse,Palestine,2011,0,0,0
+2634,pse,Palestine,2012,2,0,0
+2635,pse,Palestine,2013,0,0,0
+2636,pse,Palestine,2014,7,0,0
+2637,pse,Palestine,2015,0,0,0
+2638,pse,Palestine,2016,0,0,0
+2639,pse,Palestine,2017,0,0,0
+2640,pse,Palestine,2018,2,0,0
+2641,pse,Palestine,2019,0,0,0
+2642,pse,Palestine,2020,0,0,0
+2643,pse,Palestine,2021,1,0,0
+2644,pse,Palestine,2022,1,0,0
+2645,pse,Palestine,2023,62,0,2
+2646,pse,Palestine,2024,68,0,2
+2647,pse,Palestine,2025,52,0,2
+2648,pyf,French Polynesia,1998,0,0,1
+2649,pyf,French Polynesia,1999,0,0,1
+2650,pyf,French Polynesia,2000,0,0,1
+2651,pyf,French Polynesia,2001,0,0,1
+2652,pyf,French Polynesia,2002,0,0,1
+2653,pyf,French Polynesia,2003,0,0,1
+2654,pyf,French Polynesia,2004,0,0,1
+2655,pyf,French Polynesia,2005,0,0,1
+2656,pyf,French Polynesia,2006,0,0,1
+2657,pyf,French Polynesia,2007,0,0,1
+2658,pyf,French Polynesia,2008,0,0,1
+2659,pyf,French Polynesia,2009,0,0,1
+2660,pyf,French Polynesia,2010,0,0,1
+2661,pyf,French Polynesia,2011,0,0,1
+2662,pyf,French Polynesia,2012,0,0,1
+2663,pyf,French Polynesia,2013,0,0,1
+2664,pyf,French Polynesia,2014,0,0,1
+2665,pyf,French Polynesia,2015,0,0,1
+2666,pyf,French Polynesia,2016,0,0,1
+2667,pyf,French Polynesia,2017,0,0,1
+2668,pyf,French Polynesia,2018,0,0,1
+2669,pyf,French Polynesia,2019,0,0,1
+2670,pyf,French Polynesia,2020,0,0,1
+2671,pyf,French Polynesia,2021,0,0,1
+2672,pyf,French Polynesia,2022,0,0,1
+2673,pyf,French Polynesia,2023,0,0,1
+2674,pyf,French Polynesia,2024,0,0,1
+2675,pyf,French Polynesia,2025,0,0,1
+2676,rus,Russia,1993,8,0,0
+2677,rus,Russia,1994,5,1,0
+2678,rus,Russia,1995,11,0,3
+2679,rus,Russia,1996,7,0,6
+2680,rus,Russia,1997,1,1,6
+2681,rus,Russia,1998,3,2,6
+2682,rus,Russia,1999,5,0,6
+2683,rus,Russia,2000,7,0,6
+2684,rus,Russia,2001,2,0,6
+2685,rus,Russia,2002,4,1,6
+2686,rus,Russia,2003,3,0,7
+2687,rus,Russia,2004,2,0,7
+2688,rus,Russia,2005,2,0,7
+2689,rus,Russia,2006,5,2,7
+2690,rus,Russia,2007,2,3,7
+2691,rus,Russia,2008,4,2,7
+2692,rus,Russia,2009,5,1,7
+2693,rus,Russia,2010,0,1,7
+2694,rus,Russia,2011,1,0,7
+2695,rus,Russia,2012,1,0,7
+2696,rus,Russia,2013,2,2,7
+2697,rus,Russia,2014,0,1,7
+2698,rus,Russia,2015,0,2,7
+2699,rus,Russia,2016,0,3,7
+2700,rus,Russia,2017,2,5,7
+2701,rus,Russia,2018,1,5,7
+2702,rus,Russia,2019,0,7,7
+2703,rus,Russia,2020,0,11,7
+2704,rus,Russia,2021,0,15,7
+2705,rus,Russia,2022,0,19,7
+2706,rus,Russia,2023,0,24,7
+2707,rus,Russia,2024,1,30,7
+2708,rus,Russia,2025,0,30,7
+2709,rwa,Rwanda,1992,0,1,0
+2710,rwa,Rwanda,1993,1,1,0
+2711,rwa,Rwanda,1994,20,0,0
+2712,rwa,Rwanda,1995,0,0,1
+2713,rwa,Rwanda,1996,0,0,1
+2714,rwa,Rwanda,1997,0,0,1
+2715,rwa,Rwanda,1998,1,0,2
+2716,rwa,Rwanda,1999,0,0,2
+2717,rwa,Rwanda,2000,0,0,2
+2718,rwa,Rwanda,2001,0,0,2
+2719,rwa,Rwanda,2002,0,0,2
+2720,rwa,Rwanda,2003,0,0,2
+2721,rwa,Rwanda,2004,0,0,2
+2722,rwa,Rwanda,2005,0,1,2
+2723,rwa,Rwanda,2006,0,0,2
+2724,rwa,Rwanda,2007,0,1,2
+2725,rwa,Rwanda,2008,0,0,2
+2726,rwa,Rwanda,2009,0,0,2
+2727,rwa,Rwanda,2010,1,2,2
+2728,rwa,Rwanda,2011,0,2,2
+2729,rwa,Rwanda,2012,0,3,2
+2730,rwa,Rwanda,2013,0,1,2
+2731,rwa,Rwanda,2014,0,0,2
+2732,rwa,Rwanda,2015,0,0,2
+2733,rwa,Rwanda,2016,0,0,2
+2734,rwa,Rwanda,2017,0,0,2
+2735,rwa,Rwanda,2018,0,4,2
+2736,rwa,Rwanda,2019,0,4,2
+2737,rwa,Rwanda,2020,0,5,2
+2738,rwa,Rwanda,2021,0,7,2
+2739,rwa,Rwanda,2022,0,4,2
+2740,rwa,Rwanda,2023,1,4,2
+2741,rwa,Rwanda,2024,0,5,2
+2742,rwa,Rwanda,2025,0,5,2
+2743,sau,Saudi Arabia,2004,1,0,0
+2744,sau,Saudi Arabia,2005,0,0,0
+2745,sau,Saudi Arabia,2006,0,0,0
+2746,sau,Saudi Arabia,2007,0,0,0
+2747,sau,Saudi Arabia,2008,0,0,0
+2748,sau,Saudi Arabia,2009,0,1,0
+2749,sau,Saudi Arabia,2010,0,1,0
+2750,sau,Saudi Arabia,2011,0,0,0
+2751,sau,Saudi Arabia,2012,0,7,0
+2752,sau,Saudi Arabia,2013,0,5,0
+2753,sau,Saudi Arabia,2014,0,5,0
+2754,sau,Saudi Arabia,2015,0,6,0
+2755,sau,Saudi Arabia,2016,0,5,0
+2756,sau,Saudi Arabia,2017,0,12,0
+2757,sau,Saudi Arabia,2018,1,19,0
+2758,sau,Saudi Arabia,2019,0,27,0
+2759,sau,Saudi Arabia,2020,0,26,0
+2760,sau,Saudi Arabia,2021,0,15,0
+2761,sau,Saudi Arabia,2022,0,12,0
+2762,sau,Saudi Arabia,2023,0,11,0
+2763,sau,Saudi Arabia,2024,0,10,0
+2764,sau,Saudi Arabia,2025,1,7,0
+2765,sdn,Sudan,1992,1,2,0
+2766,sdn,Sudan,1993,0,2,0
+2767,sdn,Sudan,1994,0,1,0
+2768,sdn,Sudan,1995,0,1,0
+2769,sdn,Sudan,1996,0,3,0
+2770,sdn,Sudan,1997,0,1,0
+2771,sdn,Sudan,1998,0,1,0
+2772,sdn,Sudan,1999,0,0,0
+2773,sdn,Sudan,2000,0,0,0
+2774,sdn,Sudan,2001,0,0,0
+2775,sdn,Sudan,2002,0,0,0
+2776,sdn,Sudan,2003,0,0,0
+2777,sdn,Sudan,2004,0,1,0
+2778,sdn,Sudan,2005,0,0,0
+2779,sdn,Sudan,2006,1,0,0
+2780,sdn,Sudan,2007,0,0,0
+2781,sdn,Sudan,2008,0,0,0
+2782,sdn,Sudan,2009,0,0,0
+2783,sdn,Sudan,2010,0,6,0
+2784,sdn,Sudan,2011,0,4,0
+2785,sdn,Sudan,2012,0,0,0
+2786,sdn,Sudan,2013,0,0,0
+2787,sdn,Sudan,2014,0,0,0
+2788,sdn,Sudan,2015,0,0,0
+2789,sdn,Sudan,2016,0,0,0
+2790,sdn,Sudan,2017,0,0,0
+2791,sdn,Sudan,2018,0,0,0
+2792,sdn,Sudan,2019,0,0,0
+2793,sdn,Sudan,2020,0,0,0
+2794,sdn,Sudan,2021,0,0,0
+2795,sdn,Sudan,2022,0,0,0
+2796,sdn,Sudan,2023,1,0,0
+2797,sdn,Sudan,2024,6,0,0
+2798,sdn,Sudan,2025,9,1,4
+2799,sen,Senegal,2008,0,1,0
+2800,sen,Senegal,2009,0,0,0
+2801,sen,Senegal,2010,0,0,0
+2802,sen,Senegal,2011,0,0,0
+2803,sen,Senegal,2012,0,0,0
+2804,sen,Senegal,2013,0,0,0
+2805,sen,Senegal,2014,0,0,0
+2806,sen,Senegal,2015,0,0,0
+2807,sen,Senegal,2016,0,0,0
+2808,sen,Senegal,2017,0,0,0
+2809,sen,Senegal,2018,0,1,0
+2810,sen,Senegal,2019,0,1,0
+2811,sen,Senegal,2020,0,1,0
+2812,sen,Senegal,2021,0,1,0
+2813,sen,Senegal,2022,0,2,0
+2814,sen,Senegal,2023,0,6,0
+2815,sen,Senegal,2024,0,1,0
+2816,sen,Senegal,2025,0,2,0
+2817,sgp,Singapore,2015,0,2,0
+2818,sgp,Singapore,2016,0,2,0
+2819,sgp,Singapore,2017,0,0,0
+2820,sgp,Singapore,2018,0,0,0
+2821,sgp,Singapore,2019,0,0,0
+2822,sgp,Singapore,2020,0,0,0
+2823,sgp,Singapore,2021,0,0,0
+2824,sgp,Singapore,2022,0,0,0
+2825,sgp,Singapore,2023,0,0,0
+2826,sgp,Singapore,2024,0,0,0
+2827,sgp,Singapore,2025,0,0,0
+2828,sle,Sierra Leone,1997,1,0,0
+2829,sle,Sierra Leone,1998,1,11,0
+2830,sle,Sierra Leone,1999,10,0,0
+2831,sle,Sierra Leone,2000,3,0,0
+2832,sle,Sierra Leone,2001,0,0,0
+2833,sle,Sierra Leone,2002,0,1,0
+2834,sle,Sierra Leone,2003,0,0,0
+2835,sle,Sierra Leone,2004,0,1,0
+2836,sle,Sierra Leone,2005,1,0,0
+2837,sle,Sierra Leone,2006,0,0,0
+2838,sle,Sierra Leone,2007,0,0,0
+2839,sle,Sierra Leone,2008,0,0,0
+2840,sle,Sierra Leone,2009,0,0,0
+2841,sle,Sierra Leone,2010,0,0,0
+2842,sle,Sierra Leone,2011,1,0,0
+2843,sle,Sierra Leone,2012,0,0,0
+2844,sle,Sierra Leone,2013,0,0,0
+2845,sle,Sierra Leone,2014,0,0,0
+2846,sle,Sierra Leone,2015,0,0,0
+2847,sle,Sierra Leone,2016,0,0,0
+2848,sle,Sierra Leone,2017,0,0,0
+2849,sle,Sierra Leone,2018,1,0,0
+2850,sle,Sierra Leone,2019,0,0,0
+2851,sle,Sierra Leone,2020,0,0,0
+2852,sle,Sierra Leone,2021,0,0,0
+2853,sle,Sierra Leone,2022,0,0,0
+2854,sle,Sierra Leone,2023,0,0,0
+2855,sle,Sierra Leone,2024,0,0,0
+2856,sle,Sierra Leone,2025,0,0,0
+2857,slv,El Salvador,1993,1,0,0
+2858,slv,El Salvador,1994,0,0,0
+2859,slv,El Salvador,1995,0,0,0
+2860,slv,El Salvador,1996,0,0,0
+2861,slv,El Salvador,1997,1,0,0
+2862,slv,El Salvador,1998,0,0,0
+2863,slv,El Salvador,1999,0,0,0
+2864,slv,El Salvador,2000,0,0,0
+2865,slv,El Salvador,2001,0,0,0
+2866,slv,El Salvador,2002,0,0,0
+2867,slv,El Salvador,2003,0,0,0
+2868,slv,El Salvador,2004,0,0,0
+2869,slv,El Salvador,2005,0,0,0
+2870,slv,El Salvador,2006,0,0,0
+2871,slv,El Salvador,2007,1,0,0
+2872,slv,El Salvador,2008,0,0,0
+2873,slv,El Salvador,2009,1,0,0
+2874,slv,El Salvador,2010,0,0,0
+2875,slv,El Salvador,2011,1,0,0
+2876,slv,El Salvador,2012,0,0,0
+2877,slv,El Salvador,2013,0,0,0
+2878,slv,El Salvador,2014,0,0,0
+2879,slv,El Salvador,2015,0,0,0
+2880,slv,El Salvador,2016,1,0,0
+2881,slv,El Salvador,2017,0,0,0
+2882,slv,El Salvador,2018,0,0,0
+2883,slv,El Salvador,2019,0,0,0
+2884,slv,El Salvador,2020,0,0,0
+2885,slv,El Salvador,2021,0,0,0
+2886,slv,El Salvador,2022,0,0,0
+2887,slv,El Salvador,2023,0,0,0
+2888,slv,El Salvador,2024,0,0,0
+2889,slv,El Salvador,2025,0,0,0
+2890,som,Somalia,1993,5,0,0
+2891,som,Somalia,1994,3,0,0
+2892,som,Somalia,1995,1,0,0
+2893,som,Somalia,1996,0,0,0
+2894,som,Somalia,1997,0,0,0
+2895,som,Somalia,1998,0,1,0
+2896,som,Somalia,1999,0,0,0
+2897,som,Somalia,2000,1,0,0
+2898,som,Somalia,2001,0,0,0
+2899,som,Somalia,2002,0,0,0
+2900,som,Somalia,2003,1,0,0
+2901,som,Somalia,2004,0,0,0
+2902,som,Somalia,2005,2,1,0
+2903,som,Somalia,2006,1,0,0
+2904,som,Somalia,2007,8,0,0
+2905,som,Somalia,2008,2,0,0
+2906,som,Somalia,2009,9,0,0
+2907,som,Somalia,2010,3,0,0
+2908,som,Somalia,2011,3,0,0
+2909,som,Somalia,2012,14,1,0
+2910,som,Somalia,2013,5,2,0
+2911,som,Somalia,2014,4,2,0
+2912,som,Somalia,2015,3,2,0
+2913,som,Somalia,2016,3,0,0
+2914,som,Somalia,2017,3,1,0
+2915,som,Somalia,2018,7,1,0
+2916,som,Somalia,2019,2,1,0
+2917,som,Somalia,2020,1,0,0
+2918,som,Somalia,2021,2,2,0
+2919,som,Somalia,2022,2,0,0
+2920,som,Somalia,2023,1,0,0
+2921,som,Somalia,2024,0,0,0
+2922,som,Somalia,2025,0,1,0
+2923,srb,Serbia,1994,1,0,0
+2924,srb,Serbia,1995,0,0,0
+2925,srb,Serbia,1996,0,0,0
+2926,srb,Serbia,1997,0,0,0
+2927,srb,Serbia,1998,0,0,1
+2928,srb,Serbia,1999,6,1,1
+2929,srb,Serbia,2000,1,0,1
+2930,srb,Serbia,2001,3,0,1
+2931,srb,Serbia,2002,0,0,1
+2932,srb,Serbia,2003,0,0,1
+2933,srb,Serbia,2004,0,0,1
+2934,srb,Serbia,2005,1,0,1
+2935,srb,Serbia,2006,0,0,1
+2936,srb,Serbia,2007,0,0,1
+2937,srb,Serbia,2008,0,0,1
+2938,srb,Serbia,2009,0,0,1
+2939,srb,Serbia,2010,0,0,1
+2940,srb,Serbia,2011,0,0,1
+2941,srb,Serbia,2012,0,0,1
+2942,srb,Serbia,2013,0,0,1
+2943,srb,Serbia,2014,0,0,1
+2944,srb,Serbia,2015,0,0,1
+2945,srb,Serbia,2016,0,0,1
+2946,srb,Serbia,2017,0,0,1
+2947,srb,Serbia,2018,0,0,1
+2948,srb,Serbia,2019,0,0,1
+2949,srb,Serbia,2020,0,0,1
+2950,srb,Serbia,2021,0,0,1
+2951,srb,Serbia,2022,0,0,1
+2952,srb,Serbia,2023,0,0,1
+2953,srb,Serbia,2024,0,0,1
+2954,srb,Serbia,2025,0,0,1
+2955,ssd,South Sudan,2012,1,0,0
+2956,ssd,South Sudan,2013,0,0,0
+2957,ssd,South Sudan,2014,0,0,0
+2958,ssd,South Sudan,2015,7,0,0
+2959,ssd,South Sudan,2016,1,0,0
+2960,ssd,South Sudan,2017,1,0,0
+2961,ssd,South Sudan,2018,0,0,0
+2962,ssd,South Sudan,2019,0,1,0
+2963,ssd,South Sudan,2020,0,2,0
+2964,ssd,South Sudan,2021,0,0,0
+2965,ssd,South Sudan,2022,0,0,0
+2966,ssd,South Sudan,2023,0,0,0
+2967,ssd,South Sudan,2024,0,1,0
+2968,ssd,South Sudan,2025,0,0,0
+2969,svk,Slovak Republic,2008,0,0,1
+2970,svk,Slovak Republic,2009,0,0,1
+2971,svk,Slovak Republic,2010,0,0,1
+2972,svk,Slovak Republic,2011,0,0,1
+2973,svk,Slovak Republic,2012,0,0,1
+2974,svk,Slovak Republic,2013,0,0,1
+2975,svk,Slovak Republic,2014,0,0,1
+2976,svk,Slovak Republic,2015,0,0,1
+2977,svk,Slovak Republic,2016,0,0,1
+2978,svk,Slovak Republic,2017,0,0,1
+2979,svk,Slovak Republic,2018,1,0,1
+2980,svk,Slovak Republic,2019,0,0,1
+2981,svk,Slovak Republic,2020,0,0,1
+2982,svk,Slovak Republic,2021,0,0,1
+2983,svk,Slovak Republic,2022,0,0,1
+2984,svk,Slovak Republic,2023,0,0,1
+2985,svk,Slovak Republic,2024,0,0,1
+2986,svk,Slovak Republic,2025,0,0,1
+2987,swz,Eswatini,2014,0,1,0
+2988,swz,Eswatini,2015,0,0,0
+2989,swz,Eswatini,2016,0,0,0
+2990,swz,Eswatini,2017,0,0,0
+2991,swz,Eswatini,2018,0,0,0
+2992,swz,Eswatini,2019,0,0,0
+2993,swz,Eswatini,2020,0,0,0
+2994,swz,Eswatini,2021,0,0,0
+2995,swz,Eswatini,2022,0,0,0
+2996,swz,Eswatini,2023,0,0,0
+2997,swz,Eswatini,2024,0,0,0
+2998,swz,Eswatini,2025,0,0,0
+2999,syr,Syria,1992,0,15,0
+3000,syr,Syria,1993,0,15,0
+3001,syr,Syria,1994,0,12,0
+3002,syr,Syria,1995,0,9,0
+3003,syr,Syria,1996,0,9,0
+3004,syr,Syria,1997,0,8,0
+3005,syr,Syria,1998,0,8,0
+3006,syr,Syria,1999,0,6,0
+3007,syr,Syria,2000,0,2,0
+3008,syr,Syria,2001,0,1,0
+3009,syr,Syria,2002,0,1,0
+3010,syr,Syria,2003,0,0,0
+3011,syr,Syria,2004,0,0,0
+3012,syr,Syria,2005,0,0,0
+3013,syr,Syria,2006,0,0,0
+3014,syr,Syria,2007,0,1,0
+3015,syr,Syria,2008,0,2,0
+3016,syr,Syria,2009,0,2,0
+3017,syr,Syria,2010,0,2,0
+3018,syr,Syria,2011,2,9,0
+3019,syr,Syria,2012,37,16,3
+3020,syr,Syria,2013,32,13,6
+3021,syr,Syria,2014,19,12,7
+3022,syr,Syria,2015,16,8,9
+3023,syr,Syria,2016,18,7,9
+3024,syr,Syria,2017,10,6,9
+3025,syr,Syria,2018,9,5,8
+3026,syr,Syria,2019,7,5,8
+3027,syr,Syria,2020,4,5,8
+3028,syr,Syria,2021,0,5,8
+3029,syr,Syria,2022,1,5,8
+3030,syr,Syria,2023,2,5,8
+3031,syr,Syria,2024,4,5,9
+3032,syr,Syria,2025,1,0,13
+3033,tcd,Chad,1992,3,0,0
+3034,tcd,Chad,1993,0,0,0
+3035,tcd,Chad,1994,0,0,0
+3036,tcd,Chad,1995,0,0,0
+3037,tcd,Chad,1996,0,0,0
+3038,tcd,Chad,1997,0,0,0
+3039,tcd,Chad,1998,0,0,0
+3040,tcd,Chad,1999,0,0,0
+3041,tcd,Chad,2000,0,0,0
+3042,tcd,Chad,2001,0,0,0
+3043,tcd,Chad,2002,0,0,0
+3044,tcd,Chad,2003,0,0,0
+3045,tcd,Chad,2004,0,0,0
+3046,tcd,Chad,2005,0,0,0
+3047,tcd,Chad,2006,0,0,0
+3048,tcd,Chad,2007,0,0,0
+3049,tcd,Chad,2008,0,0,0
+3050,tcd,Chad,2009,0,0,0
+3051,tcd,Chad,2010,0,0,0
+3052,tcd,Chad,2011,0,0,0
+3053,tcd,Chad,2012,0,0,0
+3054,tcd,Chad,2013,0,0,0
+3055,tcd,Chad,2014,0,0,0
+3056,tcd,Chad,2015,0,0,0
+3057,tcd,Chad,2016,0,0,0
+3058,tcd,Chad,2017,0,0,0
+3059,tcd,Chad,2018,0,0,0
+3060,tcd,Chad,2019,1,1,0
+3061,tcd,Chad,2020,0,0,0
+3062,tcd,Chad,2021,0,0,0
+3063,tcd,Chad,2022,2,0,0
+3064,tcd,Chad,2023,0,0,0
+3065,tcd,Chad,2024,0,0,0
+3066,tcd,Chad,2025,0,0,0
+3067,tgo,Togo,1994,0,1,0
+3068,tgo,Togo,1995,0,0,0
+3069,tgo,Togo,1996,0,0,0
+3070,tgo,Togo,1997,0,0,0
+3071,tgo,Togo,1998,0,2,0
+3072,tgo,Togo,1999,0,0,0
+3073,tgo,Togo,2000,0,0,0
+3074,tgo,Togo,2001,0,0,0
+3075,tgo,Togo,2002,0,1,0
+3076,tgo,Togo,2003,0,0,0
+3077,tgo,Togo,2004,0,0,0
+3078,tgo,Togo,2005,0,0,0
+3079,tgo,Togo,2006,0,0,0
+3080,tgo,Togo,2007,0,0,0
+3081,tgo,Togo,2008,0,0,0
+3082,tgo,Togo,2009,0,0,0
+3083,tgo,Togo,2010,0,0,0
+3084,tgo,Togo,2011,0,0,0
+3085,tgo,Togo,2012,0,0,0
+3086,tgo,Togo,2013,0,0,0
+3087,tgo,Togo,2014,0,0,0
+3088,tgo,Togo,2015,0,0,0
+3089,tgo,Togo,2016,0,0,0
+3090,tgo,Togo,2017,0,0,0
+3091,tgo,Togo,2018,0,0,0
+3092,tgo,Togo,2019,0,0,0
+3093,tgo,Togo,2020,0,0,0
+3094,tgo,Togo,2021,0,0,0
+3095,tgo,Togo,2022,0,0,0
+3096,tgo,Togo,2023,0,2,0
+3097,tgo,Togo,2024,0,0,0
+3098,tgo,Togo,2025,0,0,0
+3099,tha,Thailand,1998,1,0,0
+3100,tha,Thailand,1999,0,0,0
+3101,tha,Thailand,2000,0,0,0
+3102,tha,Thailand,2001,5,0,0
+3103,tha,Thailand,2002,0,0,0
+3104,tha,Thailand,2003,1,0,0
+3105,tha,Thailand,2004,0,0,0
+3106,tha,Thailand,2005,2,0,0
+3107,tha,Thailand,2006,0,0,0
+3108,tha,Thailand,2007,0,0,0
+3109,tha,Thailand,2008,3,0,0
+3110,tha,Thailand,2009,0,0,0
+3111,tha,Thailand,2010,2,0,0
+3112,tha,Thailand,2011,1,1,0
+3113,tha,Thailand,2012,1,1,0
+3114,tha,Thailand,2013,0,1,0
+3115,tha,Thailand,2014,0,2,0
+3116,tha,Thailand,2015,0,2,0
+3117,tha,Thailand,2016,0,1,0
+3118,tha,Thailand,2017,0,2,0
+3119,tha,Thailand,2018,0,0,0
+3120,tha,Thailand,2019,0,0,0
+3121,tha,Thailand,2020,0,0,0
+3122,tha,Thailand,2021,0,0,0
+3123,tha,Thailand,2022,0,0,0
+3124,tha,Thailand,2023,0,0,0
+3125,tha,Thailand,2024,0,0,0
+3126,tha,Thailand,2025,0,0,0
+3127,tjk,Tajikistan,1992,10,0,0
+3128,tjk,Tajikistan,1993,12,4,0
+3129,tjk,Tajikistan,1994,4,0,0
+3130,tjk,Tajikistan,1995,1,0,0
+3131,tjk,Tajikistan,1996,1,0,0
+3132,tjk,Tajikistan,1997,0,0,0
+3133,tjk,Tajikistan,1998,0,0,0
+3134,tjk,Tajikistan,1999,1,0,0
+3135,tjk,Tajikistan,2000,0,0,0
+3136,tjk,Tajikistan,2001,0,0,0
+3137,tjk,Tajikistan,2002,0,0,0
+3138,tjk,Tajikistan,2003,0,0,0
+3139,tjk,Tajikistan,2004,0,0,0
+3140,tjk,Tajikistan,2005,0,1,0
+3141,tjk,Tajikistan,2006,0,0,0
+3142,tjk,Tajikistan,2007,0,0,0
+3143,tjk,Tajikistan,2008,0,0,0
+3144,tjk,Tajikistan,2009,0,0,0
+3145,tjk,Tajikistan,2010,0,0,0
+3146,tjk,Tajikistan,2011,0,0,0
+3147,tjk,Tajikistan,2012,0,0,0
+3148,tjk,Tajikistan,2013,0,0,0
+3149,tjk,Tajikistan,2014,0,0,0
+3150,tjk,Tajikistan,2015,0,0,0
+3151,tjk,Tajikistan,2016,0,0,0
+3152,tjk,Tajikistan,2017,0,0,0
+3153,tjk,Tajikistan,2018,0,0,0
+3154,tjk,Tajikistan,2019,0,0,0
+3155,tjk,Tajikistan,2020,0,1,0
+3156,tjk,Tajikistan,2021,0,0,0
+3157,tjk,Tajikistan,2022,0,6,0
+3158,tjk,Tajikistan,2023,0,7,0
+3159,tjk,Tajikistan,2024,0,8,0
+3160,tjk,Tajikistan,2025,0,9,0
+3161,tkm,Turkmenistan,2006,1,0,0
+3162,tkm,Turkmenistan,2007,0,0,0
+3163,tkm,Turkmenistan,2008,0,0,0
+3164,tkm,Turkmenistan,2009,0,0,0
+3165,tkm,Turkmenistan,2010,0,0,0
+3166,tkm,Turkmenistan,2011,0,0,0
+3167,tkm,Turkmenistan,2012,0,0,0
+3168,tkm,Turkmenistan,2013,0,0,0
+3169,tkm,Turkmenistan,2014,0,0,0
+3170,tkm,Turkmenistan,2015,0,1,0
+3171,tkm,Turkmenistan,2016,0,1,0
+3172,tkm,Turkmenistan,2017,0,1,0
+3173,tkm,Turkmenistan,2018,0,0,0
+3174,tkm,Turkmenistan,2019,0,0,0
+3175,tkm,Turkmenistan,2020,0,1,0
+3176,tkm,Turkmenistan,2021,0,1,0
+3177,tkm,Turkmenistan,2022,0,1,0
+3178,tkm,Turkmenistan,2023,0,1,0
+3179,tkm,Turkmenistan,2024,0,0,0
+3180,tkm,Turkmenistan,2025,0,0,0
+3181,tls,Timor-Leste,1999,2,0,0
+3182,tls,Timor-Leste,2000,0,0,0
+3183,tls,Timor-Leste,2001,0,0,0
+3184,tls,Timor-Leste,2002,0,0,0
+3185,tls,Timor-Leste,2003,0,0,0
+3186,tls,Timor-Leste,2004,0,0,0
+3187,tls,Timor-Leste,2005,0,0,0
+3188,tls,Timor-Leste,2006,0,0,0
+3189,tls,Timor-Leste,2007,0,0,0
+3190,tls,Timor-Leste,2008,0,0,0
+3191,tls,Timor-Leste,2009,0,0,0
+3192,tls,Timor-Leste,2010,0,0,0
+3193,tls,Timor-Leste,2011,0,0,0
+3194,tls,Timor-Leste,2012,0,0,0
+3195,tls,Timor-Leste,2013,0,0,0
+3196,tls,Timor-Leste,2014,0,0,0
+3197,tls,Timor-Leste,2015,0,0,0
+3198,tls,Timor-Leste,2016,0,0,0
+3199,tls,Timor-Leste,2017,0,0,0
+3200,tls,Timor-Leste,2018,0,0,0
+3201,tls,Timor-Leste,2019,0,0,0
+3202,tls,Timor-Leste,2020,0,0,0
+3203,tls,Timor-Leste,2021,0,0,0
+3204,tls,Timor-Leste,2022,0,0,0
+3205,tls,Timor-Leste,2023,0,0,0
+3206,tls,Timor-Leste,2024,0,0,0
+3207,tls,Timor-Leste,2025,0,0,0
+3208,tun,Tunisia,1992,0,2,0
+3209,tun,Tunisia,1993,0,2,0
+3210,tun,Tunisia,1994,0,2,0
+3211,tun,Tunisia,1995,0,2,0
+3212,tun,Tunisia,1996,0,2,0
+3213,tun,Tunisia,1997,0,2,0
+3214,tun,Tunisia,1998,0,2,0
+3215,tun,Tunisia,1999,0,2,0
+3216,tun,Tunisia,2000,0,2,0
+3217,tun,Tunisia,2001,0,2,0
+3218,tun,Tunisia,2002,0,2,0
+3219,tun,Tunisia,2003,0,2,0
+3220,tun,Tunisia,2004,0,1,0
+3221,tun,Tunisia,2005,0,2,0
+3222,tun,Tunisia,2006,0,1,0
+3223,tun,Tunisia,2007,0,1,0
+3224,tun,Tunisia,2008,0,0,0
+3225,tun,Tunisia,2009,0,2,0
+3226,tun,Tunisia,2010,0,1,0
+3227,tun,Tunisia,2011,1,0,0
+3228,tun,Tunisia,2012,0,0,0
+3229,tun,Tunisia,2013,0,0,0
+3230,tun,Tunisia,2014,0,0,0
+3231,tun,Tunisia,2015,0,0,0
+3232,tun,Tunisia,2016,0,1,0
+3233,tun,Tunisia,2017,0,0,0
+3234,tun,Tunisia,2018,0,0,0
+3235,tun,Tunisia,2019,0,0,0
+3236,tun,Tunisia,2020,0,0,0
+3237,tun,Tunisia,2021,0,0,0
+3238,tun,Tunisia,2022,0,0,0
+3239,tun,Tunisia,2023,0,2,0
+3240,tun,Tunisia,2024,0,5,0
+3241,tun,Tunisia,2025,0,3,0
+3242,tur,Turkey,1992,11,3,0
+3243,tur,Turkey,1993,3,18,0
+3244,tur,Turkey,1994,2,66,0
+3245,tur,Turkey,1995,1,57,0
+3246,tur,Turkey,1996,1,68,0
+3247,tur,Turkey,1997,0,29,0
+3248,tur,Turkey,1998,0,28,0
+3249,tur,Turkey,1999,1,19,0
+3250,tur,Turkey,2000,0,15,0
+3251,tur,Turkey,2001,0,14,0
+3252,tur,Turkey,2002,0,12,0
+3253,tur,Turkey,2003,0,6,0
+3254,tur,Turkey,2004,0,3,0
+3255,tur,Turkey,2005,0,3,0
+3256,tur,Turkey,2006,0,5,0
+3257,tur,Turkey,2007,1,5,0
+3258,tur,Turkey,2008,0,5,0
+3259,tur,Turkey,2009,1,11,0
+3260,tur,Turkey,2010,1,18,0
+3261,tur,Turkey,2011,0,24,0
+3262,tur,Turkey,2012,0,49,0
+3263,tur,Turkey,2013,0,40,0
+3264,tur,Turkey,2014,1,7,0
+3265,tur,Turkey,2015,3,14,0
+3266,tur,Turkey,2016,2,84,0
+3267,tur,Turkey,2017,2,73,0
+3268,tur,Turkey,2018,0,68,0
+3269,tur,Turkey,2019,0,49,0
+3270,tur,Turkey,2020,0,39,0
+3271,tur,Turkey,2021,0,19,0
+3272,tur,Turkey,2022,1,41,0
+3273,tur,Turkey,2023,0,14,0
+3274,tur,Turkey,2024,0,12,0
+3275,tur,Turkey,2025,0,8,0
+3276,tza,Tanzania,2012,1,0,0
+3277,tza,Tanzania,2013,1,0,0
+3278,tza,Tanzania,2014,0,0,0
+3279,tza,Tanzania,2015,0,0,0
+3280,tza,Tanzania,2016,0,0,0
+3281,tza,Tanzania,2017,0,0,1
+3282,tza,Tanzania,2018,0,0,1
+3283,tza,Tanzania,2019,0,1,1
+3284,tza,Tanzania,2020,0,0,1
+3285,tza,Tanzania,2021,0,0,1
+3286,tza,Tanzania,2022,0,0,1
+3287,tza,Tanzania,2023,0,0,1
+3288,tza,Tanzania,2024,0,0,1
+3289,tza,Tanzania,2025,0,0,1
+3290,uga,Uganda,1995,1,0,0
+3291,uga,Uganda,1996,0,0,0
+3292,uga,Uganda,1997,0,0,0
+3293,uga,Uganda,1998,0,0,0
+3294,uga,Uganda,1999,0,0,0
+3295,uga,Uganda,2000,0,0,0
+3296,uga,Uganda,2001,0,0,0
+3297,uga,Uganda,2002,1,0,0
+3298,uga,Uganda,2003,0,0,0
+3299,uga,Uganda,2004,0,0,0
+3300,uga,Uganda,2005,0,0,0
+3301,uga,Uganda,2006,0,0,0
+3302,uga,Uganda,2007,0,0,0
+3303,uga,Uganda,2008,0,0,0
+3304,uga,Uganda,2009,0,0,0
+3305,uga,Uganda,2010,2,0,0
+3306,uga,Uganda,2011,1,0,0
+3307,uga,Uganda,2012,0,0,0
+3308,uga,Uganda,2013,0,0,0
+3309,uga,Uganda,2014,0,0,0
+3310,uga,Uganda,2015,0,0,0
+3311,uga,Uganda,2016,0,0,0
+3312,uga,Uganda,2017,0,8,0
+3313,uga,Uganda,2018,0,0,0
+3314,uga,Uganda,2019,0,0,0
+3315,uga,Uganda,2020,0,1,0
+3316,uga,Uganda,2021,0,0,0
+3317,uga,Uganda,2022,0,0,0
+3318,uga,Uganda,2023,0,0,0
+3319,uga,Uganda,2024,0,0,0
+3320,uga,Uganda,2025,0,0,0
+3321,ukr,Ukraine,1993,0,1,0
+3322,ukr,Ukraine,1994,0,0,0
+3323,ukr,Ukraine,1995,2,0,0
+3324,ukr,Ukraine,1996,1,0,0
+3325,ukr,Ukraine,1997,2,0,0
+3326,ukr,Ukraine,1998,0,0,0
+3327,ukr,Ukraine,1999,0,0,0
+3328,ukr,Ukraine,2000,2,0,0
+3329,ukr,Ukraine,2001,2,0,0
+3330,ukr,Ukraine,2002,0,0,0
+3331,ukr,Ukraine,2003,0,0,0
+3332,ukr,Ukraine,2004,1,0,0
+3333,ukr,Ukraine,2005,0,0,0
+3334,ukr,Ukraine,2006,0,0,0
+3335,ukr,Ukraine,2007,0,0,0
+3336,ukr,Ukraine,2008,0,0,0
+3337,ukr,Ukraine,2009,0,0,0
+3338,ukr,Ukraine,2010,0,0,1
+3339,ukr,Ukraine,2011,0,0,1
+3340,ukr,Ukraine,2012,0,0,1
+3341,ukr,Ukraine,2013,0,0,1
+3342,ukr,Ukraine,2014,7,0,1
+3343,ukr,Ukraine,2015,1,0,1
+3344,ukr,Ukraine,2016,1,0,1
+3345,ukr,Ukraine,2017,0,1,1
+3346,ukr,Ukraine,2018,0,1,1
+3347,ukr,Ukraine,2019,1,0,1
+3348,ukr,Ukraine,2020,0,0,1
+3349,ukr,Ukraine,2021,0,0,1
+3350,ukr,Ukraine,2022,15,0,1
+3351,ukr,Ukraine,2023,2,0,1
+3352,ukr,Ukraine,2024,1,0,1
+3353,ukr,Ukraine,2025,4,0,1
+3354,ury,Uruguay,2000,1,0,0
+3355,ury,Uruguay,2001,0,0,0
+3356,ury,Uruguay,2002,0,0,0
+3357,ury,Uruguay,2003,0,0,0
+3358,ury,Uruguay,2004,0,0,0
+3359,ury,Uruguay,2005,0,0,0
+3360,ury,Uruguay,2006,0,0,0
+3361,ury,Uruguay,2007,0,0,0
+3362,ury,Uruguay,2008,0,0,0
+3363,ury,Uruguay,2009,0,0,0
+3364,ury,Uruguay,2010,0,0,0
+3365,ury,Uruguay,2011,0,0,0
+3366,ury,Uruguay,2012,0,0,0
+3367,ury,Uruguay,2013,0,0,0
+3368,ury,Uruguay,2014,0,0,0
+3369,ury,Uruguay,2015,0,0,0
+3370,ury,Uruguay,2016,0,0,0
+3371,ury,Uruguay,2017,0,0,0
+3372,ury,Uruguay,2018,0,0,0
+3373,ury,Uruguay,2019,0,0,0
+3374,ury,Uruguay,2020,0,0,0
+3375,ury,Uruguay,2021,0,0,0
+3376,ury,Uruguay,2022,0,0,0
+3377,ury,Uruguay,2023,0,0,0
+3378,ury,Uruguay,2024,0,0,0
+3379,ury,Uruguay,2025,0,0,0
+3380,usa,USA,1992,1,0,0
+3381,usa,USA,1993,1,0,0
+3382,usa,USA,1994,0,0,0
+3383,usa,USA,1995,0,0,0
+3384,usa,USA,1996,0,0,0
+3385,usa,USA,1997,0,0,0
+3386,usa,USA,1998,0,0,0
+3387,usa,USA,1999,0,0,0
+3388,usa,USA,2000,1,0,0
+3389,usa,USA,2001,2,1,0
+3390,usa,USA,2002,0,1,0
+3391,usa,USA,2003,0,1,0
+3392,usa,USA,2004,0,1,0
+3393,usa,USA,2005,0,1,0
+3394,usa,USA,2006,0,2,0
+3395,usa,USA,2007,1,1,0
+3396,usa,USA,2008,0,1,0
+3397,usa,USA,2009,0,1,0
+3398,usa,USA,2010,0,0,0
+3399,usa,USA,2011,0,0,0
+3400,usa,USA,2012,0,0,0
+3401,usa,USA,2013,0,1,0
+3402,usa,USA,2014,0,0,0
+3403,usa,USA,2015,2,0,0
+3404,usa,USA,2016,1,0,0
+3405,usa,USA,2017,0,0,0
+3406,usa,USA,2018,6,0,0
+3407,usa,USA,2019,0,0,0
+3408,usa,USA,2020,0,0,0
+3409,usa,USA,2021,0,0,0
+3410,usa,USA,2022,1,0,0
+3411,usa,USA,2023,1,0,0
+3412,usa,USA,2024,0,0,0
+3413,usa,USA,2025,0,0,0
+3414,uzb,Uzbekistan,1996,1,0,0
+3415,uzb,Uzbekistan,1997,0,1,0
+3416,uzb,Uzbekistan,1998,0,1,0
+3417,uzb,Uzbekistan,1999,0,3,0
+3418,uzb,Uzbekistan,2000,0,3,0
+3419,uzb,Uzbekistan,2001,0,4,0
+3420,uzb,Uzbekistan,2002,0,4,0
+3421,uzb,Uzbekistan,2003,0,5,0
+3422,uzb,Uzbekistan,2004,0,4,0
+3423,uzb,Uzbekistan,2005,0,6,0
+3424,uzb,Uzbekistan,2006,0,5,0
+3425,uzb,Uzbekistan,2007,0,5,0
+3426,uzb,Uzbekistan,2008,0,6,0
+3427,uzb,Uzbekistan,2009,0,7,0
+3428,uzb,Uzbekistan,2010,0,6,0
+3429,uzb,Uzbekistan,2011,0,5,0
+3430,uzb,Uzbekistan,2012,0,5,0
+3431,uzb,Uzbekistan,2013,0,5,0
+3432,uzb,Uzbekistan,2014,0,5,0
+3433,uzb,Uzbekistan,2015,0,5,0
+3434,uzb,Uzbekistan,2016,0,5,0
+3435,uzb,Uzbekistan,2017,0,4,0
+3436,uzb,Uzbekistan,2018,0,0,0
+3437,uzb,Uzbekistan,2019,0,1,0
+3438,uzb,Uzbekistan,2020,0,0,0
+3439,uzb,Uzbekistan,2021,0,2,0
+3440,uzb,Uzbekistan,2022,0,1,0
+3441,uzb,Uzbekistan,2023,0,1,0
+3442,uzb,Uzbekistan,2024,0,0,0
+3443,uzb,Uzbekistan,2025,0,0,0
+3444,ven,Venezuela,1992,1,0,0
+3445,ven,Venezuela,1993,1,0,0
+3446,ven,Venezuela,1994,0,0,0
+3447,ven,Venezuela,1995,0,0,0
+3448,ven,Venezuela,1996,0,0,0
+3449,ven,Venezuela,1997,0,0,0
+3450,ven,Venezuela,1998,0,0,0
+3451,ven,Venezuela,1999,0,0,0
+3452,ven,Venezuela,2000,0,0,0
+3453,ven,Venezuela,2001,0,0,0
+3454,ven,Venezuela,2002,1,0,0
+3455,ven,Venezuela,2003,0,0,0
+3456,ven,Venezuela,2004,1,0,0
+3457,ven,Venezuela,2005,0,0,0
+3458,ven,Venezuela,2006,2,0,0
+3459,ven,Venezuela,2007,0,0,0
+3460,ven,Venezuela,2008,1,0,0
+3461,ven,Venezuela,2009,1,1,0
+3462,ven,Venezuela,2010,0,0,0
+3463,ven,Venezuela,2011,1,0,0
+3464,ven,Venezuela,2012,0,0,0
+3465,ven,Venezuela,2013,0,0,0
+3466,ven,Venezuela,2014,0,0,0
+3467,ven,Venezuela,2015,0,0,0
+3468,ven,Venezuela,2016,0,1,0
+3469,ven,Venezuela,2017,0,1,0
+3470,ven,Venezuela,2018,0,3,0
+3471,ven,Venezuela,2019,0,1,0
+3472,ven,Venezuela,2020,1,0,0
+3473,ven,Venezuela,2021,0,0,0
+3474,ven,Venezuela,2022,0,0,0
+3475,ven,Venezuela,2023,0,0,0
+3476,ven,Venezuela,2024,0,3,0
+3477,ven,Venezuela,2025,0,3,0
+3478,vnm,Vietnam,1992,0,6,0
+3479,vnm,Vietnam,1993,0,9,0
+3480,vnm,Vietnam,1994,0,9,0
+3481,vnm,Vietnam,1995,0,7,0
+3482,vnm,Vietnam,1996,0,5,0
+3483,vnm,Vietnam,1997,0,6,0
+3484,vnm,Vietnam,1998,0,1,0
+3485,vnm,Vietnam,1999,0,2,0
+3486,vnm,Vietnam,2000,0,2,0
+3487,vnm,Vietnam,2001,0,3,0
+3488,vnm,Vietnam,2002,0,7,0
+3489,vnm,Vietnam,2003,0,9,0
+3490,vnm,Vietnam,2004,0,4,0
+3491,vnm,Vietnam,2005,0,3,0
+3492,vnm,Vietnam,2006,0,1,0
+3493,vnm,Vietnam,2007,0,2,0
+3494,vnm,Vietnam,2008,0,4,0
+3495,vnm,Vietnam,2009,0,4,0
+3496,vnm,Vietnam,2010,0,7,0
+3497,vnm,Vietnam,2011,1,14,0
+3498,vnm,Vietnam,2012,0,16,0
+3499,vnm,Vietnam,2013,0,18,0
+3500,vnm,Vietnam,2014,0,16,0
+3501,vnm,Vietnam,2015,0,6,0
+3502,vnm,Vietnam,2016,0,8,0
+3503,vnm,Vietnam,2017,0,10,0
+3504,vnm,Vietnam,2018,0,11,0
+3505,vnm,Vietnam,2019,0,12,0
+3506,vnm,Vietnam,2020,0,15,0
+3507,vnm,Vietnam,2021,0,24,0
+3508,vnm,Vietnam,2022,0,22,0
+3509,vnm,Vietnam,2023,0,19,0
+3510,vnm,Vietnam,2024,0,16,0
+3511,vnm,Vietnam,2025,0,17,0
+3512,yem,Yemen,2004,0,1,0
+3513,yem,Yemen,2005,0,0,0
+3514,yem,Yemen,2006,0,0,0
+3515,yem,Yemen,2007,0,0,0
+3516,yem,Yemen,2008,0,0,0
+3517,yem,Yemen,2009,0,2,0
+3518,yem,Yemen,2010,1,1,0
+3519,yem,Yemen,2011,3,2,0
+3520,yem,Yemen,2012,0,1,0
+3521,yem,Yemen,2013,0,0,0
+3522,yem,Yemen,2014,2,0,0
+3523,yem,Yemen,2015,8,0,1
+3524,yem,Yemen,2016,6,0,1
+3525,yem,Yemen,2017,2,0,1
+3526,yem,Yemen,2018,8,0,1
+3527,yem,Yemen,2019,1,0,1
+3528,yem,Yemen,2020,2,0,1
+3529,yem,Yemen,2021,1,0,1
+3530,yem,Yemen,2022,1,0,1
+3531,yem,Yemen,2023,0,0,2
+3532,yem,Yemen,2024,1,0,3
+3533,yem,Yemen,2025,32,0,5
+3534,zaf,South Africa,1993,1,0,0
+3535,zaf,South Africa,1994,2,0,0
+3536,zaf,South Africa,1995,0,0,0
+3537,zaf,South Africa,1996,0,0,0
+3538,zaf,South Africa,1997,0,0,0
+3539,zaf,South Africa,1998,0,0,0
+3540,zaf,South Africa,1999,0,0,0
+3541,zaf,South Africa,2000,0,0,0
+3542,zaf,South Africa,2001,0,0,0
+3543,zaf,South Africa,2002,0,0,0
+3544,zaf,South Africa,2003,0,0,0
+3545,zaf,South Africa,2004,0,0,0
+3546,zaf,South Africa,2005,0,0,0
+3547,zaf,South Africa,2006,0,0,0
+3548,zaf,South Africa,2007,0,0,0
+3549,zaf,South Africa,2008,0,0,0
+3550,zaf,South Africa,2009,0,0,0
+3551,zaf,South Africa,2010,0,0,0
+3552,zaf,South Africa,2011,0,0,0
+3553,zaf,South Africa,2012,0,0,0
+3554,zaf,South Africa,2013,0,0,0
+3555,zaf,South Africa,2014,1,0,0
+3556,zaf,South Africa,2015,0,0,0
+3557,zaf,South Africa,2016,0,0,0
+3558,zaf,South Africa,2017,0,0,0
+3559,zaf,South Africa,2018,0,0,0
+3560,zaf,South Africa,2019,1,0,0
+3561,zaf,South Africa,2020,0,0,0
+3562,zaf,South Africa,2021,0,0,0
+3563,zaf,South Africa,2022,0,0,0
+3564,zaf,South Africa,2023,0,0,0
+3565,zaf,South Africa,2024,0,0,0
+3566,zaf,South Africa,2025,0,0,0
+3567,zmb,Zambia,1995,0,1,0
+3568,zmb,Zambia,1996,0,1,0
+3569,zmb,Zambia,1997,0,1,0
+3570,zmb,Zambia,1998,0,0,0
+3571,zmb,Zambia,1999,0,0,0
+3572,zmb,Zambia,2000,0,0,0
+3573,zmb,Zambia,2001,0,0,0
+3574,zmb,Zambia,2002,0,0,0
+3575,zmb,Zambia,2003,0,0,0
+3576,zmb,Zambia,2004,0,0,0
+3577,zmb,Zambia,2005,0,0,0
+3578,zmb,Zambia,2006,0,0,0
+3579,zmb,Zambia,2007,0,0,0
+3580,zmb,Zambia,2008,0,0,0
+3581,zmb,Zambia,2009,0,0,0
+3582,zmb,Zambia,2010,0,0,0
+3583,zmb,Zambia,2011,0,0,0
+3584,zmb,Zambia,2012,0,0,0
+3585,zmb,Zambia,2013,0,0,0
+3586,zmb,Zambia,2014,0,0,0
+3587,zmb,Zambia,2015,0,0,0
+3588,zmb,Zambia,2016,0,1,0
+3589,zmb,Zambia,2017,0,0,0
+3590,zmb,Zambia,2018,0,0,0
+3591,zmb,Zambia,2019,1,0,0
+3592,zmb,Zambia,2020,0,0,0
+3593,zmb,Zambia,2021,0,0,0
+3594,zmb,Zambia,2022,0,0,0
+3595,zmb,Zambia,2023,0,1,0
+3596,zmb,Zambia,2024,0,0,0
+3597,zmb,Zambia,2025,0,0,0
+3598,zwe,Zimbabwe,2007,1,0,0
+3599,zwe,Zimbabwe,2008,0,0,0
+3600,zwe,Zimbabwe,2009,0,0,0
+3601,zwe,Zimbabwe,2010,0,0,0
+3602,zwe,Zimbabwe,2011,0,0,0
+3603,zwe,Zimbabwe,2012,0,0,0
+3604,zwe,Zimbabwe,2013,0,0,0
+3605,zwe,Zimbabwe,2014,0,0,0
+3606,zwe,Zimbabwe,2015,0,0,0
+3607,zwe,Zimbabwe,2016,0,0,0
+3608,zwe,Zimbabwe,2017,0,0,0
+3609,zwe,Zimbabwe,2018,0,0,0
+3610,zwe,Zimbabwe,2019,0,0,0
+3611,zwe,Zimbabwe,2020,0,0,0
+3612,zwe,Zimbabwe,2021,0,0,0
+3613,zwe,Zimbabwe,2022,0,0,0
+3614,zwe,Zimbabwe,2023,0,0,0
+3615,zwe,Zimbabwe,2024,0,0,0
+3616,zwe,Zimbabwe,2025,0,0,0
