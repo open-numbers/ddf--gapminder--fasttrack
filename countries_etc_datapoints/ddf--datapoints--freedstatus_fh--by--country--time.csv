@@ -49,6 +49,9 @@ afg,2019,NF
 afg,2020,NF
 afg,2021,NF
 afg,2022,NF
+afg,2023,NF
+afg,2024,NF
+afg,2025,NF
 ago,1975,NF
 ago,1976,NF
 ago,1977,NF
@@ -96,6 +99,9 @@ ago,2019,NF
 ago,2020,NF
 ago,2021,NF
 ago,2022,NF
+ago,2023,NF
+ago,2024,NF
+ago,2025,NF
 alb,1972,NF
 alb,1973,NF
 alb,1974,NF
@@ -146,6 +152,9 @@ alb,2019,PF
 alb,2020,PF
 alb,2021,PF
 alb,2022,PF
+alb,2023,PF
+alb,2024,PF
+alb,2025,PF
 and,1972,PF
 and,1973,PF
 and,1974,PF
@@ -181,6 +190,9 @@ and,2019,F
 and,2020,F
 and,2021,F
 and,2022,F
+and,2023,F
+and,2024,F
+and,2025,F
 are,1972,NF
 are,1973,NF
 are,1974,NF
@@ -231,6 +243,9 @@ are,2019,NF
 are,2020,NF
 are,2021,NF
 are,2022,NF
+are,2023,NF
+are,2024,NF
+are,2025,NF
 arg,1972,PF
 arg,1973,F
 arg,1974,PF
@@ -281,6 +296,9 @@ arg,2019,F
 arg,2020,F
 arg,2021,F
 arg,2022,F
+arg,2023,F
+arg,2024,F
+arg,2025,F
 arm,1991,PF
 arm,1992,PF
 arm,1993,PF
@@ -313,6 +331,9 @@ arm,2019,PF
 arm,2020,PF
 arm,2021,PF
 arm,2022,PF
+arm,2023,PF
+arm,2024,PF
+arm,2025,PF
 atg,1981,F
 atg,1983,F
 atg,1984,F
@@ -354,6 +375,9 @@ atg,2019,F
 atg,2020,F
 atg,2021,F
 atg,2022,F
+atg,2023,F
+atg,2024,F
+atg,2025,F
 aus,1972,F
 aus,1973,F
 aus,1974,F
@@ -404,6 +428,9 @@ aus,2019,F
 aus,2020,F
 aus,2021,F
 aus,2022,F
+aus,2023,F
+aus,2024,F
+aus,2025,F
 aut,1972,F
 aut,1973,F
 aut,1974,F
@@ -454,6 +481,9 @@ aut,2019,F
 aut,2020,F
 aut,2021,F
 aut,2022,F
+aut,2023,F
+aut,2024,F
+aut,2025,F
 aze,1991,PF
 aze,1992,PF
 aze,1993,NF
@@ -486,6 +516,9 @@ aze,2019,NF
 aze,2020,NF
 aze,2021,NF
 aze,2022,NF
+aze,2023,NF
+aze,2024,NF
+aze,2025,NF
 bdi,1972,NF
 bdi,1973,NF
 bdi,1974,NF
@@ -536,6 +569,9 @@ bdi,2019,NF
 bdi,2020,NF
 bdi,2021,NF
 bdi,2022,NF
+bdi,2023,NF
+bdi,2024,NF
+bdi,2025,NF
 bel,1972,F
 bel,1973,F
 bel,1974,F
@@ -586,6 +622,9 @@ bel,2019,F
 bel,2020,F
 bel,2021,F
 bel,2022,F
+bel,2023,F
+bel,2024,F
+bel,2025,F
 ben,1972,NF
 ben,1973,NF
 ben,1974,NF
@@ -636,6 +675,9 @@ ben,2019,PF
 ben,2020,PF
 ben,2021,PF
 ben,2022,PF
+ben,2023,PF
+ben,2024,PF
+ben,2025,PF
 bfa,1972,PF
 bfa,1973,PF
 bfa,1974,PF
@@ -686,6 +728,9 @@ bfa,2019,PF
 bfa,2020,PF
 bfa,2021,PF
 bfa,2022,NF
+bfa,2023,NF
+bfa,2024,NF
+bfa,2025,NF
 bgd,1972,PF
 bgd,1973,PF
 bgd,1974,PF
@@ -736,6 +781,9 @@ bgd,2019,PF
 bgd,2020,PF
 bgd,2021,PF
 bgd,2022,PF
+bgd,2023,PF
+bgd,2024,PF
+bgd,2025,PF
 bgr,1972,NF
 bgr,1973,NF
 bgr,1974,NF
@@ -786,6 +834,9 @@ bgr,2019,F
 bgr,2020,F
 bgr,2021,F
 bgr,2022,F
+bgr,2023,F
+bgr,2024,F
+bgr,2025,F
 bhr,1972,NF
 bhr,1973,NF
 bhr,1974,PF
@@ -836,6 +887,9 @@ bhr,2019,NF
 bhr,2020,NF
 bhr,2021,NF
 bhr,2022,NF
+bhr,2023,NF
+bhr,2024,NF
+bhr,2025,NF
 bhs,1973,F
 bhs,1974,F
 bhs,1975,F
@@ -885,6 +939,9 @@ bhs,2019,F
 bhs,2020,F
 bhs,2021,F
 bhs,2022,F
+bhs,2023,F
+bhs,2024,F
+bhs,2025,F
 bih,1992,NF
 bih,1993,NF
 bih,1994,NF
@@ -916,6 +973,9 @@ bih,2019,PF
 bih,2020,PF
 bih,2021,PF
 bih,2022,PF
+bih,2023,PF
+bih,2024,PF
+bih,2025,PF
 blr,1991,PF
 blr,1992,PF
 blr,1993,PF
@@ -948,6 +1008,9 @@ blr,2019,NF
 blr,2020,NF
 blr,2021,NF
 blr,2022,NF
+blr,2023,NF
+blr,2024,NF
+blr,2025,NF
 blz,1981,F
 blz,1983,F
 blz,1984,F
@@ -989,6 +1052,9 @@ blz,2019,F
 blz,2020,F
 blz,2021,F
 blz,2022,F
+blz,2023,F
+blz,2024,F
+blz,2025,F
 bol,1972,PF
 bol,1973,PF
 bol,1974,NF
@@ -1039,6 +1105,9 @@ bol,2019,PF
 bol,2020,PF
 bol,2021,PF
 bol,2022,PF
+bol,2023,PF
+bol,2024,PF
+bol,2025,F
 bra,1972,PF
 bra,1973,PF
 bra,1974,PF
@@ -1089,6 +1158,9 @@ bra,2019,F
 bra,2020,F
 bra,2021,F
 bra,2022,F
+bra,2023,F
+bra,2024,F
+bra,2025,F
 brb,1972,F
 brb,1973,F
 brb,1974,F
@@ -1139,6 +1211,9 @@ brb,2019,F
 brb,2020,F
 brb,2021,F
 brb,2022,F
+brb,2023,F
+brb,2024,F
+brb,2025,F
 brn,1972,NF
 brn,1973,NF
 brn,1974,NF
@@ -1183,6 +1258,9 @@ brn,2019,NF
 brn,2020,NF
 brn,2021,NF
 brn,2022,NF
+brn,2023,NF
+brn,2024,NF
+brn,2025,NF
 btn,1972,PF
 btn,1973,PF
 btn,1974,PF
@@ -1233,6 +1311,9 @@ btn,2019,PF
 btn,2020,PF
 btn,2021,PF
 btn,2022,PF
+btn,2023,PF
+btn,2024,F
+btn,2025,F
 bwa,1972,PF
 bwa,1973,F
 bwa,1974,F
@@ -1283,6 +1364,9 @@ bwa,2019,F
 bwa,2020,F
 bwa,2021,F
 bwa,2022,F
+bwa,2023,F
+bwa,2024,F
+bwa,2025,F
 caf,1972,NF
 caf,1973,NF
 caf,1974,NF
@@ -1333,6 +1417,9 @@ caf,2019,NF
 caf,2020,NF
 caf,2021,NF
 caf,2022,NF
+caf,2023,NF
+caf,2024,NF
+caf,2025,NF
 can,1972,F
 can,1973,F
 can,1974,F
@@ -1383,6 +1470,9 @@ can,2019,F
 can,2020,F
 can,2021,F
 can,2022,F
+can,2023,F
+can,2024,F
+can,2025,F
 che,1972,F
 che,1973,F
 che,1974,F
@@ -1433,6 +1523,9 @@ che,2019,F
 che,2020,F
 che,2021,F
 che,2022,F
+che,2023,F
+che,2024,F
+che,2025,F
 chl,1972,F
 chl,1973,NF
 chl,1974,NF
@@ -1483,6 +1576,9 @@ chl,2019,F
 chl,2020,F
 chl,2021,F
 chl,2022,F
+chl,2023,F
+chl,2024,F
+chl,2025,F
 chn,1972,NF
 chn,1973,NF
 chn,1974,NF
@@ -1533,6 +1629,9 @@ chn,2019,NF
 chn,2020,NF
 chn,2021,NF
 chn,2022,NF
+chn,2023,NF
+chn,2024,NF
+chn,2025,NF
 civ,1972,NF
 civ,1973,NF
 civ,1974,NF
@@ -1583,6 +1682,9 @@ civ,2019,PF
 civ,2020,PF
 civ,2021,PF
 civ,2022,PF
+civ,2023,PF
+civ,2024,PF
+civ,2025,PF
 cmr,1972,PF
 cmr,1973,PF
 cmr,1974,PF
@@ -1633,6 +1735,9 @@ cmr,2019,NF
 cmr,2020,NF
 cmr,2021,NF
 cmr,2022,NF
+cmr,2023,NF
+cmr,2024,NF
+cmr,2025,NF
 cod,1972,NF
 cod,1973,NF
 cod,1974,NF
@@ -1683,6 +1788,9 @@ cod,2019,NF
 cod,2020,NF
 cod,2021,NF
 cod,2022,NF
+cod,2023,NF
+cod,2024,NF
+cod,2025,NF
 cog,1972,NF
 cog,1973,PF
 cog,1974,PF
@@ -1733,6 +1841,9 @@ cog,2019,NF
 cog,2020,NF
 cog,2021,NF
 cog,2022,NF
+cog,2023,NF
+cog,2024,NF
+cog,2025,NF
 col,1972,F
 col,1973,F
 col,1974,F
@@ -1783,6 +1894,9 @@ col,2019,PF
 col,2020,PF
 col,2021,PF
 col,2022,F
+col,2023,F
+col,2024,F
+col,2025,F
 com,1975,PF
 com,1976,PF
 com,1977,PF
@@ -1830,6 +1944,9 @@ com,2019,PF
 com,2020,PF
 com,2021,PF
 com,2022,PF
+com,2023,PF
+com,2024,PF
+com,2025,PF
 cpv,1975,PF
 cpv,1976,NF
 cpv,1977,NF
@@ -1877,6 +1994,9 @@ cpv,2019,F
 cpv,2020,F
 cpv,2021,F
 cpv,2022,F
+cpv,2023,F
+cpv,2024,F
+cpv,2025,F
 cri,1972,F
 cri,1973,F
 cri,1974,F
@@ -1927,6 +2047,9 @@ cri,2019,F
 cri,2020,F
 cri,2021,F
 cri,2022,F
+cri,2023,F
+cri,2024,F
+cri,2025,F
 cub,1972,NF
 cub,1973,NF
 cub,1974,NF
@@ -1977,6 +2100,9 @@ cub,2019,NF
 cub,2020,NF
 cub,2021,NF
 cub,2022,NF
+cub,2023,NF
+cub,2024,NF
+cub,2025,NF
 cyp,1972,F
 cyp,1973,F
 cyp,1974,PF
@@ -2027,6 +2153,9 @@ cyp,2019,F
 cyp,2020,F
 cyp,2021,F
 cyp,2022,F
+cyp,2023,F
+cyp,2024,F
+cyp,2025,F
 cze,1993,F
 cze,1994,F
 cze,1995,F
@@ -2057,6 +2186,9 @@ cze,2019,F
 cze,2020,F
 cze,2021,F
 cze,2022,F
+cze,2023,F
+cze,2024,F
+cze,2025,F
 deu,1972,PF
 deu,1973,PF
 deu,1974,PF
@@ -2107,6 +2239,9 @@ deu,2019,F
 deu,2020,F
 deu,2021,F
 deu,2022,F
+deu,2023,F
+deu,2024,F
+deu,2025,F
 dji,1977,PF
 dji,1978,PF
 dji,1979,PF
@@ -2152,6 +2287,9 @@ dji,2019,NF
 dji,2020,NF
 dji,2021,NF
 dji,2022,NF
+dji,2023,NF
+dji,2024,NF
+dji,2025,NF
 dma,1978,F
 dma,1979,F
 dma,1980,F
@@ -2196,6 +2334,9 @@ dma,2019,F
 dma,2020,F
 dma,2021,F
 dma,2022,F
+dma,2023,F
+dma,2024,F
+dma,2025,F
 dnk,1972,F
 dnk,1973,F
 dnk,1974,F
@@ -2246,6 +2387,9 @@ dnk,2019,F
 dnk,2020,F
 dnk,2021,F
 dnk,2022,F
+dnk,2023,F
+dnk,2024,F
+dnk,2025,F
 dom,1972,F
 dom,1973,F
 dom,1974,PF
@@ -2296,6 +2440,9 @@ dom,2019,PF
 dom,2020,PF
 dom,2021,PF
 dom,2022,PF
+dom,2023,PF
+dom,2024,PF
+dom,2025,PF
 dza,1972,NF
 dza,1973,NF
 dza,1974,NF
@@ -2346,6 +2493,9 @@ dza,2019,NF
 dza,2020,NF
 dza,2021,NF
 dza,2022,NF
+dza,2023,NF
+dza,2024,NF
+dza,2025,NF
 ecu,1972,PF
 ecu,1973,PF
 ecu,1974,PF
@@ -2396,6 +2546,9 @@ ecu,2019,PF
 ecu,2020,PF
 ecu,2021,F
 ecu,2022,F
+ecu,2023,PF
+ecu,2024,PF
+ecu,2025,PF
 egy,1972,NF
 egy,1973,NF
 egy,1974,PF
@@ -2446,6 +2599,9 @@ egy,2019,NF
 egy,2020,NF
 egy,2021,NF
 egy,2022,NF
+egy,2023,NF
+egy,2024,NF
+egy,2025,NF
 eri,1993,NF
 eri,1994,NF
 eri,1995,PF
@@ -2476,6 +2632,9 @@ eri,2019,NF
 eri,2020,NF
 eri,2021,NF
 eri,2022,NF
+eri,2023,NF
+eri,2024,NF
+eri,2025,NF
 esp,1972,NF
 esp,1973,NF
 esp,1974,PF
@@ -2526,6 +2685,9 @@ esp,2019,F
 esp,2020,F
 esp,2021,F
 esp,2022,F
+esp,2023,F
+esp,2024,F
+esp,2025,F
 est,1991,F
 est,1992,PF
 est,1993,F
@@ -2558,6 +2720,9 @@ est,2019,F
 est,2020,F
 est,2021,F
 est,2022,F
+est,2023,F
+est,2024,F
+est,2025,F
 eth,1972,NF
 eth,1973,PF
 eth,1974,NF
@@ -2608,6 +2773,9 @@ eth,2019,NF
 eth,2020,NF
 eth,2021,NF
 eth,2022,NF
+eth,2023,NF
+eth,2024,NF
+eth,2025,NF
 fin,1972,F
 fin,1973,F
 fin,1974,F
@@ -2658,6 +2826,9 @@ fin,2019,F
 fin,2020,F
 fin,2021,F
 fin,2022,F
+fin,2023,F
+fin,2024,F
+fin,2025,F
 fji,1972,F
 fji,1973,F
 fji,1974,F
@@ -2708,6 +2879,9 @@ fji,2019,PF
 fji,2020,PF
 fji,2021,PF
 fji,2022,PF
+fji,2023,PF
+fji,2024,PF
+fji,2025,F
 fra,1972,F
 fra,1973,F
 fra,1974,F
@@ -2758,6 +2932,9 @@ fra,2019,F
 fra,2020,F
 fra,2021,F
 fra,2022,F
+fra,2023,F
+fra,2024,F
+fra,2025,F
 fsm,1991,F
 fsm,1992,F
 fsm,1993,F
@@ -2790,6 +2967,9 @@ fsm,2019,F
 fsm,2020,F
 fsm,2021,F
 fsm,2022,F
+fsm,2023,F
+fsm,2024,F
+fsm,2025,F
 gab,1972,NF
 gab,1973,NF
 gab,1974,NF
@@ -2840,6 +3020,9 @@ gab,2019,NF
 gab,2020,NF
 gab,2021,NF
 gab,2022,NF
+gab,2023,NF
+gab,2024,NF
+gab,2025,NF
 gbr,1972,F
 gbr,1973,F
 gbr,1974,F
@@ -2890,6 +3073,9 @@ gbr,2019,F
 gbr,2020,F
 gbr,2021,F
 gbr,2022,F
+gbr,2023,F
+gbr,2024,F
+gbr,2025,F
 geo,1991,NF
 geo,1992,PF
 geo,1993,PF
@@ -2922,6 +3108,9 @@ geo,2019,PF
 geo,2020,PF
 geo,2021,PF
 geo,2022,PF
+geo,2023,PF
+geo,2024,PF
+geo,2025,PF
 gha,1972,NF
 gha,1973,NF
 gha,1974,NF
@@ -2972,6 +3161,9 @@ gha,2019,F
 gha,2020,F
 gha,2021,F
 gha,2022,F
+gha,2023,F
+gha,2024,F
+gha,2025,F
 gin,1972,NF
 gin,1973,NF
 gin,1974,NF
@@ -3022,6 +3214,9 @@ gin,2019,PF
 gin,2020,PF
 gin,2021,NF
 gin,2022,NF
+gin,2023,NF
+gin,2024,NF
+gin,2025,NF
 gmb,1972,F
 gmb,1973,F
 gmb,1974,F
@@ -3072,6 +3267,9 @@ gmb,2019,PF
 gmb,2020,PF
 gmb,2021,PF
 gmb,2022,PF
+gmb,2023,PF
+gmb,2024,PF
+gmb,2025,PF
 gnb,1974,NF
 gnb,1975,NF
 gnb,1976,NF
@@ -3120,6 +3318,9 @@ gnb,2019,PF
 gnb,2020,PF
 gnb,2021,PF
 gnb,2022,PF
+gnb,2023,PF
+gnb,2024,PF
+gnb,2025,PF
 gnq,1972,NF
 gnq,1973,NF
 gnq,1974,NF
@@ -3170,6 +3371,9 @@ gnq,2019,NF
 gnq,2020,NF
 gnq,2021,NF
 gnq,2022,NF
+gnq,2023,NF
+gnq,2024,NF
+gnq,2025,NF
 grc,1972,NF
 grc,1973,NF
 grc,1974,F
@@ -3220,6 +3424,9 @@ grc,2019,F
 grc,2020,F
 grc,2021,F
 grc,2022,F
+grc,2023,F
+grc,2024,F
+grc,2025,F
 grd,1974,PF
 grd,1975,PF
 grd,1976,PF
@@ -3268,6 +3475,9 @@ grd,2019,F
 grd,2020,F
 grd,2021,F
 grd,2022,F
+grd,2023,F
+grd,2024,F
+grd,2025,F
 gtm,1972,F
 gtm,1973,F
 gtm,1974,PF
@@ -3318,6 +3528,9 @@ gtm,2019,PF
 gtm,2020,PF
 gtm,2021,PF
 gtm,2022,PF
+gtm,2023,PF
+gtm,2024,PF
+gtm,2025,PF
 guy,1972,F
 guy,1973,PF
 guy,1974,NF
@@ -3368,6 +3581,9 @@ guy,2019,F
 guy,2020,F
 guy,2021,F
 guy,2022,F
+guy,2023,F
+guy,2024,F
+guy,2025,F
 hnd,1972,PF
 hnd,1973,PF
 hnd,1974,PF
@@ -3418,6 +3634,9 @@ hnd,2019,PF
 hnd,2020,PF
 hnd,2021,PF
 hnd,2022,PF
+hnd,2023,PF
+hnd,2024,PF
+hnd,2025,PF
 hrv,1991,PF
 hrv,1992,PF
 hrv,1993,PF
@@ -3450,6 +3669,9 @@ hrv,2019,F
 hrv,2020,F
 hrv,2021,F
 hrv,2022,F
+hrv,2023,F
+hrv,2024,F
+hrv,2025,F
 hti,1972,NF
 hti,1973,NF
 hti,1974,NF
@@ -3500,6 +3722,9 @@ hti,2019,PF
 hti,2020,PF
 hti,2021,NF
 hti,2022,NF
+hti,2023,NF
+hti,2024,NF
+hti,2025,NF
 hun,1972,NF
 hun,1973,NF
 hun,1974,NF
@@ -3550,6 +3775,9 @@ hun,2019,PF
 hun,2020,PF
 hun,2021,PF
 hun,2022,PF
+hun,2023,PF
+hun,2024,PF
+hun,2025,PF
 idn,1972,PF
 idn,1973,PF
 idn,1974,PF
@@ -3600,6 +3828,9 @@ idn,2019,PF
 idn,2020,PF
 idn,2021,PF
 idn,2022,PF
+idn,2023,PF
+idn,2024,PF
+idn,2025,PF
 ind,1972,F
 ind,1973,F
 ind,1974,F
@@ -3650,6 +3881,9 @@ ind,2019,F
 ind,2020,PF
 ind,2021,PF
 ind,2022,PF
+ind,2023,PF
+ind,2024,PF
+ind,2025,PF
 irl,1972,F
 irl,1973,F
 irl,1974,F
@@ -3700,6 +3934,9 @@ irl,2019,F
 irl,2020,F
 irl,2021,F
 irl,2022,F
+irl,2023,F
+irl,2024,F
+irl,2025,F
 irn,1972,NF
 irn,1973,NF
 irn,1974,NF
@@ -3750,6 +3987,9 @@ irn,2019,NF
 irn,2020,NF
 irn,2021,NF
 irn,2022,NF
+irn,2023,NF
+irn,2024,NF
+irn,2025,NF
 irq,1972,NF
 irq,1973,NF
 irq,1974,NF
@@ -3800,6 +4040,9 @@ irq,2019,NF
 irq,2020,NF
 irq,2021,NF
 irq,2022,NF
+irq,2023,NF
+irq,2024,NF
+irq,2025,NF
 isl,1972,F
 isl,1973,F
 isl,1974,F
@@ -3850,6 +4093,9 @@ isl,2019,F
 isl,2020,F
 isl,2021,F
 isl,2022,F
+isl,2023,F
+isl,2024,F
+isl,2025,F
 isr,1972,F
 isr,1973,F
 isr,1974,F
@@ -3900,6 +4146,9 @@ isr,2019,F
 isr,2020,F
 isr,2021,F
 isr,2022,F
+isr,2023,F
+isr,2024,F
+isr,2025,F
 ita,1972,F
 ita,1973,F
 ita,1974,F
@@ -3950,6 +4199,9 @@ ita,2019,F
 ita,2020,F
 ita,2021,F
 ita,2022,F
+ita,2023,F
+ita,2024,F
+ita,2025,F
 jam,1972,F
 jam,1973,F
 jam,1974,F
@@ -4000,6 +4252,9 @@ jam,2019,F
 jam,2020,F
 jam,2021,F
 jam,2022,F
+jam,2023,F
+jam,2024,F
+jam,2025,F
 jor,1972,NF
 jor,1973,NF
 jor,1974,NF
@@ -4050,6 +4305,9 @@ jor,2019,PF
 jor,2020,NF
 jor,2021,NF
 jor,2022,NF
+jor,2023,NF
+jor,2024,PF
+jor,2025,PF
 jpn,1972,F
 jpn,1973,F
 jpn,1974,F
@@ -4100,6 +4358,9 @@ jpn,2019,F
 jpn,2020,F
 jpn,2021,F
 jpn,2022,F
+jpn,2023,F
+jpn,2024,F
+jpn,2025,F
 kaz,1991,PF
 kaz,1992,PF
 kaz,1993,PF
@@ -4132,6 +4393,9 @@ kaz,2019,NF
 kaz,2020,NF
 kaz,2021,NF
 kaz,2022,NF
+kaz,2023,NF
+kaz,2024,NF
+kaz,2025,NF
 ken,1972,PF
 ken,1973,PF
 ken,1974,PF
@@ -4182,6 +4446,9 @@ ken,2019,PF
 ken,2020,PF
 ken,2021,PF
 ken,2022,PF
+ken,2023,PF
+ken,2024,PF
+ken,2025,PF
 kgz,1991,PF
 kgz,1992,PF
 kgz,1993,PF
@@ -4214,6 +4481,9 @@ kgz,2019,PF
 kgz,2020,NF
 kgz,2021,NF
 kgz,2022,NF
+kgz,2023,NF
+kgz,2024,NF
+kgz,2025,NF
 khm,1972,NF
 khm,1973,NF
 khm,1974,NF
@@ -4264,6 +4534,9 @@ khm,2019,NF
 khm,2020,NF
 khm,2021,NF
 khm,2022,NF
+khm,2023,NF
+khm,2024,NF
+khm,2025,NF
 kir,1979,F
 kir,1980,F
 kir,1981,F
@@ -4307,6 +4580,9 @@ kir,2019,F
 kir,2020,F
 kir,2021,F
 kir,2022,F
+kir,2023,F
+kir,2024,F
+kir,2025,F
 kna,1983,F
 kna,1984,F
 kna,1985,F
@@ -4347,6 +4623,9 @@ kna,2019,F
 kna,2020,F
 kna,2021,F
 kna,2022,F
+kna,2023,F
+kna,2024,F
+kna,2025,F
 kor,1972,NF
 kor,1973,PF
 kor,1974,PF
@@ -4397,6 +4676,9 @@ kor,2019,F
 kor,2020,F
 kor,2021,F
 kor,2022,F
+kor,2023,F
+kor,2024,F
+kor,2025,F
 kwt,1972,PF
 kwt,1973,PF
 kwt,1974,PF
@@ -4447,6 +4729,9 @@ kwt,2019,PF
 kwt,2020,PF
 kwt,2021,PF
 kwt,2022,PF
+kwt,2023,PF
+kwt,2024,NF
+kwt,2025,NF
 lao,1972,PF
 lao,1973,PF
 lao,1974,PF
@@ -4497,6 +4782,9 @@ lao,2019,NF
 lao,2020,NF
 lao,2021,NF
 lao,2022,NF
+lao,2023,NF
+lao,2024,NF
+lao,2025,NF
 lbn,1972,F
 lbn,1973,F
 lbn,1974,F
@@ -4547,6 +4835,9 @@ lbn,2019,PF
 lbn,2020,PF
 lbn,2021,PF
 lbn,2022,PF
+lbn,2023,PF
+lbn,2024,PF
+lbn,2025,PF
 lbr,1972,NF
 lbr,1973,NF
 lbr,1974,PF
@@ -4597,6 +4888,9 @@ lbr,2019,PF
 lbr,2020,PF
 lbr,2021,PF
 lbr,2022,PF
+lbr,2023,PF
+lbr,2024,PF
+lbr,2025,PF
 lby,1972,NF
 lby,1973,NF
 lby,1974,NF
@@ -4647,6 +4941,9 @@ lby,2019,NF
 lby,2020,NF
 lby,2021,NF
 lby,2022,NF
+lby,2023,NF
+lby,2024,NF
+lby,2025,NF
 lca,1979,F
 lca,1980,F
 lca,1981,F
@@ -4690,6 +4987,9 @@ lca,2019,F
 lca,2020,F
 lca,2021,F
 lca,2022,F
+lca,2023,F
+lca,2024,F
+lca,2025,F
 lie,1972,PF
 lie,1973,PF
 lie,1974,PF
@@ -4726,6 +5026,9 @@ lie,2019,F
 lie,2020,F
 lie,2021,F
 lie,2022,F
+lie,2023,F
+lie,2024,F
+lie,2025,F
 lka,1972,F
 lka,1973,F
 lka,1974,F
@@ -4776,6 +5079,9 @@ lka,2019,PF
 lka,2020,PF
 lka,2021,PF
 lka,2022,PF
+lka,2023,PF
+lka,2024,PF
+lka,2025,PF
 lso,1972,NF
 lso,1973,PF
 lso,1974,PF
@@ -4826,6 +5132,9 @@ lso,2019,PF
 lso,2020,PF
 lso,2021,PF
 lso,2022,F
+lso,2023,F
+lso,2024,F
+lso,2025,F
 ltu,1991,F
 ltu,1992,F
 ltu,1993,F
@@ -4858,6 +5167,9 @@ ltu,2019,F
 ltu,2020,F
 ltu,2021,F
 ltu,2022,F
+ltu,2023,F
+ltu,2024,F
+ltu,2025,F
 lux,1972,F
 lux,1973,F
 lux,1974,F
@@ -4908,6 +5220,9 @@ lux,2019,F
 lux,2020,F
 lux,2021,F
 lux,2022,F
+lux,2023,F
+lux,2024,F
+lux,2025,F
 lva,1991,F
 lva,1992,PF
 lva,1993,PF
@@ -4940,6 +5255,9 @@ lva,2019,F
 lva,2020,F
 lva,2021,F
 lva,2022,F
+lva,2023,F
+lva,2024,F
+lva,2025,F
 mar,1972,PF
 mar,1973,PF
 mar,1974,PF
@@ -4990,6 +5308,9 @@ mar,2019,PF
 mar,2020,PF
 mar,2021,PF
 mar,2022,PF
+mar,2023,PF
+mar,2024,PF
+mar,2025,PF
 mco,1972,PF
 mco,1973,PF
 mco,1974,PF
@@ -5025,6 +5346,9 @@ mco,2019,F
 mco,2020,F
 mco,2021,F
 mco,2022,F
+mco,2023,F
+mco,2024,F
+mco,2025,F
 mda,1991,PF
 mda,1992,PF
 mda,1993,PF
@@ -5057,6 +5381,9 @@ mda,2019,PF
 mda,2020,PF
 mda,2021,PF
 mda,2022,PF
+mda,2023,PF
+mda,2024,PF
+mda,2025,PF
 mdg,1972,PF
 mdg,1973,PF
 mdg,1974,PF
@@ -5107,6 +5434,9 @@ mdg,2019,PF
 mdg,2020,PF
 mdg,2021,PF
 mdg,2022,PF
+mdg,2023,PF
+mdg,2024,PF
+mdg,2025,PF
 mdv,1972,F
 mdv,1973,PF
 mdv,1974,PF
@@ -5157,6 +5487,9 @@ mdv,2019,PF
 mdv,2020,PF
 mdv,2021,PF
 mdv,2022,PF
+mdv,2023,PF
+mdv,2024,PF
+mdv,2025,PF
 mex,1972,PF
 mex,1973,PF
 mex,1974,PF
@@ -5207,6 +5540,9 @@ mex,2019,PF
 mex,2020,PF
 mex,2021,PF
 mex,2022,PF
+mex,2023,PF
+mex,2024,PF
+mex,2025,PF
 mhl,1991,F
 mhl,1992,F
 mhl,1993,F
@@ -5239,6 +5575,9 @@ mhl,2019,F
 mhl,2020,F
 mhl,2021,F
 mhl,2022,F
+mhl,2023,F
+mhl,2024,F
+mhl,2025,F
 mkd,1992,PF
 mkd,1993,PF
 mkd,1994,PF
@@ -5270,6 +5609,9 @@ mkd,2019,PF
 mkd,2020,PF
 mkd,2021,PF
 mkd,2022,PF
+mkd,2023,PF
+mkd,2024,PF
+mkd,2025,PF
 mli,1972,NF
 mli,1973,NF
 mli,1974,NF
@@ -5320,6 +5662,9 @@ mli,2019,PF
 mli,2020,NF
 mli,2021,NF
 mli,2022,NF
+mli,2023,NF
+mli,2024,NF
+mli,2025,NF
 mlt,1972,F
 mlt,1973,F
 mlt,1974,F
@@ -5370,6 +5715,9 @@ mlt,2019,F
 mlt,2020,F
 mlt,2021,F
 mlt,2022,F
+mlt,2023,F
+mlt,2024,F
+mlt,2025,F
 mmr,1972,NF
 mmr,1973,NF
 mmr,1974,NF
@@ -5420,6 +5768,9 @@ mmr,2019,NF
 mmr,2020,NF
 mmr,2021,NF
 mmr,2022,NF
+mmr,2023,NF
+mmr,2024,NF
+mmr,2025,NF
 mne,2006,PF
 mne,2007,PF
 mne,2008,PF
@@ -5437,6 +5788,9 @@ mne,2019,PF
 mne,2020,PF
 mne,2021,PF
 mne,2022,PF
+mne,2023,PF
+mne,2024,PF
+mne,2025,PF
 mng,1972,NF
 mng,1973,NF
 mng,1974,NF
@@ -5487,6 +5841,9 @@ mng,2019,F
 mng,2020,F
 mng,2021,F
 mng,2022,F
+mng,2023,F
+mng,2024,F
+mng,2025,F
 moz,1975,NF
 moz,1976,NF
 moz,1977,NF
@@ -5534,6 +5891,9 @@ moz,2019,PF
 moz,2020,PF
 moz,2021,PF
 moz,2022,PF
+moz,2023,PF
+moz,2024,PF
+moz,2025,PF
 mrt,1972,NF
 mrt,1973,NF
 mrt,1974,NF
@@ -5584,6 +5944,9 @@ mrt,2019,PF
 mrt,2020,PF
 mrt,2021,PF
 mrt,2022,PF
+mrt,2023,PF
+mrt,2024,PF
+mrt,2025,PF
 mus,1972,F
 mus,1973,F
 mus,1974,F
@@ -5634,6 +5997,9 @@ mus,2019,F
 mus,2020,F
 mus,2021,F
 mus,2022,F
+mus,2023,F
+mus,2024,F
+mus,2025,F
 mwi,1972,NF
 mwi,1973,NF
 mwi,1974,NF
@@ -5684,6 +6050,9 @@ mwi,2019,PF
 mwi,2020,PF
 mwi,2021,PF
 mwi,2022,PF
+mwi,2023,PF
+mwi,2024,PF
+mwi,2025,F
 mys,1972,F
 mys,1973,F
 mys,1974,PF
@@ -5734,6 +6103,9 @@ mys,2019,PF
 mys,2020,PF
 mys,2021,PF
 mys,2022,PF
+mys,2023,PF
+mys,2024,PF
+mys,2025,PF
 nam,1972,NF
 nam,1973,NF
 nam,1974,NF
@@ -5771,6 +6143,9 @@ nam,2019,F
 nam,2020,F
 nam,2021,F
 nam,2022,F
+nam,2023,F
+nam,2024,F
+nam,2025,F
 ner,1972,NF
 ner,1973,NF
 ner,1974,NF
@@ -5821,6 +6196,9 @@ ner,2019,PF
 ner,2020,PF
 ner,2021,PF
 ner,2022,PF
+ner,2023,PF
+ner,2024,NF
+ner,2025,NF
 nga,1972,PF
 nga,1973,PF
 nga,1974,PF
@@ -5871,6 +6249,9 @@ nga,2019,PF
 nga,2020,PF
 nga,2021,PF
 nga,2022,PF
+nga,2023,PF
+nga,2024,PF
+nga,2025,PF
 nic,1972,PF
 nic,1973,PF
 nic,1974,PF
@@ -5921,6 +6302,9 @@ nic,2019,NF
 nic,2020,NF
 nic,2021,NF
 nic,2022,NF
+nic,2023,NF
+nic,2024,NF
+nic,2025,NF
 nld,1972,F
 nld,1973,F
 nld,1974,F
@@ -5971,6 +6355,9 @@ nld,2019,F
 nld,2020,F
 nld,2021,F
 nld,2022,F
+nld,2023,F
+nld,2024,F
+nld,2025,F
 nor,1972,F
 nor,1973,F
 nor,1974,F
@@ -6021,6 +6408,9 @@ nor,2019,F
 nor,2020,F
 nor,2021,F
 nor,2022,F
+nor,2023,F
+nor,2024,F
+nor,2025,F
 npl,1972,NF
 npl,1973,NF
 npl,1974,NF
@@ -6071,6 +6461,9 @@ npl,2019,PF
 npl,2020,PF
 npl,2021,PF
 npl,2022,PF
+npl,2023,PF
+npl,2024,PF
+npl,2025,PF
 nru,1972,F
 nru,1973,F
 nru,1974,F
@@ -6121,6 +6514,9 @@ nru,2019,F
 nru,2020,F
 nru,2021,F
 nru,2022,F
+nru,2023,F
+nru,2024,F
+nru,2025,F
 nzl,1972,F
 nzl,1973,F
 nzl,1974,F
@@ -6171,6 +6567,9 @@ nzl,2019,F
 nzl,2020,F
 nzl,2021,F
 nzl,2022,F
+nzl,2023,F
+nzl,2024,F
+nzl,2025,F
 omn,1972,NF
 omn,1973,NF
 omn,1974,NF
@@ -6221,6 +6620,9 @@ omn,2019,NF
 omn,2020,NF
 omn,2021,NF
 omn,2022,NF
+omn,2023,NF
+omn,2024,NF
+omn,2025,NF
 pak,1972,PF
 pak,1973,PF
 pak,1974,PF
@@ -6271,6 +6673,9 @@ pak,2019,PF
 pak,2020,PF
 pak,2021,PF
 pak,2022,PF
+pak,2023,PF
+pak,2024,PF
+pak,2025,PF
 pan,1972,NF
 pan,1973,NF
 pan,1974,NF
@@ -6321,6 +6726,9 @@ pan,2019,F
 pan,2020,F
 pan,2021,F
 pan,2022,F
+pan,2023,F
+pan,2024,F
+pan,2025,F
 per,1972,NF
 per,1973,NF
 per,1974,NF
@@ -6371,6 +6779,9 @@ per,2019,F
 per,2020,PF
 per,2021,F
 per,2022,PF
+per,2023,PF
+per,2024,PF
+per,2025,PF
 phl,1972,PF
 phl,1973,PF
 phl,1974,PF
@@ -6421,6 +6832,9 @@ phl,2019,PF
 phl,2020,PF
 phl,2021,PF
 phl,2022,PF
+phl,2023,PF
+phl,2024,PF
+phl,2025,PF
 plw,1994,F
 plw,1995,F
 plw,1996,F
@@ -6450,6 +6864,9 @@ plw,2019,F
 plw,2020,F
 plw,2021,F
 plw,2022,F
+plw,2023,F
+plw,2024,F
+plw,2025,F
 png,1975,PF
 png,1976,F
 png,1977,F
@@ -6497,6 +6914,9 @@ png,2019,PF
 png,2020,PF
 png,2021,PF
 png,2022,PF
+png,2023,PF
+png,2024,PF
+png,2025,PF
 pol,1972,NF
 pol,1973,NF
 pol,1974,NF
@@ -6547,6 +6967,9 @@ pol,2019,F
 pol,2020,F
 pol,2021,F
 pol,2022,F
+pol,2023,F
+pol,2024,F
+pol,2025,F
 prk,1972,NF
 prk,1973,NF
 prk,1974,NF
@@ -6597,6 +7020,9 @@ prk,2019,NF
 prk,2020,NF
 prk,2021,NF
 prk,2022,NF
+prk,2023,NF
+prk,2024,NF
+prk,2025,NF
 prt,1972,NF
 prt,1973,NF
 prt,1974,PF
@@ -6647,6 +7073,9 @@ prt,2019,F
 prt,2020,F
 prt,2021,F
 prt,2022,F
+prt,2023,F
+prt,2024,F
+prt,2025,F
 pry,1972,PF
 pry,1973,PF
 pry,1974,PF
@@ -6697,6 +7126,9 @@ pry,2019,PF
 pry,2020,PF
 pry,2021,PF
 pry,2022,PF
+pry,2023,PF
+pry,2024,PF
+pry,2025,PF
 qat,1972,NF
 qat,1973,NF
 qat,1974,NF
@@ -6747,6 +7179,9 @@ qat,2019,NF
 qat,2020,NF
 qat,2021,NF
 qat,2022,NF
+qat,2023,NF
+qat,2024,NF
+qat,2025,NF
 rou,1972,NF
 rou,1973,NF
 rou,1974,NF
@@ -6797,6 +7232,9 @@ rou,2019,F
 rou,2020,F
 rou,2021,F
 rou,2022,F
+rou,2023,F
+rou,2024,F
+rou,2025,F
 rus,1991,PF
 rus,1992,PF
 rus,1993,PF
@@ -6829,6 +7267,9 @@ rus,2019,NF
 rus,2020,NF
 rus,2021,NF
 rus,2022,NF
+rus,2023,NF
+rus,2024,NF
+rus,2025,NF
 rwa,1972,NF
 rwa,1973,NF
 rwa,1974,NF
@@ -6879,6 +7320,9 @@ rwa,2019,NF
 rwa,2020,NF
 rwa,2021,NF
 rwa,2022,NF
+rwa,2023,NF
+rwa,2024,NF
+rwa,2025,NF
 sau,1972,NF
 sau,1973,NF
 sau,1974,NF
@@ -6929,6 +7373,9 @@ sau,2019,NF
 sau,2020,NF
 sau,2021,NF
 sau,2022,NF
+sau,2023,NF
+sau,2024,NF
+sau,2025,NF
 sdn,1972,NF
 sdn,1973,NF
 sdn,1974,NF
@@ -6979,6 +7426,9 @@ sdn,2019,NF
 sdn,2020,NF
 sdn,2021,NF
 sdn,2022,NF
+sdn,2023,NF
+sdn,2024,NF
+sdn,2025,NF
 sen,1972,NF
 sen,1973,NF
 sen,1974,NF
@@ -7029,6 +7479,9 @@ sen,2019,PF
 sen,2020,PF
 sen,2021,PF
 sen,2022,PF
+sen,2023,PF
+sen,2024,F
+sen,2025,F
 sgp,1972,PF
 sgp,1973,PF
 sgp,1974,PF
@@ -7079,6 +7532,9 @@ sgp,2019,PF
 sgp,2020,PF
 sgp,2021,PF
 sgp,2022,PF
+sgp,2023,PF
+sgp,2024,PF
+sgp,2025,PF
 slb,1978,F
 slb,1979,F
 slb,1980,F
@@ -7123,6 +7579,9 @@ slb,2019,F
 slb,2020,F
 slb,2021,F
 slb,2022,F
+slb,2023,F
+slb,2024,F
+slb,2025,F
 sle,1972,PF
 sle,1973,PF
 sle,1974,PF
@@ -7173,6 +7632,9 @@ sle,2019,PF
 sle,2020,PF
 sle,2021,PF
 sle,2022,PF
+sle,2023,PF
+sle,2024,PF
+sle,2025,PF
 slv,1972,F
 slv,1973,F
 slv,1974,F
@@ -7223,6 +7685,9 @@ slv,2019,PF
 slv,2020,PF
 slv,2021,PF
 slv,2022,PF
+slv,2023,PF
+slv,2024,PF
+slv,2025,PF
 smr,1972,F
 smr,1973,F
 smr,1974,F
@@ -7259,6 +7724,9 @@ smr,2019,F
 smr,2020,F
 smr,2021,F
 smr,2022,F
+smr,2023,F
+smr,2024,F
+smr,2025,F
 som,1972,NF
 som,1973,NF
 som,1974,NF
@@ -7309,6 +7777,9 @@ som,2019,NF
 som,2020,NF
 som,2021,NF
 som,2022,NF
+som,2023,NF
+som,2024,NF
+som,2025,NF
 srb,2006,F
 srb,2007,F
 srb,2008,F
@@ -7326,6 +7797,9 @@ srb,2019,PF
 srb,2020,PF
 srb,2021,PF
 srb,2022,PF
+srb,2023,PF
+srb,2024,PF
+srb,2025,PF
 ssd,2011,NF
 ssd,2012,NF
 ssd,2013,NF
@@ -7338,6 +7812,9 @@ ssd,2019,NF
 ssd,2020,NF
 ssd,2021,NF
 ssd,2022,NF
+ssd,2023,NF
+ssd,2024,NF
+ssd,2025,NF
 stp,1975,PF
 stp,1976,PF
 stp,1977,NF
@@ -7385,6 +7862,9 @@ stp,2019,F
 stp,2020,F
 stp,2021,F
 stp,2022,F
+stp,2023,F
+stp,2024,F
+stp,2025,F
 sur,1975,F
 sur,1976,F
 sur,1977,F
@@ -7432,6 +7912,9 @@ sur,2019,F
 sur,2020,F
 sur,2021,F
 sur,2022,F
+sur,2023,F
+sur,2024,F
+sur,2025,F
 svk,1993,PF
 svk,1994,F
 svk,1995,F
@@ -7462,6 +7945,9 @@ svk,2019,F
 svk,2020,F
 svk,2021,F
 svk,2022,F
+svk,2023,F
+svk,2024,F
+svk,2025,F
 svn,1991,F
 svn,1992,F
 svn,1993,F
@@ -7494,6 +7980,9 @@ svn,2019,F
 svn,2020,F
 svn,2021,F
 svn,2022,F
+svn,2023,F
+svn,2024,F
+svn,2025,F
 swe,1972,F
 swe,1973,F
 swe,1974,F
@@ -7544,6 +8033,9 @@ swe,2019,F
 swe,2020,F
 swe,2021,F
 swe,2022,F
+swe,2023,F
+swe,2024,F
+swe,2025,F
 swz,1972,PF
 swz,1973,PF
 swz,1974,PF
@@ -7594,6 +8086,9 @@ swz,2019,NF
 swz,2020,NF
 swz,2021,NF
 swz,2022,NF
+swz,2023,NF
+swz,2024,NF
+swz,2025,NF
 syc,1976,F
 syc,1977,PF
 syc,1978,PF
@@ -7640,6 +8135,9 @@ syc,2019,PF
 syc,2020,F
 syc,2021,F
 syc,2022,F
+syc,2023,F
+syc,2024,F
+syc,2025,F
 syr,1972,NF
 syr,1973,NF
 syr,1974,NF
@@ -7690,6 +8188,9 @@ syr,2019,NF
 syr,2020,NF
 syr,2021,NF
 syr,2022,NF
+syr,2023,NF
+syr,2024,NF
+syr,2025,NF
 tcd,1972,NF
 tcd,1973,NF
 tcd,1974,NF
@@ -7740,6 +8241,9 @@ tcd,2019,NF
 tcd,2020,NF
 tcd,2021,NF
 tcd,2022,NF
+tcd,2023,NF
+tcd,2024,NF
+tcd,2025,NF
 tgo,1972,NF
 tgo,1973,NF
 tgo,1974,NF
@@ -7790,6 +8294,9 @@ tgo,2019,PF
 tgo,2020,PF
 tgo,2021,PF
 tgo,2022,PF
+tgo,2023,PF
+tgo,2024,PF
+tgo,2025,PF
 tha,1972,NF
 tha,1973,PF
 tha,1974,PF
@@ -7840,6 +8347,9 @@ tha,2019,PF
 tha,2020,NF
 tha,2021,NF
 tha,2022,NF
+tha,2023,PF
+tha,2024,NF
+tha,2025,NF
 tjk,1991,PF
 tjk,1992,NF
 tjk,1993,NF
@@ -7872,6 +8382,9 @@ tjk,2019,NF
 tjk,2020,NF
 tjk,2021,NF
 tjk,2022,NF
+tjk,2023,NF
+tjk,2024,NF
+tjk,2025,NF
 tkm,1991,PF
 tkm,1992,NF
 tkm,1993,NF
@@ -7904,6 +8417,9 @@ tkm,2019,NF
 tkm,2020,NF
 tkm,2021,NF
 tkm,2022,NF
+tkm,2023,NF
+tkm,2024,NF
+tkm,2025,NF
 tls,1999,PF
 tls,2000,PF
 tls,2001,PF
@@ -7928,6 +8444,9 @@ tls,2019,F
 tls,2020,F
 tls,2021,F
 tls,2022,F
+tls,2023,F
+tls,2024,F
+tls,2025,F
 ton,1972,PF
 ton,1973,PF
 ton,1974,PF
@@ -7978,6 +8497,9 @@ ton,2019,F
 ton,2020,F
 ton,2021,F
 ton,2022,F
+ton,2023,F
+ton,2024,F
+ton,2025,F
 tto,1972,F
 tto,1973,F
 tto,1974,F
@@ -8028,6 +8550,9 @@ tto,2019,F
 tto,2020,F
 tto,2021,F
 tto,2022,F
+tto,2023,F
+tto,2024,F
+tto,2025,F
 tun,1972,NF
 tun,1973,NF
 tun,1974,NF
@@ -8078,6 +8603,9 @@ tun,2019,F
 tun,2020,F
 tun,2021,PF
 tun,2022,PF
+tun,2023,PF
+tun,2024,PF
+tun,2025,PF
 tur,1972,PF
 tur,1973,PF
 tur,1974,F
@@ -8128,6 +8656,9 @@ tur,2019,NF
 tur,2020,NF
 tur,2021,NF
 tur,2022,NF
+tur,2023,NF
+tur,2024,NF
+tur,2025,NF
 tuv,1978,F
 tuv,1979,F
 tuv,1980,F
@@ -8172,6 +8703,9 @@ tuv,2019,F
 tuv,2020,F
 tuv,2021,F
 tuv,2022,F
+tuv,2023,F
+tuv,2024,F
+tuv,2025,F
 twn,1972,NF
 twn,1973,NF
 twn,1974,NF
@@ -8222,6 +8756,9 @@ twn,2019,F
 twn,2020,F
 twn,2021,F
 twn,2022,F
+twn,2023,F
+twn,2024,F
+twn,2025,F
 tza,1972,NF
 tza,1973,NF
 tza,1974,NF
@@ -8272,6 +8809,9 @@ tza,2019,PF
 tza,2020,PF
 tza,2021,PF
 tza,2022,PF
+tza,2023,PF
+tza,2024,NF
+tza,2025,NF
 uga,1972,NF
 uga,1973,NF
 uga,1974,NF
@@ -8322,6 +8862,9 @@ uga,2019,NF
 uga,2020,NF
 uga,2021,NF
 uga,2022,NF
+uga,2023,NF
+uga,2024,NF
+uga,2025,NF
 ukr,1991,PF
 ukr,1992,PF
 ukr,1993,PF
@@ -8354,6 +8897,9 @@ ukr,2019,PF
 ukr,2020,PF
 ukr,2021,PF
 ukr,2022,PF
+ukr,2023,PF
+ukr,2024,PF
+ukr,2025,PF
 ury,1972,PF
 ury,1973,PF
 ury,1974,PF
@@ -8404,6 +8950,9 @@ ury,2019,F
 ury,2020,F
 ury,2021,F
 ury,2022,F
+ury,2023,F
+ury,2024,F
+ury,2025,F
 usa,1972,F
 usa,1973,F
 usa,1974,F
@@ -8454,6 +9003,9 @@ usa,2019,F
 usa,2020,F
 usa,2021,F
 usa,2022,F
+usa,2023,F
+usa,2024,F
+usa,2025,F
 uzb,1991,PF
 uzb,1992,NF
 uzb,1993,NF
@@ -8486,6 +9038,9 @@ uzb,2019,NF
 uzb,2020,NF
 uzb,2021,NF
 uzb,2022,NF
+uzb,2023,NF
+uzb,2024,NF
+uzb,2025,NF
 vct,1979,F
 vct,1980,F
 vct,1981,F
@@ -8529,6 +9084,9 @@ vct,2019,F
 vct,2020,F
 vct,2021,F
 vct,2022,F
+vct,2023,F
+vct,2024,F
+vct,2025,F
 ven,1972,F
 ven,1973,F
 ven,1974,F
@@ -8579,6 +9137,9 @@ ven,2019,NF
 ven,2020,NF
 ven,2021,NF
 ven,2022,NF
+ven,2023,NF
+ven,2024,NF
+ven,2025,NF
 vnm,1972,NF
 vnm,1973,NF
 vnm,1974,NF
@@ -8629,6 +9190,9 @@ vnm,2019,NF
 vnm,2020,NF
 vnm,2021,NF
 vnm,2022,NF
+vnm,2023,NF
+vnm,2024,NF
+vnm,2025,NF
 vut,1980,F
 vut,1981,F
 vut,1983,PF
@@ -8671,6 +9235,9 @@ vut,2019,F
 vut,2020,F
 vut,2021,F
 vut,2022,F
+vut,2023,F
+vut,2024,F
+vut,2025,F
 wsm,1972,PF
 wsm,1973,PF
 wsm,1974,PF
@@ -8721,6 +9288,9 @@ wsm,2019,F
 wsm,2020,F
 wsm,2021,F
 wsm,2022,F
+wsm,2023,F
+wsm,2024,F
+wsm,2025,F
 yem,1972,PF
 yem,1973,NF
 yem,1974,NF
@@ -8771,6 +9341,9 @@ yem,2019,NF
 yem,2020,NF
 yem,2021,NF
 yem,2022,NF
+yem,2023,NF
+yem,2024,NF
+yem,2025,NF
 zaf,1972,PF
 zaf,1973,PF
 zaf,1974,PF
@@ -8821,6 +9394,9 @@ zaf,2019,F
 zaf,2020,F
 zaf,2021,F
 zaf,2022,F
+zaf,2023,F
+zaf,2024,F
+zaf,2025,F
 zmb,1972,PF
 zmb,1973,PF
 zmb,1974,PF
@@ -8871,6 +9447,9 @@ zmb,2019,PF
 zmb,2020,PF
 zmb,2021,PF
 zmb,2022,PF
+zmb,2023,PF
+zmb,2024,PF
+zmb,2025,PF
 zwe,1972,NF
 zwe,1973,NF
 zwe,1974,NF
@@ -8921,3 +9500,6 @@ zwe,2019,PF
 zwe,2020,NF
 zwe,2021,NF
 zwe,2022,NF
+zwe,2023,NF
+zwe,2024,NF
+zwe,2025,NF
