@@ -1,262 +1,546 @@
 ,geo,name,time,See climate change as a serious threat (% of population),See climate change as a somewhat serious threat (% of population),See climate change as a threat (% of population)
-0,afg,Afghanistan,2019,36.8,40.1,76.9
-1,afg,Afghanistan,2021,36.6,44.7,81.3
-2,alb,Albania,2019,54.4,28.6,83
-3,alb,Albania,2021,63.9,22.3,86.2
-4,dza,Algeria,2019,27.9,47.4,75.3
-5,dza,Algeria,2021,35.1,40.7,75.8
-6,arg,Argentina,2019,74.1,15.3,89.3
-7,arg,Argentina,2021,70.7,18.7,89.4
-8,arm,Armenia,2019,37.1,38.9,76
-9,arm,Armenia,2021,39.1,30.5,69.7
-10,aus,Australia,2019,53.3,27.3,80.7
-11,aus,Australia,2021,53.5,27.7,81.2
-12,aut,Austria,2019,63.2,26.2,89.4
-13,aut,Austria,2021,63.5,25.7,89.2
-14,aze,Azerbaijan,2019,32.7,37.2,69.9
-15,bhr,Bahrain,2019,29.7,26.8,56.5
-16,bgd,Bangladesh,2019,26.4,25.7,52.1
-17,bgd,Bangladesh,2021,43.4,17.9,61.3
-18,blr,Belarus,2019,43.3,29.8,73
-19,bel,Belgium,2019,56.6,35,91.6
-20,bel,Belgium,2021,42.9,39.5,82.3
-21,ben,Benin,2019,44,25.9,69.9
-22,ben,Benin,2021,52.6,21.4,74
-23,bol,Bolivia,2019,69.7,19.5,89.2
-24,bol,Bolivia,2021,73.7,15.8,89.4
-25,bih,Bosnia and Herzegovina,2019,53.7,36.6,90.3
-26,bih,Bosnia and Herzegovina,2021,57.7,24,81.7
-27,bwa,Botswana,2019,52.5,10.4,62.9
-28,bra,Brazil,2019,71.4,8.3,79.7
-29,bra,Brazil,2021,77.3,12.5,89.8
-30,bgr,Bulgaria,2019,45.2,38.6,83.8
-31,bgr,Bulgaria,2021,46.7,32.4,79.2
-32,bfa,Burkina Faso,2019,56.7,21.4,78.1
-33,bfa,Burkina Faso,2021,50.4,28.8,79.2
-34,khm,Cambodia,2019,24.2,23.4,47.6
-35,khm,Cambodia,2021,28.5,33.3,61.8
-36,cmr,Cameroon,2019,43.4,29.7,73.1
-37,cmr,Cameroon,2021,44.2,28.3,72.5
-38,can,Canada,2019,57.3,29.3,86.6
-39,can,Canada,2021,62.2,23.8,85.9
-40,tcd,Chad,2019,46.7,23.3,70
-41,chl,Chile,2019,86.9,8.1,95
-42,chl,Chile,2021,86.3,6.9,93.2
-43,chn,China,2019,22.4,35.7,58.1
-44,chn,China,2021,22.6,40.8,63.4
-45,col,Colombia,2019,74.9,14,88.9
-46,col,Colombia,2021,69.4,13,82.4
-47,cog,"Congo, Rep.",2019,46.4,20.9,67.3
-48,cog,"Congo, Rep.",2021,41.6,16.9,58.5
-49,cri,Costa Rica,2019,80.9,11.1,92
-50,cri,Costa Rica,2021,74,11.8,85.8
-51,civ,Cote d'Ivoire,2019,46.8,15.6,62.4
-52,civ,Cote d'Ivoire,2021,52.5,25,77.5
-53,hrv,Croatia,2019,52.2,41.4,93.6
-54,hrv,Croatia,2021,70,21.9,91.9
-55,cyp,Cyprus,2019,78.4,12.6,91
-56,cyp,Cyprus,2021,75.7,13.3,89
-57,cze,Czech Republic,2021,48.5,39.2,87.7
-58,dnk,Denmark,2019,40.4,48,88.4
-59,dnk,Denmark,2021,35.2,49.4,84.6
-60,dom,Dominican Republic,2019,57,16.8,73.7
-61,dom,Dominican Republic,2021,48.6,13,61.5
-62,ecu,Ecuador,2019,73.8,15.6,89.4
-63,ecu,Ecuador,2021,64.9,18.1,83
-64,egy,Egypt,2019,17.9,39.2,57
-65,egy,Egypt,2021,15.3,36.5,51.8
-66,slv,El Salvador,2019,63.5,19,82.5
-67,slv,El Salvador,2021,58.1,13.1,71.2
-68,est,Estonia,2019,34.5,43.5,78.1
-69,est,Estonia,2021,30,49.9,79.9
-70,eth,Ethiopia,2019,18.4,32.8,51.2
-71,fin,Finland,2019,25,55.1,80.1
-72,fin,Finland,2021,34.8,54,88.8
-73,fra,France,2019,59.7,35,94.7
-74,fra,France,2021,59.8,33.4,93.2
-75,gab,Gabon,2019,52.4,20.9,73.4
-76,gab,Gabon,2021,41.9,36,77.9
-77,gmb,Gambia,2019,50,12.1,62.1
-78,geo,Georgia,2019,58.3,34.5,92.9
-79,geo,Georgia,2021,64.4,24.4,88.8
-80,deu,Germany,2019,52.8,35.8,88.6
-81,deu,Germany,2021,61.8,32,93.8
-82,gha,Ghana,2019,43.1,28.3,71.4
-83,gha,Ghana,2021,43.5,27.8,71.3
-84,grc,Greece,2019,81.3,16.3,97.6
-85,grc,Greece,2021,81.1,13.2,94.3
-86,gtm,Guatemala,2019,61.6,13.9,75.5
-87,gin,Guinea,2019,51.4,24.1,75.5
-88,gin,Guinea,2021,51.3,24.8,76.1
-89,hnd,Honduras,2019,65.3,14.9,80.2
-90,hnd,Honduras,2021,55.9,13,69
-91,hkg,"Hong Kong, China",2019,32.6,55.4,88
-92,hkg,"Hong Kong, China",2021,23.9,58.5,82.4
-93,hun,Hungary,2019,67.1,28.1,95.3
-94,hun,Hungary,2021,64.1,27.5,91.6
-95,isl,Iceland,2021,38.2,44.2,82.4
-96,ind,India,2019,34.1,26.5,60.6
-97,ind,India,2021,40.1,23.8,63.9
-98,idn,Indonesia,2019,34,22.2,56.2
-99,idn,Indonesia,2021,33.1,24.8,57.9
-100,irn,Iran,2019,40.2,27.6,67.8
-101,irn,Iran,2021,44.3,26.9,71.2
-102,irq,Iraq,2019,28,34.4,62.4
-103,irq,Iraq,2021,38.7,24.9,63.6
-104,irl,Ireland,2019,63.8,22.4,86.2
-105,irl,Ireland,2021,64.7,26.7,91.4
-106,isr,Israel,2019,38.3,42.5,80.7
-107,isr,Israel,2021,33,40.3,73.2
-108,ita,Italy,2019,70.4,23.3,93.7
-109,ita,Italy,2021,68.5,26.2,94.7
-110,jam,Jamaica,2019,54.3,12.2,66.5
-111,jam,Jamaica,2021,46.7,8.3,55
-112,jpn,Japan,2019,60.2,34.3,94.5
-113,jpn,Japan,2021,58.2,35,93.3
-114,jor,Jordan,2019,25.4,39.8,65.1
-115,jor,Jordan,2021,20.1,32.2,52.4
-116,kaz,Kazakhstan,2019,38.1,25.6,63.7
-117,kaz,Kazakhstan,2021,30.3,27.5,57.8
-118,ken,Kenya,2019,59.5,15.8,75.3
-119,ken,Kenya,2021,55.9,18.9,74.9
-120,kwt,Kuwait,2019,34.4,24.9,59.2
-121,kgz,Kyrgyz Republic,2019,46.3,25.8,72.1
-122,kgz,Kyrgyz Republic,2021,44.3,31.8,76
-123,lao,Lao,2019,25.8,11.9,37.7
-124,lao,Lao,2021,24.4,15.2,39.6
-125,lva,Latvia,2019,43.1,41,84.2
-126,lva,Latvia,2021,34.2,38.4,72.6
-127,lbn,Lebanon,2019,34.2,51.5,85.8
-128,lbn,Lebanon,2021,25.4,45,70.4
-129,lso,Lesotho,2019,78.2,4,82.2
-130,lbr,Liberia,2019,54.4,10.4,64.8
-131,lby,Libya,2019,26.2,26.7,52.9
-132,ltu,Lithuania,2019,28,37.2,65.2
-133,ltu,Lithuania,2021,30.6,49.9,80.4
-134,lux,Luxembourg,2019,53,37.5,90.5
-135,mkd,"Macedonia, FYR",2019,60.2,31.1,91.3
-136,mkd,"Macedonia, FYR",2021,63.6,19.7,83.2
-137,mdg,Madagascar,2019,43.3,35,78.3
-138,mwi,Malawi,2019,75.8,8.7,84.5
-139,mys,Malaysia,2019,40.8,30.8,71.7
-140,mys,Malaysia,2021,51.2,28.1,79.4
-141,mli,Mali,2019,53.5,20,73.5
-142,mli,Mali,2021,54.1,23.2,77.3
-143,mlt,Malta,2019,62.4,23.3,85.7
-144,mlt,Malta,2021,61.9,21.5,83.4
-145,mrt,Mauritania,2019,40.7,30,70.7
-146,mus,Mauritius,2019,54.8,30.7,85.5
-147,mus,Mauritius,2021,48,37.3,85.3
-148,mex,Mexico,2019,69.3,17.2,86.5
-149,mex,Mexico,2021,69.3,17.9,87.2
-150,mda,Moldova,2019,47.1,31.8,78.9
-151,mda,Moldova,2021,44.8,30.7,75.5
-152,mng,Mongolia,2019,35.4,39.7,75.1
-153,mng,Mongolia,2021,30,41.8,71.8
-154,mne,Montenegro,2019,43.4,42.9,86.3
-155,mar,Morocco,2019,45.4,10.8,56.3
-156,mar,Morocco,2021,40.6,13.7,54.3
-157,moz,Mozambique,2019,43.4,15.1,58.5
-158,moz,Mozambique,2021,42.4,12.2,54.6
-159,mmr,Myanmar,2019,20.4,37.1,57.5
-160,mmr,Myanmar,2021,21.6,39.6,61.2
-161,nam,Namibia,2019,66.9,12.8,79.6
-162,nam,Namibia,2021,47.2,15.5,62.7
-163,npl,Nepal,2019,34,13.2,47.1
-164,npl,Nepal,2021,42.4,17.9,60.3
-165,nld,Netherlands,2019,35.8,44.8,80.5
-166,nld,Netherlands,2021,47.2,39.7,86.9
-167,nzl,New Zealand,2019,46,35.6,81.6
-168,nzl,New Zealand,2021,44.4,34.7,79.1
-169,nic,Nicaragua,2019,56.9,21.8,78.7
-170,nic,Nicaragua,2021,55.8,11.5,67.3
-171,ner,Niger,2019,36.8,18.2,55
-172,nga,Nigeria,2019,45.9,23.3,69.2
-173,nga,Nigeria,2021,37,22.8,59.8
-174,nor,Norway,2019,40,42.9,82.9
-175,nor,Norway,2021,49.1,39.4,88.5
-176,pak,Pakistan,2019,34.3,41.9,76.2
-177,pak,Pakistan,2021,30.5,35.3,65.8
-178,pse,Palestine,2019,28.9,44.8,73.7
-179,pan,Panama,2019,68.1,18.5,86.6
-180,pan,Panama,2021,61.6,15.8,77.4
-181,pry,Paraguay,2019,70.8,16.2,87
-182,pry,Paraguay,2021,50.2,20.4,70.6
-183,per,Peru,2019,73.8,18.1,91.9
-184,per,Peru,2021,62.6,20.8,83.4
-185,phl,Philippines,2019,57.8,18.2,76
-186,phl,Philippines,2021,69.5,17.8,87.3
-187,pol,Poland,2019,52.4,34.1,86.5
-188,pol,Poland,2021,69.2,15.8,84.9
-189,prt,Portugal,2019,85.4,10.3,95.7
-190,prt,Portugal,2021,78.5,15.1,93.6
-191,rou,Romania,2019,75.5,11.9,87.4
-192,rou,Romania,2021,78.2,9.2,87.4
-193,rus,Russia,2019,40.4,22.7,63.1
-194,rus,Russia,2021,36.5,30.6,67.2
-195,rwa,Rwanda,2019,52.6,16.2,68.8
-196,sau,Saudi Arabia,2019,20.7,28.6,49.3
-197,sau,Saudi Arabia,2021,8.5,21.4,29.9
-198,sen,Senegal,2019,45.4,32.3,77.7
-199,sen,Senegal,2021,47.7,27.1,74.8
-200,srb,Serbia,2019,53.5,35.6,89.1
-201,srb,Serbia,2021,63.5,22.1,85.5
-202,sle,Sierra Leone,2019,48.4,18.2,66.5
-203,sle,Sierra Leone,2021,63.8,9.9,73.7
-204,sgp,Singapore,2019,70.2,19.9,90.1
-205,sgp,Singapore,2021,51.6,27.3,78.9
-206,svk,Slovak Republic,2019,44.6,48.1,92.7
-207,svk,Slovak Republic,2021,65.4,26.7,92.2
-208,svn,Slovenia,2019,50.9,36.2,87.1
-209,svn,Slovenia,2021,58.5,31.6,90.1
-210,zaf,South Africa,2019,59.6,11.6,71.2
-211,zaf,South Africa,2021,47.7,17.3,65
-212,kor,South Korea,2019,54.4,39.6,94
-213,kor,South Korea,2021,63.1,29.6,92.7
-214,esp,Spain,2019,84.1,11,95.1
-215,esp,Spain,2021,80,14.7,94.7
-216,lka,Sri Lanka,2019,39.2,36.4,75.6
-217,lka,Sri Lanka,2021,47.7,34.3,82
-218,swz,Swaziland,2019,70,14,84
-219,swe,Sweden,2019,40.7,44,84.7
-220,swe,Sweden,2021,49.8,39.4,89.1
-221,che,Switzerland,2019,51.1,35.1,86.2
-222,che,Switzerland,2021,57.8,37,94.8
-223,twn,Taiwan,2019,62.3,33.5,95.8
-224,twn,Taiwan,2021,56.7,35.3,92
-225,tjk,Tajikistan,2019,52.8,23.7,76.5
-226,tjk,Tajikistan,2021,37.2,28.7,65.9
-227,tza,Tanzania,2019,41.2,18.9,60.1
-228,tza,Tanzania,2021,36.4,19.2,55.6
-229,tha,Thailand,2019,36.5,34.2,70.7
-230,tha,Thailand,2021,43.3,37.2,80.4
-231,tgo,Togo,2019,44.2,27.3,71.5
-232,tgo,Togo,2021,53.3,27.9,81.2
-233,tun,Tunisia,2019,33.9,26.6,60.5
-234,tun,Tunisia,2021,34.1,29.6,63.7
-235,tur,Turkey,2019,52.2,25,77.2
-236,tur,Turkey,2021,67.7,18.7,86.4
-237,tkm,Turkmenistan,2019,34.3,33.2,67.6
-238,uga,Uganda,2019,56.1,16.2,72.3
-239,uga,Uganda,2021,57.3,18.6,75.9
-240,ukr,Ukraine,2019,53.8,25.6,79.4
-241,ukr,Ukraine,2021,55.3,25,80.3
-242,are,United Arab Emirates,2019,26.3,25.3,51.6
-243,are,United Arab Emirates,2021,28,23.4,51.4
-244,gbr,United Kingdom,2019,68.6,20.2,88.8
-245,gbr,United Kingdom,2021,70.3,21.8,92.1
-246,usa,United States,2019,46.3,25.3,71.6
-247,usa,United States,2021,50.4,22.2,72.6
-248,ury,Uruguay,2019,74.5,15.6,90.2
-249,ury,Uruguay,2021,61.3,23.1,84.4
-250,uzb,Uzbekistan,2019,22.7,32.3,55
-251,uzb,Uzbekistan,2021,25.6,36,61.6
-252,ven,Venezuela,2019,62.7,21.7,84.4
-253,ven,Venezuela,2021,60.7,17.7,78.4
-254,vnm,Vietnam,2019,63.2,20.7,83.8
-255,vnm,Vietnam,2021,66.9,25.4,92.4
-256,yem,Yemen,2019,15.1,31.6,46.7
-257,zmb,Zambia,2019,66.7,9.8,76.5
-258,zmb,Zambia,2021,51.7,15.2,66.9
-259,zwe,Zimbabwe,2019,61.6,15.5,77.2
-260,zwe,Zimbabwe,2021,50.1,24.8,74.9
+0,afg,Afghanistan,2019,37.3,38.6,76
+1,afg,Afghanistan,2021,33.5,47.5,81
+2,afg,Afghanistan,2023,33.6,37,70.5
+3,alb,Albania,2019,52.5,29.6,82.2
+4,alb,Albania,2021,62.1,23.5,85.5
+5,alb,Albania,2023,54.4,21,75.5
+6,alb,Albania,2025,58.5,24.2,82.7
+7,are,United Arab Emirates,2019,26.4,23.2,49.5
+8,are,United Arab Emirates,2021,26.5,22.1,48.6
+9,are,United Arab Emirates,2023,25.1,24.3,49.4
+10,are,United Arab Emirates,2025,26.6,24.6,51.2
+11,arg,Argentina,2019,72.2,16,88.2
+12,arg,Argentina,2021,61.4,21.8,83.2
+13,arg,Argentina,2023,64,15.4,79.3
+14,arg,Argentina,2025,60.6,19.9,80.5
+15,arm,Armenia,2019,37.2,39.5,76.7
+16,arm,Armenia,2021,36.8,31.2,68
+17,arm,Armenia,2023,39.1,43.2,82.2
+18,arm,Armenia,2025,37.2,40.3,77.5
+19,aus,Australia,2019,52.2,28.6,80.7
+20,aus,Australia,2021,52.3,29.3,81.6
+21,aus,Australia,2023,47.6,23,70.6
+22,aus,Australia,2025,47.2,27.5,74.7
+23,aut,Austria,2019,62.7,26.2,88.9
+24,aut,Austria,2021,64,24.6,88.6
+25,aut,Austria,2023,68.5,24.8,93.3
+26,aut,Austria,2025,60.8,25.4,86.2
+27,aze,Azerbaijan,2019,31.4,36.7,68.1
+28,aze,Azerbaijan,2023,31.4,35,66.4
+29,aze,Azerbaijan,2025,43.9,27.7,71.7
+30,bel,Belgium,2019,57.7,34.8,92.5
+31,bel,Belgium,2021,42.1,38.8,80.9
+32,bel,Belgium,2023,44.2,38.3,82.5
+33,bel,Belgium,2025,35.7,41.5,77.2
+34,ben,Benin,2019,41.3,26.9,68.2
+35,ben,Benin,2021,49.7,21.5,71.2
+36,ben,Benin,2023,49,23.5,72.4
+37,ben,Benin,2025,56.9,19.8,76.7
+38,bfa,Burkina Faso,2019,53.9,20.3,74.2
+39,bfa,Burkina Faso,2021,45.5,30.4,75.9
+40,bfa,Burkina Faso,2023,47.2,35.8,82.9
+41,bfa,Burkina Faso,2025,49.7,29.5,79.1
+42,bgd,Bangladesh,2019,28.7,26.9,55.6
+43,bgd,Bangladesh,2021,45.6,19.5,65.1
+44,bgd,Bangladesh,2023,41.7,25.3,67
+45,bgd,Bangladesh,2025,44.5,33.9,78.3
+46,bgr,Bulgaria,2019,42.3,38.1,80.5
+47,bgr,Bulgaria,2021,43.8,32.4,76.2
+48,bgr,Bulgaria,2023,51.7,35.2,86.8
+49,bgr,Bulgaria,2025,51.6,34.8,86.4
+50,bhr,Bahrain,2019,32,26,58
+51,bhr,Bahrain,2023,29.5,21.5,51
+52,bhr,Bahrain,2025,30.1,19.2,49.3
+53,bih,Bosnia and Herzegovina,2019,54.2,36.9,91.2
+54,bih,Bosnia and Herzegovina,2021,56.9,22.8,79.7
+55,bih,Bosnia and Herzegovina,2023,51.7,33.7,85.4
+56,bih,Bosnia and Herzegovina,2025,43.6,33.6,77.1
+57,blr,Belarus,2019,42.6,30.5,73.1
+58,bol,Bolivia,2019,69.3,19.3,88.5
+59,bol,Bolivia,2021,70.7,17.5,88.2
+60,bol,Bolivia,2023,60.4,18.8,79.2
+61,bol,Bolivia,2025,60.5,18,78.5
+62,bra,Brazil,2019,72.2,9,81.2
+63,bra,Brazil,2021,73.6,13.6,87.2
+64,bra,Brazil,2023,79.6,10.1,89.7
+65,bra,Brazil,2025,70.2,14.3,84.5
+66,bwa,Botswana,2019,49.8,11.5,61.3
+67,bwa,Botswana,2023,47.3,18.4,65.7
+68,bwa,Botswana,2025,55.2,24.7,79.8
+69,can,Canada,2019,56.4,29.9,86.3
+70,can,Canada,2021,60.2,24.6,84.8
+71,can,Canada,2023,55.5,24.4,80
+72,can,Canada,2025,45.9,31,77
+73,che,Switzerland,2019,52.5,32.7,85.2
+74,che,Switzerland,2021,56.8,38.5,95.3
+75,che,Switzerland,2023,55.2,37.2,92.4
+76,che,Switzerland,2025,53,36.1,89.1
+77,chl,Chile,2019,87.3,7.7,95
+78,chl,Chile,2021,87.1,6.4,93.5
+79,chl,Chile,2023,76.2,13.4,89.6
+80,chl,Chile,2025,69.5,15,84.4
+81,chn,China,2019,23.3,35.5,58.8
+82,chn,China,2021,20.1,33.8,53.9
+83,chn,China,2023,18.5,59.2,77.7
+84,chn,China,2025,22.6,60.6,83.2
+85,civ,Cote d'Ivoire,2019,38.6,15,53.6
+86,civ,Cote d'Ivoire,2021,50.8,24.5,75.2
+87,civ,Cote d'Ivoire,2023,43.8,27.8,71.6
+88,civ,Cote d'Ivoire,2025,48.5,19.1,67.6
+89,cmr,Cameroon,2019,41.9,28.5,70.4
+90,cmr,Cameroon,2021,41.3,28.5,69.8
+91,cmr,Cameroon,2023,41.7,26.7,68.4
+92,cmr,Cameroon,2025,44.9,24.1,69
+93,cod,"Congo, Dem. Rep.",2023,40.3,15.1,55.4
+94,cod,"Congo, Dem. Rep.",2025,32.2,19.4,51.6
+95,cog,"Congo, Rep.",2019,45.2,19.3,64.4
+96,cog,"Congo, Rep.",2021,37,18,55.1
+97,cog,"Congo, Rep.",2023,39,19.9,58.9
+98,cog,"Congo, Rep.",2025,43.3,18.4,61.7
+99,col,Colombia,2019,76.1,13.4,89.5
+100,col,Colombia,2021,64,14.3,78.3
+101,col,Colombia,2023,67.6,15.6,83.2
+102,col,Colombia,2025,70.7,16.8,87.4
+103,com,Comoros,2023,37.7,22.4,60.1
+104,com,Comoros,2025,34,18.2,52.2
+105,cri,Costa Rica,2019,81.8,10.8,92.7
+106,cri,Costa Rica,2021,70.6,12.6,83.2
+107,cri,Costa Rica,2023,69.4,15.9,85.4
+108,cri,Costa Rica,2025,76.2,15.6,91.9
+109,cyp,Cyprus,2019,77.1,12,89.1
+110,cyp,Cyprus,2021,70.6,13.8,84.5
+111,cyp,Cyprus,2023,67.4,18.8,86.2
+112,cyp,Cyprus,2025,60.1,22,82
+113,cze,Czech Republic,2021,47,39.6,86.6
+114,cze,Czech Republic,2023,36.6,44.3,80.9
+115,cze,Czech Republic,2025,32.3,41.9,74.1
+116,deu,Germany,2019,55,33.9,88.9
+117,deu,Germany,2021,58.2,33.2,91.3
+118,deu,Germany,2023,66.5,27.5,94
+119,deu,Germany,2025,63.1,27.3,90.4
+120,dnk,Denmark,2019,38.3,48.6,86.9
+121,dnk,Denmark,2021,33.3,47,80.3
+122,dnk,Denmark,2023,36.9,42.3,79.1
+123,dnk,Denmark,2025,27,51.6,78.6
+124,dom,Dominican Republic,2019,55.3,17.9,73.2
+125,dom,Dominican Republic,2021,47.1,13.3,60.3
+126,dom,Dominican Republic,2023,46.5,15,61.5
+127,dom,Dominican Republic,2025,41.7,18.2,59.9
+128,dza,Algeria,2019,25.4,47,72.5
+129,dza,Algeria,2021,31.2,36.8,68
+130,dza,Algeria,2023,42.8,30.5,73.3
+131,dza,Algeria,2025,36.6,30.6,67.2
+132,ecu,Ecuador,2019,74.2,15.7,89.9
+133,ecu,Ecuador,2021,57.8,21.8,79.6
+134,ecu,Ecuador,2023,64.1,18.9,83
+135,ecu,Ecuador,2025,63.5,19.2,82.7
+136,egy,Egypt,2019,17.6,38.8,56.4
+137,egy,Egypt,2021,13.3,34.6,47.8
+138,egy,Egypt,2023,33.2,43.8,77
+139,egy,Egypt,2025,31,49.8,80.8
+140,esp,Spain,2019,84.8,9.9,94.7
+141,esp,Spain,2021,79.2,14.5,93.7
+142,esp,Spain,2023,76.3,19.6,95.9
+143,esp,Spain,2025,62.5,24.6,87.1
+144,est,Estonia,2019,33.3,44.8,78.1
+145,est,Estonia,2021,30.9,47.5,78.3
+146,est,Estonia,2023,18.8,49,67.8
+147,est,Estonia,2025,17.3,49.8,67.1
+148,eth,Ethiopia,2019,17.5,32,49.5
+149,eth,Ethiopia,2023,16.4,23.2,39.6
+150,eth,Ethiopia,2025,15.7,41.6,57.3
+151,fin,Finland,2019,27.7,52.1,79.8
+152,fin,Finland,2021,32.2,54.5,86.7
+153,fin,Finland,2023,36.1,47.7,83.8
+154,fin,Finland,2025,27.8,50.9,78.7
+155,fra,France,2019,58.6,35.3,93.8
+156,fra,France,2021,57.5,34.6,92.1
+157,fra,France,2023,48.2,37.2,85.4
+158,fra,France,2025,48.6,41.3,89.9
+159,gab,Gabon,2019,50.4,19.6,70
+160,gab,Gabon,2021,38,33.6,71.6
+161,gab,Gabon,2023,45.9,23.4,69.3
+162,gab,Gabon,2025,39.7,22,61.6
+163,gbr,United Kingdom,2019,69.9,18.7,88.6
+164,gbr,United Kingdom,2021,68.1,22.4,90.6
+165,gbr,United Kingdom,2023,70.1,23.2,93.3
+166,gbr,United Kingdom,2025,52.7,27.4,80.1
+167,geo,Georgia,2019,56.9,36.3,93.2
+168,geo,Georgia,2021,62.2,25.5,87.7
+169,geo,Georgia,2023,74.7,19.2,93.9
+170,geo,Georgia,2025,66.7,26,92.7
+171,gha,Ghana,2019,44,25.8,69.8
+172,gha,Ghana,2021,45.6,25.9,71.5
+173,gha,Ghana,2023,45.9,24.8,70.7
+174,gha,Ghana,2025,57.3,28.6,85.8
+175,gin,Guinea,2019,51.6,22,73.6
+176,gin,Guinea,2021,54.2,23.2,77.4
+177,gin,Guinea,2023,58.3,19.1,77.4
+178,gin,Guinea,2025,61.7,18.7,80.4
+179,gmb,Gambia,2019,49.7,12.2,62
+180,gmb,Gambia,2023,40.2,29.5,69.7
+181,gmb,Gambia,2025,52.4,20,72.4
+182,grc,Greece,2019,81.9,15.5,97.4
+183,grc,Greece,2021,79.8,12.9,92.6
+184,grc,Greece,2023,65.1,24.3,89.3
+185,grc,Greece,2025,62.1,20.4,82.5
+186,gtm,Guatemala,2019,60.9,14.2,75.1
+187,gtm,Guatemala,2023,54.6,18.4,73
+188,gtm,Guatemala,2025,54.9,17.6,72.5
+189,hkg,"Hong Kong, China",2019,32.7,55,87.8
+190,hkg,"Hong Kong, China",2021,23.3,57.6,80.9
+191,hkg,"Hong Kong, China",2023,27.3,55.2,82.5
+192,hkg,"Hong Kong, China",2025,25.8,54.8,80.6
+193,hnd,Honduras,2019,64.1,13.7,77.8
+194,hnd,Honduras,2021,53.5,14.5,68
+195,hnd,Honduras,2023,54.9,13.3,68.2
+196,hnd,Honduras,2025,62.2,17.3,79.5
+197,hrv,Croatia,2019,50.7,41.9,92.6
+198,hrv,Croatia,2021,69.3,21.1,90.4
+199,hrv,Croatia,2023,42.5,47.3,89.7
+200,hrv,Croatia,2025,25.2,54.5,79.7
+201,hun,Hungary,2019,66.1,28.9,94.9
+202,hun,Hungary,2021,61.2,27.5,88.7
+203,hun,Hungary,2023,64.2,27.2,91.4
+204,hun,Hungary,2025,58.1,31.7,89.8
+205,idn,Indonesia,2019,32.4,21.8,54.3
+206,idn,Indonesia,2021,32.4,21,53.3
+207,idn,Indonesia,2023,31,20.1,51.1
+208,idn,Indonesia,2025,36.2,22.9,59.1
+209,ind,India,2019,35.1,26.5,61.7
+210,ind,India,2021,38.8,22.9,61.7
+211,ind,India,2023,37.1,29.5,66.5
+212,ind,India,2025,33.4,32.8,66.2
+213,irl,Ireland,2019,62.5,22.6,85.1
+214,irl,Ireland,2021,61,28.4,89.5
+215,irl,Ireland,2023,65.4,27.1,92.5
+216,irl,Ireland,2025,53.4,29.8,83.2
+217,irn,Iran,2019,39.7,27.8,67.5
+218,irn,Iran,2021,43.1,25.9,69
+219,irn,Iran,2023,42,27.1,69.1
+220,irq,Iraq,2019,27,33.4,60.4
+221,irq,Iraq,2021,38.1,23.8,61.9
+222,irq,Iraq,2023,36.4,29.6,66
+223,irq,Iraq,2025,37.9,28.2,66.2
+224,isl,Iceland,2021,34.3,47.7,81.9
+225,isl,Iceland,2023,27.6,47.9,75.5
+226,isl,Iceland,2025,23,48.3,71.2
+227,isr,Israel,2019,37.8,42.9,80.8
+228,isr,Israel,2021,32.5,42,74.5
+229,isr,Israel,2023,18.2,35.9,54.1
+230,isr,Israel,2025,36.6,35.7,72.3
+231,ita,Italy,2019,67.3,24.1,91.3
+232,ita,Italy,2021,69.1,26.3,95.4
+233,ita,Italy,2023,61.8,30.5,92.3
+234,ita,Italy,2025,57.8,28.3,86.1
+235,jam,Jamaica,2019,55.8,12.9,68.7
+236,jam,Jamaica,2021,47.5,9.3,56.8
+237,jam,Jamaica,2025,44.6,19.2,63.8
+238,jor,Jordan,2019,24.9,39.1,64
+239,jor,Jordan,2021,17.2,29.4,46.6
+240,jor,Jordan,2023,22.8,28.6,51.4
+241,jor,Jordan,2025,30,34.3,64.3
+242,jpn,Japan,2019,57.7,36.5,94.2
+243,jpn,Japan,2021,55,37.5,92.6
+244,jpn,Japan,2023,54.1,38.5,92.6
+245,jpn,Japan,2025,53.9,38.5,92.4
+246,kaz,Kazakhstan,2019,38.6,25.7,64.4
+247,kaz,Kazakhstan,2021,29.1,26.2,55.3
+248,kaz,Kazakhstan,2023,34.2,25.7,59.8
+249,kaz,Kazakhstan,2025,40.1,27,67.1
+250,ken,Kenya,2019,57.8,15.5,73.3
+251,ken,Kenya,2021,55,20.4,75.3
+252,ken,Kenya,2023,55.1,19.3,74.4
+253,ken,Kenya,2025,58.8,28.2,87
+254,kgz,Kyrgyz Republic,2019,44.1,25.9,70
+255,kgz,Kyrgyz Republic,2021,41.6,33.4,75.1
+256,kgz,Kyrgyz Republic,2023,54.3,24.4,78.8
+257,kgz,Kyrgyz Republic,2025,42.4,40.7,83.1
+258,khm,Cambodia,2019,25.1,25.4,50.5
+259,khm,Cambodia,2021,33.8,36.2,70
+260,khm,Cambodia,2023,27,40.5,67.6
+261,khm,Cambodia,2025,29.3,38.3,67.6
+262,kor,South Korea,2019,53.6,40.6,94.2
+263,kor,South Korea,2021,61.5,30.1,91.6
+264,kor,South Korea,2023,64.8,29.3,94.1
+265,kor,South Korea,2025,64.2,28.7,92.9
+266,kos,Kosovo,2019,48.7,34.8,83.5
+267,kos,Kosovo,2021,49.9,32.2,82.2
+268,kos,Kosovo,2023,39.7,40,79.7
+269,kos,Kosovo,2025,42,40.1,82.1
+270,kwt,Kuwait,2019,35.1,23.1,58.2
+271,kwt,Kuwait,2023,41.4,47.4,88.8
+272,kwt,Kuwait,2025,15.8,30,45.7
+273,lao,Lao,2019,26.3,11.7,38.1
+274,lao,Lao,2021,21.7,15.8,37.5
+275,lao,Lao,2023,20.2,17.4,37.6
+276,lao,Lao,2025,31.3,23.9,55.2
+277,lbn,Lebanon,2019,34.8,49.1,83.9
+278,lbn,Lebanon,2021,23.8,45,68.9
+279,lbn,Lebanon,2023,33,47.1,80.2
+280,lbn,Lebanon,2025,39.3,47.2,86.5
+281,lbr,Liberia,2019,52.8,10.3,63.1
+282,lbr,Liberia,2023,53,10.3,63.3
+283,lbr,Liberia,2025,53.5,15.9,69.4
+284,lby,Libya,2019,24.4,25.7,50.1
+285,lby,Libya,2023,18.1,23.6,41.7
+286,lby,Libya,2025,25.4,31.1,56.5
+287,lka,Sri Lanka,2019,39,33,72
+288,lka,Sri Lanka,2021,45.3,29.4,74.7
+289,lka,Sri Lanka,2023,35.6,40.9,76.6
+290,lka,Sri Lanka,2025,28.5,44.6,73.2
+291,lso,Lesotho,2019,77.9,3.8,81.7
+292,lso,Lesotho,2025,57.9,7.5,65.4
+293,ltu,Lithuania,2019,27.7,37.7,65.4
+294,ltu,Lithuania,2021,29.7,45.1,74.8
+295,ltu,Lithuania,2023,28.2,40.8,69
+296,ltu,Lithuania,2025,27,46.5,73.5
+297,lux,Luxembourg,2019,54,36.2,90.2
+298,lux,Luxembourg,2023,60.1,33.5,93.5
+299,lux,Luxembourg,2025,52,37.8,89.8
+300,lva,Latvia,2019,42.2,41.5,83.7
+301,lva,Latvia,2021,35.1,33.6,68.7
+302,lva,Latvia,2023,38.4,39.9,78.3
+303,lva,Latvia,2025,33.5,40,73.5
+304,mar,Morocco,2019,46.3,11.5,57.8
+305,mar,Morocco,2021,34.1,14.5,48.6
+306,mar,Morocco,2023,41.1,11.7,52.9
+307,mar,Morocco,2025,32.9,23.1,56
+308,mda,Moldova,2019,45.3,33.5,78.7
+309,mda,Moldova,2021,43.9,32.3,76.2
+310,mda,Moldova,2023,29.4,34.8,64.3
+311,mda,Moldova,2025,42,34.1,76.1
+312,mdg,Madagascar,2019,39.8,35.1,74.9
+313,mdg,Madagascar,2023,54,13.9,67.9
+314,mdg,Madagascar,2025,63.1,17.9,81
+315,mex,Mexico,2019,70.1,16.6,86.7
+316,mex,Mexico,2021,62.5,19.9,82.5
+317,mex,Mexico,2023,61.6,20.4,81.9
+318,mex,Mexico,2025,64.8,18.6,83.5
+319,mkd,"Macedonia, FYR",2019,56.7,34.4,91.1
+320,mkd,"Macedonia, FYR",2021,62.5,18.6,81.1
+321,mkd,"Macedonia, FYR",2023,58.8,32.8,91.6
+322,mkd,"Macedonia, FYR",2025,59.9,29.8,89.8
+323,mli,Mali,2019,51.9,19.6,71.5
+324,mli,Mali,2021,54.4,23.4,77.8
+325,mli,Mali,2023,35.4,26.6,62
+326,mli,Mali,2025,42.4,18,60.4
+327,mlt,Malta,2019,60.4,24.4,84.8
+328,mlt,Malta,2021,56.5,22.5,79
+329,mlt,Malta,2023,56.2,20.1,76.3
+330,mlt,Malta,2025,46.9,23.8,70.7
+331,mmr,Myanmar,2019,21.1,39.4,60.5
+332,mmr,Myanmar,2021,17.8,36.2,54
+333,mmr,Myanmar,2023,16.5,22.3,38.8
+334,mmr,Myanmar,2025,19.5,43,62.5
+335,mne,Montenegro,2019,42,44,86.1
+336,mne,Montenegro,2023,22,33.3,55.4
+337,mne,Montenegro,2025,27.1,44.5,71.6
+338,mng,Mongolia,2019,36,39.8,75.7
+339,mng,Mongolia,2021,31.5,41,72.4
+340,mng,Mongolia,2023,46.8,37.7,84.5
+341,mng,Mongolia,2025,35.8,46.1,81.9
+342,moz,Mozambique,2019,40.3,14.9,55.2
+343,moz,Mozambique,2021,38.9,10.3,49.2
+344,moz,Mozambique,2023,44.9,17.2,62.2
+345,moz,Mozambique,2025,52,16.9,68.9
+346,mrt,Mauritania,2019,38.1,28.9,66.9
+347,mrt,Mauritania,2023,34.7,35.3,70
+348,mrt,Mauritania,2025,39.9,22.4,62.4
+349,mus,Mauritius,2019,50.7,29.3,80
+350,mus,Mauritius,2021,43.2,39,82.2
+351,mus,Mauritius,2023,46.2,35.9,82.1
+352,mus,Mauritius,2025,41.2,40.4,81.6
+353,mwi,Malawi,2019,74.6,8.7,83.4
+354,mwi,Malawi,2023,82.2,7.3,89.5
+355,mwi,Malawi,2025,85.6,8.3,93.9
+356,mys,Malaysia,2019,40.3,32.9,73.2
+357,mys,Malaysia,2021,49,26.2,75.2
+358,mys,Malaysia,2023,44.4,22.9,67.3
+359,mys,Malaysia,2025,34.2,26.6,60.8
+360,nam,Namibia,2019,65.3,12.2,77.5
+361,nam,Namibia,2021,44.2,17.5,61.7
+362,nam,Namibia,2023,40.7,18.6,59.2
+363,nam,Namibia,2025,32.4,21.5,53.9
+364,ner,Niger,2019,36.5,16.2,52.7
+365,ner,Niger,2023,43.8,20.1,64
+366,ner,Niger,2025,44.1,18,62.2
+367,nga,Nigeria,2019,44.5,23.2,67.7
+368,nga,Nigeria,2021,35.3,20,55.3
+369,nga,Nigeria,2023,31.6,24.3,56
+370,nga,Nigeria,2025,43.1,21.6,64.7
+371,nic,Nicaragua,2019,52,22.8,74.8
+372,nic,Nicaragua,2021,53.2,11.5,64.7
+373,nic,Nicaragua,2023,53,20.6,73.6
+374,nld,Netherlands,2019,40.6,42.6,83.2
+375,nld,Netherlands,2021,44.6,39.5,84.1
+376,nld,Netherlands,2023,36.9,43.2,80.1
+377,nld,Netherlands,2025,28.1,40.4,68.5
+378,nor,Norway,2019,38.5,42.5,80.9
+379,nor,Norway,2021,44.7,39.1,83.8
+380,nor,Norway,2023,43.8,43.1,86.9
+381,nor,Norway,2025,34.5,44.6,79.2
+382,npl,Nepal,2019,32.9,11.4,44.3
+383,npl,Nepal,2021,40.4,16.5,56.8
+384,npl,Nepal,2023,39.1,26.3,65.4
+385,npl,Nepal,2025,48.8,27.7,76.6
+386,nzl,New Zealand,2019,45.7,36.4,82.1
+387,nzl,New Zealand,2021,44.9,32.3,77.2
+388,nzl,New Zealand,2023,46.7,29.3,76.1
+389,nzl,New Zealand,2025,37.3,35.8,73.1
+390,omn,Oman,2025,16.2,35.7,51.8
+391,pak,Pakistan,2019,33.3,43.4,76.7
+392,pak,Pakistan,2021,30.7,32.6,63.3
+393,pak,Pakistan,2023,34.6,37.6,72.2
+394,pak,Pakistan,2025,49.5,32.9,82.4
+395,pan,Panama,2019,68.3,19.6,87.9
+396,pan,Panama,2021,61.6,14.7,76.3
+397,pan,Panama,2023,64.9,17.9,82.8
+398,pan,Panama,2025,72,17.1,89.2
+399,per,Peru,2019,70.3,20.4,90.8
+400,per,Peru,2021,62.3,21.2,83.5
+401,per,Peru,2023,62.9,19.8,82.7
+402,per,Peru,2025,64.2,23.2,87.3
+403,phl,Philippines,2019,57.5,20.3,77.8
+404,phl,Philippines,2021,62.2,20.1,82.3
+405,phl,Philippines,2023,52,20.8,72.8
+406,phl,Philippines,2025,60.9,23.5,84.4
+407,pol,Poland,2019,52.1,34.7,86.8
+408,pol,Poland,2021,65.6,17.1,82.6
+409,pol,Poland,2023,40.4,40,80.4
+410,pol,Poland,2025,39.2,40.8,80
+411,prt,Portugal,2019,82.2,11.5,93.8
+412,prt,Portugal,2021,76.6,15.7,92.3
+413,prt,Portugal,2023,74.9,15.2,90.1
+414,prt,Portugal,2025,65.8,19.9,85.7
+415,pry,Paraguay,2019,72,16.3,88.3
+416,pry,Paraguay,2021,55,18.4,73.4
+417,pry,Paraguay,2023,55.2,21.2,76.4
+418,pry,Paraguay,2025,53.7,15.9,69.6
+419,pse,Palestine,2019,28,44.9,72.9
+420,pse,Palestine,2023,27.3,39.6,66.9
+421,pse,Palestine,2025,24.9,48.5,73.5
+422,rou,Romania,2019,72.8,14.1,86.9
+423,rou,Romania,2021,74.6,10.3,84.9
+424,rou,Romania,2023,58.4,21,79.3
+425,rou,Romania,2025,58.3,22.9,81.2
+426,rus,Russia,2019,40.3,23.3,63.7
+427,rus,Russia,2021,37.1,29.4,66.5
+428,rus,Russia,2023,24.6,33.3,57.8
+429,rus,Russia,2025,30.3,32.4,62.6
+430,rwa,Rwanda,2019,51.6,18,69.6
+431,sau,Saudi Arabia,2019,22.3,30.5,52.8
+432,sau,Saudi Arabia,2021,8.1,22.9,31
+433,sau,Saudi Arabia,2023,6.9,20.7,27.6
+434,sau,Saudi Arabia,2025,11.3,44.3,55.7
+435,sen,Senegal,2019,44.9,31.5,76.4
+436,sen,Senegal,2021,43.2,27.6,70.8
+437,sen,Senegal,2023,40.4,27.1,67.5
+438,sen,Senegal,2025,49.4,31.5,80.9
+439,sgp,Singapore,2019,72.9,18.3,91.2
+440,sgp,Singapore,2021,49.4,26.4,75.8
+441,sgp,Singapore,2023,40.5,35.3,75.7
+442,sgp,Singapore,2025,40.6,32.3,72.9
+443,sle,Sierra Leone,2019,48.7,16.4,65.1
+444,sle,Sierra Leone,2021,65.6,11.1,76.8
+445,sle,Sierra Leone,2023,62,15.4,77.3
+446,sle,Sierra Leone,2025,56.4,20,76.4
+447,slv,El Salvador,2019,60.8,19.8,80.6
+448,slv,El Salvador,2021,56,12.4,68.4
+449,slv,El Salvador,2023,51.7,18.9,70.6
+450,slv,El Salvador,2025,50.8,16.2,67
+451,som,Somalia,2023,35.3,27.8,63.1
+452,som,Somalia,2025,28.1,34,62.1
+453,srb,Serbia,2019,52.9,35.3,88.2
+454,srb,Serbia,2021,59.1,22.1,81.2
+455,srb,Serbia,2023,47.2,38.4,85.6
+456,srb,Serbia,2025,44.5,38.7,83.2
+457,svk,Slovak Republic,2019,44.6,48.7,93.2
+458,svk,Slovak Republic,2021,62.2,28.8,91.1
+459,svk,Slovak Republic,2023,36.2,52.9,89.2
+460,svk,Slovak Republic,2025,38.9,48.7,87.6
+461,svn,Slovenia,2019,49.9,37.2,87
+462,svn,Slovenia,2021,55.7,30.7,86.3
+463,svn,Slovenia,2023,53.2,29.4,82.6
+464,svn,Slovenia,2025,46.5,35.9,82.5
+465,swe,Sweden,2019,39.7,43.8,83.5
+466,swe,Sweden,2021,47.9,39.7,87.7
+467,swe,Sweden,2023,44.7,40.4,85.2
+468,swe,Sweden,2025,41.7,40,81.7
+469,swz,Swaziland,2019,69.6,14.8,84.4
+470,swz,Swaziland,2023,72.8,14.2,86.9
+471,tcd,Chad,2019,45,20.9,65.9
+472,tcd,Chad,2023,38.4,34.1,72.5
+473,tcd,Chad,2025,50.4,27.1,77.5
+474,tgo,Togo,2019,42.1,27.1,69.2
+475,tgo,Togo,2021,57.7,26.1,83.7
+476,tgo,Togo,2023,40.8,31.2,71.9
+477,tgo,Togo,2025,53.5,28.1,81.6
+478,tha,Thailand,2019,36.2,33.6,69.9
+479,tha,Thailand,2021,39.8,35.1,74.9
+480,tha,Thailand,2023,30.9,25.2,56.1
+481,tha,Thailand,2025,43.6,31.3,74.9
+482,tjk,Tajikistan,2019,52.3,23.5,75.8
+483,tjk,Tajikistan,2021,38.6,29.3,67.9
+484,tjk,Tajikistan,2023,39.2,36.1,75.3
+485,tjk,Tajikistan,2025,54,26.6,80.7
+486,tkm,Turkmenistan,2019,33.1,33.2,66.4
+487,tun,Tunisia,2019,31.6,26.4,58
+488,tun,Tunisia,2021,33.4,28.1,61.5
+489,tun,Tunisia,2023,59.2,29.5,88.7
+490,tun,Tunisia,2025,29.9,31.4,61.3
+491,tur,Turkey,2019,52.2,24.4,76.5
+492,tur,Turkey,2021,64.4,18.4,82.8
+493,tur,Turkey,2023,57.4,28,85.4
+494,tur,Turkey,2025,58.3,28.2,86.5
+495,twn,Taiwan,2019,59.8,35.7,95.5
+496,twn,Taiwan,2021,53.3,33.6,87
+497,twn,Taiwan,2023,48.8,38.6,87.4
+498,twn,Taiwan,2025,45.9,44.2,90
+499,tza,Tanzania,2019,38.8,20.3,59.1
+500,tza,Tanzania,2021,35.7,21,56.7
+501,tza,Tanzania,2023,46.5,22.5,69.1
+502,tza,Tanzania,2025,48.3,28.5,76.8
+503,uga,Uganda,2019,54,17.3,71.2
+504,uga,Uganda,2021,56.1,18.3,74.4
+505,uga,Uganda,2023,40.9,21.3,62.1
+506,uga,Uganda,2025,49.7,21,70.7
+507,ukr,Ukraine,2019,52.3,26,78.3
+508,ukr,Ukraine,2021,52.3,24.6,76.9
+509,ukr,Ukraine,2023,39.8,29.5,69.3
+510,ukr,Ukraine,2025,46.2,31.3,77.5
+511,ury,Uruguay,2019,73.4,16.1,89.5
+512,ury,Uruguay,2021,59.9,24.4,84.2
+513,ury,Uruguay,2023,64.2,23,87.3
+514,ury,Uruguay,2025,62.7,21.6,84.3
+515,usa,United States,2019,49.2,24.3,73.5
+516,usa,United States,2021,51.3,23,74.3
+517,usa,United States,2023,50.8,17.7,68.5
+518,usa,United States,2025,50.8,20.3,71.1
+519,uzb,Uzbekistan,2019,22.4,30.4,52.8
+520,uzb,Uzbekistan,2021,24.6,36.7,61.3
+521,uzb,Uzbekistan,2023,33.1,35,68.1
+522,uzb,Uzbekistan,2025,43.7,32,75.7
+523,ven,Venezuela,2019,62.7,21.4,84.1
+524,ven,Venezuela,2021,58.8,17.3,76.1
+525,ven,Venezuela,2023,57.9,20.5,78.5
+526,ven,Venezuela,2025,54.7,18.5,73.2
+527,vnm,Vietnam,2019,61.8,21,82.8
+528,vnm,Vietnam,2021,65,23,88
+529,vnm,Vietnam,2023,48.4,38.5,86.9
+530,vnm,Vietnam,2025,71.8,25,96.8
+531,yem,Yemen,2019,12.7,28.5,41.2
+532,yem,Yemen,2023,22.6,32.2,54.8
+533,zaf,South Africa,2019,59.3,12.4,71.7
+534,zaf,South Africa,2021,48.8,15.6,64.4
+535,zaf,South Africa,2023,49.4,19.6,69
+536,zaf,South Africa,2025,49.1,25.6,74.7
+537,zmb,Zambia,2019,64.4,10.3,74.6
+538,zmb,Zambia,2021,46.3,15.1,61.4
+539,zmb,Zambia,2023,56.7,14.2,70.9
+540,zmb,Zambia,2025,59.6,18.5,78.1
+541,zwe,Zimbabwe,2019,59,16.9,75.9
+542,zwe,Zimbabwe,2021,48.4,26.1,74.6
+543,zwe,Zimbabwe,2023,58.6,21.1,79.7
+544,zwe,Zimbabwe,2025,53.8,24.7,78.5
