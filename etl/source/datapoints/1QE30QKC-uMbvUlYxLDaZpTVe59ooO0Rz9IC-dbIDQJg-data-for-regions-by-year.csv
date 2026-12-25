@@ -70,9 +70,9 @@
 68,africa,Africa,2016,21.47
 69,africa,Africa,2017,22.29
 70,africa,Africa,2018,22.68
-71,africa,Africa,2019,22.85
-72,africa,Africa,2020,23.89
-73,africa,Africa,2021,23.7
+71,africa,Africa,2019,23.33
+72,africa,Africa,2020,24.06
+73,africa,Africa,2021,24.48
 74,asia,Asia,1945,0
 75,asia,Asia,1946,3.76
 76,asia,Asia,1947,2.35
@@ -147,9 +147,9 @@
 145,asia,Asia,2016,17.37
 146,asia,Asia,2017,17.1
 147,asia,Asia,2018,17.01
-148,asia,Asia,2019,19.24
-149,asia,Asia,2020,19.72
-150,asia,Asia,2021,19.93
+148,asia,Asia,2019,19.16
+149,asia,Asia,2020,19.52
+150,asia,Asia,2021,20.01
 151,europe,Europe,1945,4.32
 152,europe,Europe,1946,4.23
 153,europe,Europe,1947,4.22
@@ -224,9 +224,9 @@
 222,europe,Europe,2016,25.77
 223,europe,Europe,2017,28.09
 224,europe,Europe,2018,29.12
-225,europe,Europe,2019,29.62
+225,europe,Europe,2019,29.87
 226,europe,Europe,2020,30.42
-227,europe,Europe,2021,31.14
+227,europe,Europe,2021,31.15
 228,americas,The Americas,1945,0.35
 229,americas,The Americas,1946,0.44
 230,americas,The Americas,1947,0.5
@@ -301,6 +301,26 @@
 299,americas,The Americas,2016,30.48
 300,americas,The Americas,2017,31.26
 301,americas,The Americas,2018,32.07
-302,americas,The Americas,2019,32.14
-303,americas,The Americas,2020,33.44
-304,americas,The Americas,2021,34.73
+302,americas,The Americas,2019,31.32
+303,americas,The Americas,2020,32.36
+304,americas,The Americas,2021,32.88
+305,africa,Africa,2022,24.98
+306,africa,Africa,2023,25.38
+307,africa,Africa,2024,25.01
+308,africa,Africa,2025,25.13
+309,africa,Africa,2026,25.32
+310,americas,The Americas,2022,33.86
+311,americas,The Americas,2023,34.03
+312,americas,The Americas,2024,34.42
+313,americas,The Americas,2025,35.60
+314,americas,The Americas,2026,36.67
+315,asia,Asia,2022,20.22
+316,asia,Asia,2023,20.53
+317,asia,Asia,2024,21.10
+318,asia,Asia,2025,21.14
+319,asia,Asia,2026,21.58
+320,europe,Europe,2022,31.00
+321,europe,Europe,2023,31.62
+322,europe,Europe,2024,31.71
+323,europe,Europe,2025,31.93
+324,europe,Europe,2026,33.03
